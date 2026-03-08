@@ -1,0 +1,157 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`CarouselArrows renders default 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0 * (100vw - 768px))), 16px);
+  display: inline-block;
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: var(--theme-ui-colors-base-1);
+  border-radius: 0;
+}
+
+.emotion-3:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 15px;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <span
+    className="label emotion-1"
+  >
+    1
+     of 
+    1
+  </span>
+  <div
+    className="flex emotion-2"
+  >
+    <a
+      className="emotion-3"
+      href="#"
+      onClick={[Function]}
+      onMouseEnter={[Function]}
+      onTouchStart={[Function]}
+    >
+      <div
+        className="div emotion-4"
+      >
+        <img
+          alt="chevron_left-icon"
+          data-nimg="1"
+          decoding="async"
+          height={15}
+          loading="lazy"
+          onError={[Function]}
+          onLoad={[Function]}
+          src="/assets/icons/icon-chevron_left-light.svg"
+          style={
+            {
+              "color": "transparent",
+            }
+          }
+          width={15}
+        />
+      </div>
+    </a>
+    <a
+      className="emotion-3"
+      href="#"
+      onClick={[Function]}
+      onMouseEnter={[Function]}
+      onTouchStart={[Function]}
+    >
+      <div
+        className="div emotion-4"
+      >
+        <img
+          alt="chevron_right-icon"
+          data-nimg="1"
+          decoding="async"
+          height={15}
+          loading="lazy"
+          onError={[Function]}
+          onLoad={[Function]}
+          src="/assets/icons/icon-chevron_right-light.svg"
+          style={
+            {
+              "color": "transparent",
+            }
+          }
+          width={15}
+        />
+      </div>
+    </a>
+  </div>
+</div>
+`;

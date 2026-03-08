@@ -1,0 +1,55 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Social Links renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-0:hover img {
+  -webkit-filter: invert(48%) sepia(0%) saturate(0%) hue-rotate(174deg) brightness(95%) contrast(85%);
+  filter: invert(48%) sepia(0%) saturate(0%) hue-rotate(174deg) brightness(95%) contrast(85%);
+}
+
+.emotion-0:focus {
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 24px;
+}
+
+<a
+  className="link-social-links-item emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  <div
+    className="div emotion-1"
+  >
+    <img
+      alt="brand_facebook-icon"
+      data-nimg="1"
+      decoding="async"
+      height={24}
+      loading="lazy"
+      onError={[Function]}
+      onLoad={[Function]}
+      src="/assets/icons/icon-brand_facebook-dark.svg"
+      style={
+        {
+          "color": "transparent",
+        }
+      }
+      width={24}
+    />
+  </div>
+</a>
+`;

@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Theme UI provider renders 1`] = `
+.emotion-0 {
+  --theme-ui-colors-primary-1: #C20E2F;
+  --theme-ui-colors-primary-2: #8A031C;
+  --theme-ui-colors-primary-3: #7FB1FB;
+  --theme-ui-colors-primary-4: #438BF5;
+  --theme-ui-colors-primary-5: #0D4BA9;
+  --theme-ui-colors-secondary-1: #EA3556;
+  --theme-ui-colors-secondary-2: #61D2D6;
+  --theme-ui-colors-secondary-3: #ED146F;
+  --theme-ui-colors-secondary-4: #EDDE45;
+  --theme-ui-colors-secondary-5: #9BF0E9;
+  --theme-ui-colors-base-1: #000;
+  --theme-ui-colors-base-2: #757575;
+  --theme-ui-colors-base-3: #DADADA;
+  --theme-ui-colors-base-4: #F4F4F4;
+  --theme-ui-colors-base-5: #FFFFFF;
+  --theme-ui-colors-feedback-error: #D91010;
+  --theme-ui-colors-feedback-success: #3ACD07;
+  --theme-ui-colors-tints-dark-10: rgba(0,0,0,0.1);
+  --theme-ui-colors-tints-dark-25: rgba(0,0,0,0.25);
+  --theme-ui-colors-tints-dark-50: rgba(0,0,0,0.5);
+  --theme-ui-colors-tints-dark-75: rgba(0,0,0,0.75);
+  --theme-ui-colors-tints-dark-05: rgba(0,0,0,0.05);
+  --theme-ui-colors-tints-light-10: rgba(255,255,255,0.1);
+  --theme-ui-colors-tints-light-25: rgba(255,255,255,0.25);
+  --theme-ui-colors-tints-light-50: rgba(255,255,255,0.5);
+  --theme-ui-colors-tints-light-75: rgba(255,255,255,0.75);
+  --theme-ui-colors-tints-light-05: rgba(255,255,255,0.05);
+}
+
+<div
+  className="emotion-0"
+  data-themeui-nested-provider={true}
+  suppressHydrationWarning={true}
+>
+  Link text
+</div>
+`;

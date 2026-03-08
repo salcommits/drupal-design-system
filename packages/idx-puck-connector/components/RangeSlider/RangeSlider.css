@@ -1,0 +1,12 @@
+.rc-slider-track {
+  background-color: var(--puck-color-azure-3);
+}
+
+.rc-slider-handle {
+  border-color: var(--puck-color-azure-3);
+}
+
+.rc-slider-handle-dragging.rc-slider-handle-dragging.rc-slider-handle-dragging {
+  border-color: var(--puck-color-azure-2);
+  box-shadow: 0 0 0 5px var(puck-color-azure-6);
+}

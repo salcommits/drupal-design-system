@@ -1,0 +1,10 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Utilities extract doesn't return if not correctly formatted clamp 1`] = `undefined`;
+
+exports[`Utilities extract returns array if not correctly formatted clamp 1`] = `
+[
+  48,
+  112,
+]
+`;

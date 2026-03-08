@@ -1,0 +1,832 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Carousel lines Custom height and border radius 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.emotion-1 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1:hover,
+.emotion-1:focus {
+  outline: none;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  gap: 4px!important;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  width: 48px;
+  padding-left: 0;
+  padding-right: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  background-color: var(--theme-ui-colors-base-3);
+  cursor: pointer;
+  height: 8px;
+  border-radius: 2px;
+}
+
+.emotion-4 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-4:hover,
+.emotion-4:focus,
+.emotion-4:focus:not(.active) {
+  background-color: var(--theme-ui-colors-base-2);
+  outline: none;
+}
+
+.emotion-4.active {
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={4}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+  <div
+    className="flex carousel-lines-items emotion-3"
+  >
+    <button
+      className="carousel-lines-item active emotion-4"
+      onClick={[Function]}
+      value={0}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={1}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={2}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={3}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={4}
+    />
+  </div>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={1}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+</div>
+`;
+
+exports[`Carousel lines Render (default, dark mode) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.emotion-1 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1:hover,
+.emotion-1:focus {
+  outline: none;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  gap: 4px!important;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  width: 48px;
+  padding-left: 0;
+  padding-right: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  background-color: var(--theme-ui-colors-tints-light-25);
+  cursor: pointer;
+  height: 4px;
+  border-radius: 4px;
+}
+
+.emotion-4 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-4:hover,
+.emotion-4:focus,
+.emotion-4:focus:not(.active) {
+  background-color: var(--theme-ui-colors-tints-light-50);
+  outline: none;
+}
+
+.emotion-4.active {
+  background-color: var(--theme-ui-colors-base-5);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={4}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+  <div
+    className="flex carousel-lines-items emotion-3"
+  >
+    <button
+      className="carousel-lines-item active emotion-4"
+      onClick={[Function]}
+      value={0}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={1}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={2}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={3}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={4}
+    />
+  </div>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={1}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+</div>
+`;
+
+exports[`Carousel lines Render (default, light mode) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.emotion-1 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1:hover,
+.emotion-1:focus {
+  outline: none;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  gap: 4px!important;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  width: 48px;
+  padding-left: 0;
+  padding-right: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  background-color: var(--theme-ui-colors-base-3);
+  cursor: pointer;
+  height: 4px;
+  border-radius: 4px;
+}
+
+.emotion-4 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-4:hover,
+.emotion-4:focus,
+.emotion-4:focus:not(.active) {
+  background-color: var(--theme-ui-colors-base-2);
+  outline: none;
+}
+
+.emotion-4.active {
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={4}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+  <div
+    className="flex carousel-lines-items emotion-3"
+  >
+    <button
+      className="carousel-lines-item active emotion-4"
+      onClick={[Function]}
+      value={0}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={1}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={2}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={3}
+    />
+    <button
+      className="carousel-lines-item  emotion-4"
+      onClick={[Function]}
+      value={4}
+    />
+  </div>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={1}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+</div>
+`;
+
+exports[`Carousel lines Render (empty) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.emotion-1 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1:hover,
+.emotion-1:focus {
+  outline: none;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  gap: 4px!important;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={-1}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+  <div
+    className="flex carousel-lines-items emotion-3"
+  />
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={1}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+</div>
+`;

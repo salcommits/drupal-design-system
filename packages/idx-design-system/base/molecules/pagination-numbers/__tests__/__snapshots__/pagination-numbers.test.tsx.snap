@@ -1,0 +1,2253 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Pagination arrows (dark) renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-1:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-1:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-tints-light-50);
+}
+
+.emotion-3:hover {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-3.active {
+  color: var(--theme-ui-colors-base-5);
+  font-weight: 700;
+}
+
+.emotion-3 span {
+  color: var(--theme-ui-colors-tints-light-50);
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-tints-light-50);
+}
+
+.emotion-8:hover {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-8.active {
+  color: var(--theme-ui-colors-base-5);
+  font-weight: 700;
+}
+
+.emotion-8 span {
+  color: var(--theme-ui-colors-tints-light-50);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="/2"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+  <a
+    className="link-pagination-numbers-dark emotion-3"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    1
+  </a>
+  <a
+    className="link-pagination-numbers-dark emotion-3"
+    href="/2"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    2
+  </a>
+  <a
+    className="active link-pagination-numbers-dark emotion-3"
+    href="/3"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    3
+  </a>
+  <a
+    className="link-pagination-numbers-dark emotion-3"
+    href="/4"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    4
+  </a>
+  <a
+    className="link-pagination-numbers-dark emotion-3"
+    href="/5"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    5
+  </a>
+  <span
+    className="emotion-8"
+  >
+    ...
+  </span>
+  <a
+    className="link-pagination-numbers-dark emotion-3"
+    href="/9"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    9
+  </a>
+  <a
+    className="emotion-1"
+    href="/4"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+</div>
+`;
+
+exports[`Pagination numbers (light) renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-1:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-3.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-3 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-8:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-8.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-8 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="/2"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    1
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/2"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    2
+  </a>
+  <a
+    className="active link-pagination-numbers-light emotion-3"
+    href="/3"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    3
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/4"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    4
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/5"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    5
+  </a>
+  <span
+    className="emotion-8"
+  >
+    ...
+  </span>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/9"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    9
+  </a>
+  <a
+    className="emotion-1"
+    href="/4"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+</div>
+`;
+
+exports[`Pagination numbers (light) renders with currentPosition equal to 1 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-1:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-3.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-3 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-7:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-7.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-7 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    1
+  </a>
+  <a
+    className="active link-pagination-numbers-light emotion-3"
+    href="/2"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    2
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/3"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    3
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/4"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    4
+  </a>
+  <span
+    className="emotion-7"
+  >
+    ...
+  </span>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/9"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    9
+  </a>
+  <a
+    className="emotion-1"
+    href="/3"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+</div>
+`;
+
+exports[`Pagination numbers (light) renders with currentPosition equal to 4 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-1:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-3.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-3 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-4.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-4 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="/4"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    1
+  </a>
+  <span
+    className="emotion-4"
+  >
+    ...
+  </span>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/3"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    3
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/4"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    4
+  </a>
+  <a
+    className="active link-pagination-numbers-light emotion-3"
+    href="/5"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    5
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/6"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    6
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/7"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    7
+  </a>
+  <span
+    className="emotion-4"
+  >
+    ...
+  </span>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/9"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    9
+  </a>
+  <a
+    className="emotion-1"
+    href="/6"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+</div>
+`;
+
+exports[`Pagination numbers (light) renders with currentPosition equal to links.length - 3 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-1:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-3.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-3 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-4.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-4 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="/6"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    1
+  </a>
+  <span
+    className="emotion-4"
+  >
+    ...
+  </span>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/5"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    5
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/6"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    6
+  </a>
+  <a
+    className="active link-pagination-numbers-light emotion-3"
+    href="/7"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    7
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/8"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    8
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/9"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    9
+  </a>
+  <a
+    className="emotion-1"
+    href="/8"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+</div>
+`;
+
+exports[`Pagination numbers (light) renders with currentPosition equal to links.length - 4 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-1:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-3.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-3 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-4.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-4 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="/5"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    1
+  </a>
+  <span
+    className="emotion-4"
+  >
+    ...
+  </span>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/4"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    4
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/5"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    5
+  </a>
+  <a
+    className="active link-pagination-numbers-light emotion-3"
+    href="/6"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    6
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/7"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    7
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/8"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    8
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/9"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    9
+  </a>
+  <a
+    className="emotion-1"
+    href="/7"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+</div>
+`;
+
+exports[`Pagination numbers (light) renders with currentPosition greater than links.length - 4 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-1 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-4.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-4 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-6:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-6:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="active link-pagination-numbers-light emotion-1"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    1
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-1"
+    href="/2"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    2
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-1"
+    href="/3"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    3
+  </a>
+  <span
+    className="emotion-4"
+  >
+    ...
+  </span>
+  <a
+    className="link-pagination-numbers-light emotion-1"
+    href="/9"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    9
+  </a>
+  <a
+    className="emotion-6"
+    href="/2"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-7"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+</div>
+`;
+
+exports[`Pagination numbers (light) renders with currentPosition greater than links.length 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-1:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-3.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-3 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-4.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-4 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="#"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    1
+  </a>
+  <span
+    className="emotion-4"
+  >
+    ...
+  </span>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/9"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    9
+  </a>
+</div>
+`;
+
+exports[`Pagination numbers (light) renders with empty links 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-1:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="#"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+</div>
+`;
+
+exports[`Pagination numbers (light) renders with maximum position 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-1:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-3.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-3 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="/3"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    1
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/2"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    2
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/3"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    3
+  </a>
+</div>
+`;
+
+exports[`Pagination numbers (light) renders with minimum position 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-1:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-3.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-3 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    1
+  </a>
+  <a
+    className="active link-pagination-numbers-light emotion-3"
+    href="/2"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    2
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/3"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    3
+  </a>
+  <a
+    className="emotion-1"
+    href="/3"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+</div>
+`;
+
+exports[`Pagination numbers (light) renders with truncationOffset greater than links.length 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-1:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background-color: transparent;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-3.active {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 700;
+}
+
+.emotion-3 span {
+  color: var(--theme-ui-colors-base-2);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="/2"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/1"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    1
+  </a>
+  <a
+    className="link-pagination-numbers-light emotion-3"
+    href="/2"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+  >
+    2
+  </a>
+</div>
+`;

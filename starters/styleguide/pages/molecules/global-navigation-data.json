@@ -1,0 +1,365 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Navigation Item",
+        "id": "Section-navigationItem",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Navigation Collection",
+        "id": "Section-navigationCollection",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Language Switcher",
+        "id": "Section-languageSwitcher",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Header",
+        "id": "Section-headerSimple",
+        "darkMode": "yes",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "full",
+        "padding": false
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Menu intro",
+        "id": "Section-menuIntro",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": false
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Menu item",
+        "id": "Section-menuItem",
+        "darkMode": "no",
+        "width": "container",
+        "padding": true,
+        "styling": {
+          "light": {
+            "backgroundColor": "base.2"
+          }
+        }
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Global Navigation",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=3158%3A16753&mode=design&t=A6oFHY7ZcYSGRMa3-1"
+    }
+  },
+  "zones": {
+    "Section-navigationItem:dark": [
+      {
+        "type": "NavigationItem",
+        "props": {
+          "id": "navigationItem-component-dark",
+          "mode": "dark",
+          "title": "Our Products",
+          "active": "no",
+          "url": "#",
+          "target": "_self"
+        }
+      }
+    ],
+    "Section-navigationItem:light": [
+      {
+        "type": "NavigationItem",
+        "props": {
+          "id": "navigationItem-component-light",
+          "mode": "light",
+          "title": "Our Products",
+          "active": "yes",
+          "url": "/molecules",
+          "target": "_self"
+        }
+      }
+    ],
+    "Section-navigationCollection:dark": [
+      {
+        "type": "NavigationCollection",
+        "props": {
+          "mode": "dark",
+          "links": [
+            {
+              "title": "About",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Our Products",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Our Services",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Sustainability",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Careers",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Media",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Contact",
+              "url": "#",
+              "target": "_self"
+            }
+          ],
+          "id": "NavigationCollection-component-light"
+        }
+      }
+    ],
+    "Section-navigationCollection:light": [
+      {
+        "type": "NavigationCollection",
+        "props": {
+          "mode": "light",
+          "links": [
+            {
+              "title": "About",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Our Products",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Our Services",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Sustainability",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Careers",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Media",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Contact",
+              "url": "#",
+              "target": "_self"
+            }
+          ],
+          "id": "NavigationCollection-component-dark"
+        }
+      }
+    ],
+    "Section-languageSwitcher:dark": [
+      {
+        "type": "LanguageSwitcher",
+        "props": {
+          "mode": "dark",
+          "languages": [
+            {
+              "code": "en",
+              "label": "English"
+            },
+            {
+              "code": "fr",
+              "label": "French"
+            },
+            {
+              "code": "es",
+              "label": "Spanish"
+            },
+            {
+              "code": "it",
+              "label": "Italian"
+            }
+          ],
+          "id": "LanguageSwitcher-component-dark"
+        }
+      }
+    ],
+    "Section-languageSwitcher:light": [
+      {
+        "type": "LanguageSwitcher",
+        "props": {
+          "mode": "light",
+          "languages": [
+            {
+              "code": "en",
+              "label": "English"
+            },
+            {
+              "code": "fr",
+              "label": "French"
+            },
+            {
+              "code": "es",
+              "label": "Spanish"
+            },
+            {
+              "code": "it",
+              "label": "Italian"
+            }
+          ],
+          "id": "LanguageSwitcher-component-light"
+        }
+      }
+    ],
+    "Section-headerSimple:dark": [
+      {
+        "type": "HeaderSimple",
+        "props": {
+          "overlay": false,
+          "search": true,
+          "position": "right",
+          "links": [
+            { "title": "About" },
+            { "title": "Our Products" },
+            { "title": "Our Services" },
+            { "title": "Sustainability" },
+            { "title": "Careers" },
+            { "title": "Media" },
+            {
+              "title": "Contact",
+              "children": [
+                { "title": "Child 1" },
+                { "title": "Child 2" },
+                { "title": "Child 3" },
+                { "title": "Child 4" },
+                { "title": "Child 5" }
+              ]
+            }
+          ],
+          "id": "HeaderSimple-component-light"
+        }
+      }
+    ],
+    "Section-headerSimple:light": [
+      {
+        "type": "HeaderSimple",
+        "props": {
+          "overlay": true,
+          "search": true,
+          "position": "right",
+          "links": [
+            { "title": "About" },
+            { "title": "Our Products" },
+            { "title": "Our Services" },
+            { "title": "Sustainability" },
+            { "title": "Careers" },
+            { "title": "Media" },
+            { "title": "Contact" }
+          ],
+          "id": "HeaderSimple-component-dark"
+        }
+      }
+    ],
+    "Section-menuIntro:light": [
+      {
+        "type": "MenuIntro",
+        "props": {
+          "title": "Our Products",
+          "description": "Lorem ipsum dolor sit amet consectetur. Cursus eu gravida dolor risus. Scelerisque egestas urna sagittis eget in nunc. Nisi proin phasellus diam nibh. Vitae ac tellus malesuada sit.",
+          "buttons": [
+            {
+              "label": "Download",
+              "variant": "primary",
+              "button": "SimpleLinkButton"
+            }
+          ],
+          "id": "MenuIntro-component-light"
+        }
+      }
+    ],
+    "Section-menuItem:light": [
+      {
+        "type": "MenuItem",
+        "props": {
+          "title": "Our products",
+          "href": "#",
+          "arrow": null,
+          "isActive": false,
+          "isChild": false,
+          "id": "menuItem-molecule-light"
+        }
+      }
+    ]
+  }
+}

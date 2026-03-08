@@ -1,0 +1,478 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MultipleSignposts renders with default props 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: small3;
+}
+
+<div>
+  <div
+    class="flex multiple-signposts emotion-0"
+  />
+</div>
+`;
+
+exports[`MultipleSignposts renders with large-three variation 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: small3;
+}
+
+<div>
+  <div
+    class="flex multiple-signposts emotion-0"
+  />
+</div>
+`;
+
+exports[`MultipleSignposts renders with large-three variation 2`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: small3;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 60%;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-6 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small2;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: small3;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: white;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  color: white;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  color: white;
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  color: white;
+  background-color: primary;
+  border: 0;
+  border-radius: 4px;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: xsmall1;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<div>
+  <div
+    class="flex multiple-signposts emotion-0"
+  >
+    <div
+      class="flex signpost-large emotion-1"
+    >
+      <div
+        class="flex image-wrap  emotion-2"
+      >
+        <div
+          class="emotion-3"
+        >
+          <div
+            class="emotion-4"
+          />
+          <div
+            class="emotion-5"
+          >
+            <img
+              alt="Image 1"
+              class="emotion-6"
+              data-nimg="fill"
+              decoding="async"
+              loading="lazy"
+              sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              src="/_next/image?url=%2Fimage1.jpg&w=3840&q=75"
+              srcset="/_next/image?url=%2Fimage1.jpg&w=256&q=75 256w, /_next/image?url=%2Fimage1.jpg&w=384&q=75 384w, /_next/image?url=%2Fimage1.jpg&w=640&q=75 640w, /_next/image?url=%2Fimage1.jpg&w=750&q=75 750w, /_next/image?url=%2Fimage1.jpg&w=828&q=75 828w, /_next/image?url=%2Fimage1.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimage1.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimage1.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimage1.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimage1.jpg&w=3840&q=75 3840w"
+              style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="flex section-wrap  emotion-7"
+      >
+        <div
+          class="flex section emotion-8"
+        >
+          <div
+            class="flex section-content emotion-9"
+          >
+            <span
+              class="section-title emotion-10"
+            >
+              Section Title 1
+            </span>
+            <h3
+              class="dynamic-heading dynamic-headline headline-l emotion-11"
+            >
+              Title 1
+            </h3>
+            <p
+              class="body-m emotion-12"
+            >
+              Description 1
+            </p>
+          </div>
+          <a
+            href="link1.com"
+            style="display: inline-block;"
+          >
+            <div
+              class="emotion-13"
+            >
+              <span
+                class="label-button emotion-14"
+              >
+                Link 1
+              </span>
+              <div
+                class="div emotion-15"
+              >
+                <img
+                  alt="chevron_right-icon"
+                  data-nimg="1"
+                  decoding="async"
+                  height="20"
+                  loading="lazy"
+                  src="/assets/icons/icon-chevron_right-light.svg"
+                  style="color: transparent;"
+                  width="20"
+                />
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div
+      class="flex signpost-large emotion-1"
+    >
+      <div
+        class="flex image-wrap  emotion-2"
+      >
+        <div
+          class="emotion-3"
+        >
+          <div
+            class="emotion-4"
+          />
+          <div
+            class="emotion-5"
+          >
+            <img
+              alt="Image 2"
+              class="emotion-6"
+              data-nimg="fill"
+              decoding="async"
+              loading="lazy"
+              sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              src="/_next/image?url=%2Fimage2.jpg&w=3840&q=75"
+              srcset="/_next/image?url=%2Fimage2.jpg&w=256&q=75 256w, /_next/image?url=%2Fimage2.jpg&w=384&q=75 384w, /_next/image?url=%2Fimage2.jpg&w=640&q=75 640w, /_next/image?url=%2Fimage2.jpg&w=750&q=75 750w, /_next/image?url=%2Fimage2.jpg&w=828&q=75 828w, /_next/image?url=%2Fimage2.jpg&w=1080&q=75 1080w, /_next/image?url=%2Fimage2.jpg&w=1200&q=75 1200w, /_next/image?url=%2Fimage2.jpg&w=1920&q=75 1920w, /_next/image?url=%2Fimage2.jpg&w=2048&q=75 2048w, /_next/image?url=%2Fimage2.jpg&w=3840&q=75 3840w"
+              style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        class="flex section-wrap  emotion-7"
+      >
+        <div
+          class="flex section emotion-8"
+        >
+          <div
+            class="flex section-content emotion-9"
+          >
+            <span
+              class="section-title emotion-10"
+            >
+              Section Title 2
+            </span>
+            <h3
+              class="dynamic-heading dynamic-headline headline-l emotion-11"
+            >
+              Title 2
+            </h3>
+            <p
+              class="body-m emotion-12"
+            >
+              Description 2
+            </p>
+          </div>
+          <a
+            href="link2.com"
+            style="display: inline-block;"
+          >
+            <div
+              class="emotion-13"
+            >
+              <span
+                class="label-button emotion-14"
+              >
+                Link 2
+              </span>
+              <div
+                class="div emotion-15"
+              >
+                <img
+                  alt="chevron_right-icon"
+                  data-nimg="1"
+                  decoding="async"
+                  height="20"
+                  loading="lazy"
+                  src="/assets/icons/icon-chevron_right-light.svg"
+                  style="color: transparent;"
+                  width="20"
+                />
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`MultipleSignposts renders with large-two variation 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: small3;
+}
+
+<div>
+  <div
+    class="flex multiple-signposts emotion-0"
+  />
+</div>
+`;

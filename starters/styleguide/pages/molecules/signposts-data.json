@@ -1,0 +1,121 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Signpost Large",
+        "id": "Section-signpostLarge",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Signpost Medium",
+        "id": "Section-signpostMedium",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Signpost Small",
+        "id": "Section-signpostSmall",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Signposts",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=2046%3A2060&mode=design&t=8SUAM9HAJAwaTy4g-1"
+    }
+  },
+  "zones": {
+    "Section-signpostLarge:light": [
+      {
+        "type": "SignpostLarge",
+        "props": {
+          "image": "/assets/images/common/placeholder_1312x700.png",
+          "imageAlt": "The placeholder image.",
+          "title": "Lorem ipsum dolor sit amet consectetur.",
+          "titleHeading": {
+            "level": "h4",
+            "size": "l"
+          },
+          "sectionTitle": "Section title",
+          "description": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio adipiscing nisi massa adipiscing ac faucibus.",
+          "linkUrl": "#",
+          "linkTitle": "Link, video or download",
+          "id": "Signpost-large"
+        }
+      }
+    ],
+    "Section-signpostMedium:light": [
+      {
+        "type": "SignpostMedium",
+        "props": {
+          "image": "/assets/images/common/placeholder_224x236.png",
+          "imageAlt": "The placeholder image.",
+          "title": "Lorem ipsum dolor sit amet consectetur.",
+          "titleHeading": {
+            "level": "h5",
+            "size": "m"
+          },
+          "description": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio adipiscing nisi massa",
+          "linkUrl": "#",
+          "linkTitle": "Link, video or download",
+          "id": "Signpost-medium"
+        }
+      }
+    ],
+    "Section-signpostSmall:light": [
+      {
+        "type": "SignpostSmall",
+        "props": {
+          "image": "/assets/images/common/placeholder_200x200.png",
+          "imageAlt": "The placeholder image.",
+          "title": "Lorem ipsum dolor sit amet consectetur.",
+          "titleHeading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "description": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio",
+          "linkUrl": "#",
+          "linkTitle": "Link, video or download",
+          "id": "Signpost-small"
+        }
+      }
+    ]
+  }
+}

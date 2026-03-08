@@ -1,0 +1,139 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Tall full-width page banner",
+        "id": "Section-bannerTallFullWidthBanner",
+        "darkMode": "no"
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Page Banner - Full Width Page Banner",
+        "id": "Section-fullWidthPageBanner",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "full",
+        "padding": false
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Page Banner - Simple Page Banner",
+        "id": "Section-simplePageBanner"
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Page Banners",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=3158%3A16753&mode=design&t=A6oFHY7ZcYSGRMa3-1"
+    }
+  },
+  "zones": {
+    "Section-bannerTallFullWidthBanner:light": [
+      {
+        "type": "TallFullWidthBanner",
+        "props": {
+          "imageSrc": "/assets/images/common/placeholder_4096x1991.png",
+          "imageAlt": "Background image",
+          "title": "Tall full-width page banner",
+          "description": "Image or video background",
+          "height": "800",
+          "heightType": "px",
+          "breadcrumbs": [
+            { "title": "Breadcrumb 1", "href": "#" },
+            { "title": "Breadcrumb 2", "href": "#" },
+            { "title": "Breadcrumb 3", "href": "#" },
+            { "title": "Breadcrumb 4" }
+          ],
+          "links": [
+            { "title": "About" },
+            { "title": "Our Products" },
+            { "title": "Our Services" },
+            { "title": "Sustainability" },
+            { "title": "Careers" },
+            { "title": "Media" },
+            {
+              "title": "Contact",
+              "children": [
+                { "title": "Child 1" },
+                { "title": "Child 2" },
+                { "title": "Child 3" },
+                { "title": "Child 4" },
+                { "title": "Child 5" }
+              ]
+            }
+          ],
+          "id": "TallFullWidthBanner-center"
+        }
+      }
+    ],
+    "Section-fullWidthPageBanner:light": [
+      {
+        "type": "FullWidthPageBanner",
+        "props": {
+          "mode": "light",
+          "id": "FullWidthPageBanner-component-light",
+          "image": "/assets/images/common/placeholder_1600x480.png",
+          "imageAlt": "The placeholder image.",
+          "title": "Full width page banner",
+          "subTitle": "Image or video background",
+          "breadcrumbs": [
+            {
+              "title": "Breadcrumb 1",
+              "href": "#"
+            },
+            {
+              "title": "Breadcrumb 2",
+              "href": "#"
+            },
+            {
+              "title": "Breadcrumb 3",
+              "href": "#"
+            },
+            {
+              "title": "Breadcrumb 4",
+              "href": "#"
+            }
+          ]
+        }
+      }
+    ],
+    "Section-simplePageBanner:dark": [
+      {
+        "type": "SimplePageBanner",
+        "props": {
+          "mode": "dark",
+          "id": "SimplePageBanner-component-dark",
+          "title": "Simple page banner",
+          "subTitle": "Lorem ipsum dolor sit amet consectetur.",
+          "breadcrumbs": [
+            {
+              "title": "Breadcrumb 1",
+              "href": "#"
+            },
+            {
+              "title": "Breadcrumb 2",
+              "href": "#"
+            },
+            {
+              "title": "Breadcrumb 3",
+              "href": "#"
+            },
+            {
+              "title": "Breadcrumb 4"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

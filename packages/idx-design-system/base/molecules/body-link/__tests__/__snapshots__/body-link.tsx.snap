@@ -1,0 +1,523 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Body link renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  font-family: inherit;
+}
+
+.emotion-0 a {
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-0 a:hover {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0 a:focus {
+  color: var(--theme-ui-colors-base-1);
+  outline: 1px solid;
+}
+
+.emotion-0 a.active {
+  color: var(--theme-ui-colors-base-1);
+  outline: 1px solid;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.emotion-1:hover color,
+.emotion-1:focus color,
+.emotion-1.active color {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1 l light {
+  color: var(--theme-ui-colors-base-1);
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(-0.01201923076923077 * (100vw - 768px))), 14px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 l light:hover {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1 l light:focus {
+  color: var(--theme-ui-colors-base-1);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 l light.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-1 l dark {
+  color: var(--theme-ui-colors-base-5);
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(-0.01201923076923077 * (100vw - 768px))), 14px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 l dark:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 l dark:focus {
+  color: var(--theme-ui-colors-base-3);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 l dark.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-1 m light {
+  color: var(--theme-ui-colors-base-1);
+  font-size: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  line-height: clamp(24px, calc(24px + calc(-0.014423076923076924 * (100vw - 768px))), 12px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 m light:hover {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1 m light:focus {
+  color: var(--theme-ui-colors-base-1);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 m light.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-1 m dark {
+  color: var(--theme-ui-colors-base-5);
+  font-size: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  line-height: clamp(24px, calc(24px + calc(-0.014423076923076924 * (100vw - 768px))), 12px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 m dark:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 m dark:focus {
+  color: var(--theme-ui-colors-base-3);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 m dark.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-1 s light {
+  color: var(--theme-ui-colors-base-1);
+  font-size: clamp(10px, calc(10px + calc(0.007211538461538462 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(-0.01201923076923077 * (100vw - 768px))), 10px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 s light:hover {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1 s light:focus {
+  color: var(--theme-ui-colors-base-1);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 s light.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-1 s dark {
+  color: var(--theme-ui-colors-base-5);
+  font-size: clamp(10px, calc(10px + calc(0.007211538461538462 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(-0.01201923076923077 * (100vw - 768px))), 10px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 s dark:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 s dark:focus {
+  color: var(--theme-ui-colors-base-3);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 s dark.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+<span
+  className="emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="#"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+    target="_self"
+  >
+    Link text
+  </a>
+</span>
+`;
+
+exports[`Body link renders dark 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  font-family: inherit;
+}
+
+.emotion-0 a {
+  color: var(--theme-ui-colors-base-5);
+  font-weight: 400;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-0 a:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-0 a:focus {
+  color: var(--theme-ui-colors-base-5);
+  outline: 1px solid;
+}
+
+.emotion-0 a.active {
+  color: var(--theme-ui-colors-base-5);
+  outline: 1px solid;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.emotion-1:hover color,
+.emotion-1:focus color,
+.emotion-1.active color {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1 l light {
+  color: var(--theme-ui-colors-base-1);
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(-0.01201923076923077 * (100vw - 768px))), 14px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 l light:hover {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1 l light:focus {
+  color: var(--theme-ui-colors-base-1);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 l light.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-1 l dark {
+  color: var(--theme-ui-colors-base-5);
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(-0.01201923076923077 * (100vw - 768px))), 14px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 l dark:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 l dark:focus {
+  color: var(--theme-ui-colors-base-3);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 l dark.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-1 m light {
+  color: var(--theme-ui-colors-base-1);
+  font-size: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  line-height: clamp(24px, calc(24px + calc(-0.014423076923076924 * (100vw - 768px))), 12px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 m light:hover {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1 m light:focus {
+  color: var(--theme-ui-colors-base-1);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 m light.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-1 m dark {
+  color: var(--theme-ui-colors-base-5);
+  font-size: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  line-height: clamp(24px, calc(24px + calc(-0.014423076923076924 * (100vw - 768px))), 12px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 m dark:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 m dark:focus {
+  color: var(--theme-ui-colors-base-3);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 m dark.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-1 s light {
+  color: var(--theme-ui-colors-base-1);
+  font-size: clamp(10px, calc(10px + calc(0.007211538461538462 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(-0.01201923076923077 * (100vw - 768px))), 10px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 s light:hover {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1 s light:focus {
+  color: var(--theme-ui-colors-base-1);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 s light.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-1 s dark {
+  color: var(--theme-ui-colors-base-5);
+  font-size: clamp(10px, calc(10px + calc(0.007211538461538462 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(-0.01201923076923077 * (100vw - 768px))), 10px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1 s dark:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 s dark:focus {
+  color: var(--theme-ui-colors-base-3);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1 s dark.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+<span
+  className="emotion-0"
+>
+  <a
+    className="emotion-1"
+    href="#"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+    target="_blank"
+  >
+    Body Link
+  </a>
+</span>
+`;

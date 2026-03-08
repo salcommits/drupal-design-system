@@ -1,0 +1,259 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Intro Text",
+        "id": "Section-1ef078afd03342b4afd756d83858d559",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Columns Text with Image",
+        "id": "Section-3cb28cc1cb6d5152baae84e86e66684aa042b594",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Quote Text",
+        "id": "Section-QuoteText",
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Stat Simple",
+        "id": "Section-78f5fea337723ff7db12ada9fa566ebe6faa10c0",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Stat Full",
+        "id": "Section-78b12ada9fa577ebe6faa10c0f5fea337723ff7d",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "YouTube",
+        "id": "Section-youtube",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Body Molecules",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=2046%3A2060&mode=design&t=8SUAM9HAJAwaTy4g-1"
+    }
+  },
+  "zones": {
+    "Section-78f5fea337723ff7db12ada9fa566ebe6faa10c0:light": [
+      {
+        "type": "StatSimple",
+        "props": {
+          "mode": "light",
+          "id": "StatFull-78b12ada9fa577ebe6faa10c0df5fea337723ff71",
+          "stat": "28%",
+          "body": "Lorem ipsum dolor sit amet consectetur."
+        }
+      }
+    ],
+    "Section-78b12ada9fa577ebe6faa10c0f5fea337723ff7d:light": [
+      {
+        "type": "StatFull",
+        "props": {
+          "mode": "light",
+          "id": "StatFull-78b12ada9fa577ebe6faa10c0df5fea337723ff7d",
+          "linkUrl": "#",
+          "linkText": "Link or video download",
+          "body": "Lorem ipsum dolor sit amet consectetur. Sit enim ipsum ut.",
+          "stat": "28%",
+          "title": "Lorem ipsum dolor sit amet consectetur.",
+          "pictogram": "people_group",
+          "align": "left"
+        }
+      }
+    ],
+    "Section-QuoteText:light": [
+      {
+        "type": "QuoteText",
+        "props": {
+          "mode": "light",
+          "id": "QuoteText-component-dark",
+          "author": "Author",
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "title": "Title",
+          "size": {
+            "variant": "l",
+            "defaultValue": "l"
+          },
+          "quote": "Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit."
+        }
+      }
+    ],
+    "Section-QuoteText:dark": [
+      {
+        "type": "QuoteText",
+        "props": {
+          "mode": "dark",
+          "id": "QuoteText-component-dark",
+          "author": "Author",
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "title": "Title",
+          "size": {
+            "variant": "l",
+            "defaultValue": "l"
+          },
+          "quote": "Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit."
+        }
+      }
+    ],
+    "Section-3cb28cc1cb6d5152baae84e86e66684aa042b594:light": [
+      {
+        "type": "ColumnsTextImage",
+        "props": {
+          "image": "/assets/images/common/placeholder_1312x700.png",
+          "imageAlt": "The placeholder image.",
+          "title": "Lorem ipsum dolor sit amet consectetur.",
+          "heading": {
+            "level": "h4",
+            "size": "l"
+          },
+          "body": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio adipiscing nisi massa adipiscing ac faucibus.",
+          "columns": 2,
+          "id": "ColumnsTextImage-a030e19e675516b60d2408be8143ff585a34ab0c"
+        }
+      }
+    ],
+    "Section-1ef078afd03342b4afd756d83858d559:light": [
+      {
+        "type": "IntroText",
+        "props": {
+          "sectionTitle": "Section title",
+          "sectionTitleHeading": {
+            "level": "h5",
+            "size": "m"
+          },
+          "mainTitle": "Lorem ipsum dolor sit amet consectetur. Aliquam faucibus",
+          "mainTitleHeading": {
+            "level": "h2",
+            "size": "m"
+          },
+          "body": "<p>Lorem ipsum dolor sit amet consectetur. Non velit euismod etiam rhoncus mauris viverra eget. Nisi congue senectus donec arcu porta dui ullamcorper. Nulla ultrices enim amet ullamcorper consequat vulputate. Nisi integer mus velit tempor nibh sagittis. Pellentesque sed cras sed dui in mattis nulla eget. Integer tempor nulla vitae semper. Sit integer sed enim bibendum convallis dui arcu. Dolor sit tempor maecenas amet vitae leo id pellentesque.</p>",
+
+          "buttons": [
+            {
+              "label": "Download",
+              "variant": "primary",
+              "button": "SimpleLinkButton"
+            },
+            {
+              "label": "Play",
+              "variant": "tertiary",
+              "button": "PlayButton"
+            }
+          ],
+          "id": "IntroText-d33a4f4fc2af450ba24ea434b755e75d"
+        }
+      }
+    ],
+    "Section-youtube:light": [
+      {
+        "type": "YouTubeVideoPlayer",
+        "props": {
+          "title": "Investis Digital - Connect.ID Intelligence",
+          "videoId": "X1IY1s8Jj24",
+          "columns": 10,
+          "thumbnail": "/assets/images/common/placeholder_1312x700.png",
+          "id": "Section-youtube-10-light"
+        }
+      },
+      {
+        "type": "YouTubeVideoPlayer",
+        "props": {
+          "title": "Lorem ipsum dolor sit amet consectetur. Nulla",
+          "videoId": "X1IY1s8Jj24",
+          "thumbnail": "/assets/images/common/placeholder_1312x700.png",
+          "columns": 8,
+          "id": "Section-youtube-8-light"
+        }
+      },
+      {
+        "type": "YouTubeVideoPlayer",
+        "props": {
+          "title": "Lorem ipsum dolor sit amet consectetur. Nulla",
+          "videoId": "X1IY1s8Jj24",
+          "thumbnail": "/assets/images/common/placeholder_1312x700.png",
+          "columns": 6,
+          "id": "Section-youtube-6-light"
+        }
+      }
+    ]
+  }
+}

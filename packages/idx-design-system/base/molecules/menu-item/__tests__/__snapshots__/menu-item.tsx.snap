@@ -1,0 +1,173 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MenuItem renders with default props 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 a {
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  color: var(--theme-ui-colors-base-1);
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: 16px;
+  min-width: 248px;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-0 a.active {
+  border-left-color: var(--theme-ui-colors-base-1);
+  border-left-width: 2px;
+  border-left-style: solid;
+  background-color: var(--theme-ui-colors-base-4);
+}
+
+.emotion-0 a.child-item {
+  padding-left: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  font-size: 14px;
+}
+
+.emotion-0 a:hover {
+  background-color: var(--theme-ui-colors-base-4);
+}
+
+.emotion-0 a:focus {
+  border-color: var(--theme-ui-colors-base-1);
+  border-width: 2px;
+  border-style: solid;
+}
+
+<div
+  className="div menu-item emotion-0"
+>
+  <a
+    className="menu-item-link  "
+    href=""
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+    target="_self"
+  >
+    Test
+  </a>
+</div>
+`;
+
+exports[`MenuItem renders with provided href 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 a {
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  color: var(--theme-ui-colors-base-1);
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: 16px;
+  min-width: 248px;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-0 a.active {
+  border-left-color: var(--theme-ui-colors-base-1);
+  border-left-width: 2px;
+  border-left-style: solid;
+  background-color: var(--theme-ui-colors-base-4);
+}
+
+.emotion-0 a.child-item {
+  padding-left: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  font-size: 14px;
+}
+
+.emotion-0 a:hover {
+  background-color: var(--theme-ui-colors-base-4);
+}
+
+.emotion-0 a:focus {
+  border-color: var(--theme-ui-colors-base-1);
+  border-width: 2px;
+  border-style: solid;
+}
+
+<div
+  className="div menu-item emotion-0"
+>
+  <a
+    className="menu-item-link  "
+    href="/test"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+    target="_self"
+  >
+    Test
+  </a>
+</div>
+`;

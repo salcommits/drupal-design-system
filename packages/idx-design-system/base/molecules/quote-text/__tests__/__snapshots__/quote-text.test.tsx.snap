@@ -1,0 +1,871 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`QuoteText renders with dark mode 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .quote-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+}
+
+.emotion-0 .quote-position-left {
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.emotion-0 .quote-position-center {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  text-align: center;
+}
+
+.emotion-0 .quote-text-author {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(4px, calc(4px + calc(0 * (100vw - 768px))), 4px);
+}
+
+.emotion-0 .quote-text-quote span,
+.emotion-0 .quote-text-author * {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-6 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <div
+    className="flex quote-text quote-position-left emotion-1"
+  >
+    <div
+      className="div quote-text-quote emotion-2"
+    >
+      <span
+        className="quote-l dynamic-quote emotion-3"
+      >
+        “
+        Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+        ”
+      </span>
+    </div>
+    <div
+      className="flex quote-text-author quote-position-left emotion-1"
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Author
+      </h6>
+      <p
+        className="body-s emotion-6"
+      >
+        Title
+      </p>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`QuoteText renders with default settings 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .quote-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+}
+
+.emotion-0 .quote-position-left {
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.emotion-0 .quote-position-center {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  text-align: center;
+}
+
+.emotion-0 .quote-text-author {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(4px, calc(4px + calc(0 * (100vw - 768px))), 4px);
+}
+
+.emotion-0 .quote-text-quote span,
+.emotion-0 .quote-text-author * {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-6 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <div
+    className="flex quote-text quote-position-left emotion-1"
+  >
+    <div
+      className="div quote-text-quote emotion-2"
+    >
+      <span
+        className="quote-l dynamic-quote emotion-3"
+      >
+        “
+        Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+        ”
+      </span>
+    </div>
+    <div
+      className="flex quote-text-author quote-position-left emotion-1"
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Author
+      </h6>
+      <p
+        className="body-s emotion-6"
+      >
+        Title
+      </p>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`QuoteText renders with large size 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .quote-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+}
+
+.emotion-0 .quote-position-left {
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.emotion-0 .quote-position-center {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  text-align: center;
+}
+
+.emotion-0 .quote-text-author {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(4px, calc(4px + calc(0 * (100vw - 768px))), 4px);
+}
+
+.emotion-0 .quote-text-quote span,
+.emotion-0 .quote-text-author * {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-6 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <div
+    className="flex quote-text quote-position-left emotion-1"
+  >
+    <div
+      className="div quote-text-quote emotion-2"
+    >
+      <span
+        className="quote-l dynamic-quote emotion-3"
+      >
+        “
+        Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+        ”
+      </span>
+    </div>
+    <div
+      className="flex quote-text-author quote-position-left emotion-1"
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Author
+      </h6>
+      <p
+        className="body-s emotion-6"
+      >
+        Title
+      </p>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`QuoteText renders with left variation 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .quote-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+}
+
+.emotion-0 .quote-position-left {
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.emotion-0 .quote-position-center {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  text-align: center;
+}
+
+.emotion-0 .quote-text-author {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(4px, calc(4px + calc(0 * (100vw - 768px))), 4px);
+}
+
+.emotion-0 .quote-text-quote span,
+.emotion-0 .quote-text-author * {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-6 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <div
+    className="flex quote-text quote-position-left emotion-1"
+  >
+    <div
+      className="div quote-text-quote emotion-2"
+    >
+      <span
+        className="quote-l dynamic-quote emotion-3"
+      >
+        “
+        Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+        ”
+      </span>
+    </div>
+    <div
+      className="flex quote-text-author quote-position-left emotion-1"
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Author
+      </h6>
+      <p
+        className="body-s emotion-6"
+      >
+        Title
+      </p>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`QuoteText renders with medium size 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .quote-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+}
+
+.emotion-0 .quote-position-left {
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.emotion-0 .quote-position-center {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  text-align: center;
+}
+
+.emotion-0 .quote-text-author {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(4px, calc(4px + calc(0 * (100vw - 768px))), 4px);
+}
+
+.emotion-0 .quote-text-quote span,
+.emotion-0 .quote-text-author * {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  line-height: clamp(24px, calc(24px + calc(0.019230769230769232 * (100vw - 768px))), 40px);
+  display: inline-block;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-6 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <div
+    className="flex quote-text quote-position-left emotion-1"
+  >
+    <div
+      className="div quote-text-quote emotion-2"
+    >
+      <span
+        className="quote-m dynamic-quote emotion-3"
+      >
+        “
+        Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+        ”
+      </span>
+    </div>
+    <div
+      className="flex quote-text-author quote-position-left emotion-1"
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Author
+      </h6>
+      <p
+        className="body-s emotion-6"
+      >
+        Title
+      </p>
+    </div>
+  </div>
+</div>
+`;

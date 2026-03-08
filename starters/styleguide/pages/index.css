@@ -1,0 +1,40 @@
+:root {
+  --puck-color-grey-8: #dcdcdc;
+}
+
+html,
+body {
+  overscroll-behavior: none;
+}
+
+.puck-root {
+  margin: 0 !important;
+  zoom: 1 !important;
+  border: none !important;
+}
+
+[class*='_DraggableComponent-action_'] {
+  display: none;
+}
+
+[class*='_DraggableComponent-actionsLabel_'] {
+  border-right: none !important;
+  min-height: 24px !important;
+  padding-right: 0 !important;
+}
+
+[class*='_DropZone-content_'] {
+  min-height: 0 !important;
+}
+
+[class*='_DropZone--isAreaSelected_'] {
+  background: #f3f6fb4d !important;
+}
+
+fieldset[class*='_ObjectField-fieldset_'] > *:not(:last-child) {
+  margin-bottom: 16px;
+}
+fieldset[class*='_ObjectField-fieldset_'] > *:not(:first-child) {
+  padding-top: 16px;
+  border-top: 1px solid var(--puck-color-grey-8) !important;
+}

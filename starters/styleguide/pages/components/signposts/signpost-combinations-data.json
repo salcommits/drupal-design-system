@@ -1,0 +1,76 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Signpost Combinations - Multiple Signposts",
+        "id": "Section-multipleSignposts",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Signposts",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=3158%3A16753&mode=design&t=A6oFHY7ZcYSGRMa3-1"
+    }
+  },
+  "zones": {
+    "Section-multipleSignposts:light": [
+      {
+        "type": "MultipleSignposts",
+        "props": {
+          "signpostsData": [
+            {
+              "image": "/assets/images/common/placeholder_1312x700.png",
+              "imageAlt": "The placeholder image.",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "heading": {
+                "level": "h4",
+                "size": "l"
+              },
+              "sectionTitle": "Section title",
+              "description": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio adipiscing nisi massa adipiscing ac faucibus.",
+              "linkUrl": "#",
+              "linkTitle": "Link, video or download"
+            },
+            {
+              "image": "/assets/images/common/placeholder_1312x700.png",
+              "imageAlt": "The placeholder image.",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "heading": {
+                "level": "h4",
+                "size": "l"
+              },
+              "sectionTitle": "Section title",
+              "description": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio adipiscing nisi massa adipiscing ac faucibus.",
+              "linkUrl": "#",
+              "linkTitle": "Link, video or download"
+            },
+            {
+              "image": "/assets/images/common/placeholder_1312x700.png",
+              "imageAlt": "The placeholder image.",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "heading": {
+                "level": "h4",
+                "size": "l"
+              },
+              "sectionTitle": "Section title",
+              "description": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio adipiscing nisi massa adipiscing ac faucibus.",
+              "linkUrl": "#",
+              "linkTitle": "Link, video or download"
+            }
+          ],
+          "id": "MultipleSignposts-component-light"
+        }
+      }
+    ]
+  }
+}

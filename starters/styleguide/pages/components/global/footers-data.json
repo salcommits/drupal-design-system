@@ -1,0 +1,83 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Footer - Simple",
+        "id": "Section-footerSimple",
+        "darkMode": "yes",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "full",
+        "padding": false
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Footers",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=3158%3A16753&mode=design&t=A6oFHY7ZcYSGRMa3-1"
+    }
+  },
+  "zones": {
+    "Section-footerSimple:dark": [
+      {
+        "type": "FooterSimple",
+        "props": {
+          "copyright": "Copyright Company",
+          "socialLinks": [
+            {
+              "url": "#",
+              "icon": "brand_linkedin"
+            },
+            {
+              "url": "#",
+              "icon": "brand_twitter"
+            },
+            {
+              "url": "#",
+              "icon": "brand_instagram"
+            },
+            {
+              "url": "#",
+              "icon": "brand_google"
+            },
+            {
+              "url": "#",
+              "icon": "brand_facebook"
+            }
+          ],
+          "links": [
+            {
+              "title": "Privacy Policy",
+              "url": "#"
+            },
+            {
+              "title": "Sitemap",
+              "url": "#"
+            },
+            {
+              "title": "Cookie Policy",
+              "url": "#"
+            },
+            {
+              "title": "Modern Slavery Statement",
+              "url": "#"
+            },
+            {
+              "title": "Accessibility",
+              "url": "#"
+            }
+          ],
+          "id": "FooterSimple-component-dark"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Arrows buttons (dark) renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: var(--theme-ui-colors-base-5);
+  border-radius: 0;
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-5);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+<a
+  className="emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  <div
+    className="div emotion-1"
+  >
+    <img
+      alt="chevron_left-icon"
+      data-nimg="1"
+      decoding="async"
+      height={20}
+      loading="lazy"
+      onError={[Function]}
+      onLoad={[Function]}
+      src="/assets/icons/icon-chevron_left-dark.svg"
+      style={
+        {
+          "color": "transparent",
+        }
+      }
+      width={20}
+    />
+  </div>
+</a>
+`;
+
+exports[`Arrows buttons (light) renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: var(--theme-ui-colors-base-1);
+  border-radius: 0;
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+<a
+  className="emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  <div
+    className="div emotion-1"
+  >
+    <img
+      alt="chevron_left-icon"
+      data-nimg="1"
+      decoding="async"
+      height={20}
+      loading="lazy"
+      onError={[Function]}
+      onLoad={[Function]}
+      src="/assets/icons/icon-chevron_left-light.svg"
+      style={
+        {
+          "color": "transparent",
+        }
+      }
+      width={20}
+    />
+  </div>
+</a>
+`;
+
+exports[`Arrows buttons renders transparent 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-underline-offset: 2px;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-0:hover {
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  <button
+    className="emotion-0"
+    onClick={[Function]}
+    title="Previous page"
+  >
+    <div
+      className="div emotion-1"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+</a>
+`;

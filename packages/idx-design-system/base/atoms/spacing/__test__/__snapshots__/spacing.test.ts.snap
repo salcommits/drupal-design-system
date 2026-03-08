@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Spacing has not changed 1`] = `
+{
+  "large1": "clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px)",
+  "large2": "clamp(40px, calc(40px + calc(0.057692307692307696 * (100vw - 768px))), 88px)",
+  "large3": "clamp(36px, calc(36px + calc(0.052884615384615384 * (100vw - 768px))), 80px)",
+  "large4": "clamp(32px, calc(32px + calc(0.04807692307692308 * (100vw - 768px))), 72px)",
+  "medium1": "clamp(28px, calc(28px + calc(0.04326923076923077 * (100vw - 768px))), 64px)",
+  "medium2": "clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px)",
+  "medium3": "clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px)",
+  "medium4": "clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px)",
+  "small1": "clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px)",
+  "small2": "clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px)",
+  "small3": "clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px)",
+  "small4": "clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px)",
+  "xsmall1": "clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px)",
+  "xsmall2": "clamp(4px, calc(4px + calc(0 * (100vw - 768px))), 4px)",
+}
+`;

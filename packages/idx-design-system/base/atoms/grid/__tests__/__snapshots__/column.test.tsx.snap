@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Grid - Column renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 {
+    grid-column: span 12;
+  }
+}
+
+<div
+  className="column emotion-0"
+>
+  Test
+</div>
+`;
+
+exports[`Grid - Column renders offset correctly 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 4;
+}
+
+<div
+  className="column offset emotion-0"
+/>
+`;

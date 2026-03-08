@@ -1,0 +1,37 @@
+{
+  "name": "@idx/styleguide",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "preview": "next build && next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@idx/design-system": "0.0.1",
+    "@idx/puck-connector": "workspace:^",
+    "@measured/puck": "^0.13.1",
+    "@theme-ui/match-media": "^0.16.1",
+    "@uidotdev/usehooks": "^2.4.1",
+    "framer-motion": "^11.0.3",
+    "next": "^13.4.19",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-toastify": "^10.0.4",
+    "sass": "^1.66.1",
+    "sharp": "^0.32.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.5.9",
+    "@types/react": "^18.2.21",
+    "@types/react-dom": "^18.2.7",
+    "autoprefixer": "^10.4.15",
+    "eslint": "^8.48.0",
+    "eslint-config-next": "^13.4.19",
+    "postcss": "^8.4.29",
+    "typescript": "^5.2.2"
+  },
+  "packageManager": "yarn@3.6.2",
+  "gitHead": "25b6ab6c663eb9a6020a6e431e9ef58e6b6ea7da"
+}

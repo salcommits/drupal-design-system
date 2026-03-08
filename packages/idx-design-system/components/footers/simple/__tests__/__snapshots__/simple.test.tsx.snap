@@ -1,0 +1,1723 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Footer (simple) renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: var(--theme-ui-colors-base-5);
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: relative;
+  z-index: 500;
+}
+
+.emotion-0>div {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  -webkit-align-items: start;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: start;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0>div {
+    -webkit-flex-direction: column;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0>div {
+    -webkit-flex-direction: initial;
+    -ms-flex-direction: initial;
+    flex-direction: initial;
+  }
+}
+
+.emotion-0 .social-links {
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-2 p {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-3 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  text-align: left;
+  -webkit-column-gap: 0;
+  column-gap: 0;
+  row-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+    -webkit-column-gap: 0;
+    column-gap: 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-4 {
+    text-align: center;
+    -webkit-column-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    column-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+.emotion-4>div {
+  -webkit-flex: 0 50%;
+  -ms-flex: 0 50%;
+  flex: 0 50%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4>div {
+    -webkit-flex: 0 50%;
+    -ms-flex: 0 50%;
+    flex: 0 50%;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-4>div {
+    -webkit-flex: initial;
+    -ms-flex: initial;
+    flex: initial;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 0;
+  padding-right: 0;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-6:hover color,
+.emotion-6:focus color,
+.emotion-6.active color {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-6:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-6:focus {
+  color: var(--theme-ui-colors-base-3);
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-6.active {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-6:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-16:hover img {
+  -webkit-filter: invert(48%) sepia(0%) saturate(0%) hue-rotate(174deg) brightness(95%) contrast(85%);
+  filter: invert(48%) sepia(0%) saturate(0%) hue-rotate(174deg) brightness(95%) contrast(85%);
+}
+
+.emotion-16:focus {
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 24px;
+}
+
+<footer>
+  <div
+    className="div emotion-0"
+  >
+    <div
+      className="flex emotion-1"
+    >
+      <div
+        className="div emotion-2"
+      >
+        <p
+          className="body-xs emotion-3"
+        >
+          © 2024 Copyright Company
+        </p>
+      </div>
+      <div
+        className="emotion-4"
+      >
+        <div
+          className="div emotion-5"
+        >
+          <a
+            className=" emotion-6"
+            href="#"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onTouchStart={[Function]}
+            target="_self"
+          >
+            Privacy Policy
+          </a>
+        </div>
+        <div
+          className="div emotion-5"
+        >
+          <a
+            className=" emotion-6"
+            href="#"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onTouchStart={[Function]}
+            target="_blank"
+          >
+            Sitemap
+          </a>
+        </div>
+        <div
+          className="div emotion-5"
+        >
+          <a
+            className=" emotion-6"
+            href="#"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onTouchStart={[Function]}
+            target="_self"
+          >
+            Cookie Policy
+          </a>
+        </div>
+        <div
+          className="div emotion-5"
+        >
+          <a
+            className=" emotion-6"
+            href="#"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onTouchStart={[Function]}
+            target="_blank"
+          >
+            Modern Slavery Statement
+          </a>
+        </div>
+        <div
+          className="div emotion-5"
+        >
+          <a
+            className=" emotion-6"
+            href="#"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onTouchStart={[Function]}
+            target="_self"
+          >
+            Accessibility
+          </a>
+        </div>
+      </div>
+      <div
+        className="flex social-links emotion-1"
+      >
+        <a
+          className="link-social-links-item emotion-16"
+          href="#"
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onTouchStart={[Function]}
+        >
+          <div
+            className="div emotion-17"
+          >
+            <img
+              alt="brand_linkedin-icon"
+              data-nimg="1"
+              decoding="async"
+              height={24}
+              loading="lazy"
+              onError={[Function]}
+              onLoad={[Function]}
+              src="/assets/icons/icon-brand_linkedin-dark.svg"
+              style={
+                {
+                  "color": "transparent",
+                }
+              }
+              width={24}
+            />
+          </div>
+        </a>
+        <a
+          className="link-social-links-item emotion-16"
+          href="#"
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onTouchStart={[Function]}
+        >
+          <div
+            className="div emotion-17"
+          >
+            <img
+              alt="brand_facebook-icon"
+              data-nimg="1"
+              decoding="async"
+              height={24}
+              loading="lazy"
+              onError={[Function]}
+              onLoad={[Function]}
+              src="/assets/icons/icon-brand_facebook-dark.svg"
+              style={
+                {
+                  "color": "transparent",
+                }
+              }
+              width={24}
+            />
+          </div>
+        </a>
+        <a
+          className="link-social-links-item emotion-16"
+          href="#"
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onTouchStart={[Function]}
+        >
+          <div
+            className="div emotion-17"
+          >
+            <img
+              alt="brand_google-icon"
+              data-nimg="1"
+              decoding="async"
+              height={24}
+              loading="lazy"
+              onError={[Function]}
+              onLoad={[Function]}
+              src="/assets/icons/icon-brand_google-dark.svg"
+              style={
+                {
+                  "color": "transparent",
+                }
+              }
+              width={24}
+            />
+          </div>
+        </a>
+        <a
+          className="link-social-links-item emotion-16"
+          href="#"
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onTouchStart={[Function]}
+        >
+          <div
+            className="div emotion-17"
+          >
+            <img
+              alt="brand_twitter-icon"
+              data-nimg="1"
+              decoding="async"
+              height={24}
+              loading="lazy"
+              onError={[Function]}
+              onLoad={[Function]}
+              src="/assets/icons/icon-brand_twitter-dark.svg"
+              style={
+                {
+                  "color": "transparent",
+                }
+              }
+              width={24}
+            />
+          </div>
+        </a>
+        <a
+          className="link-social-links-item emotion-16"
+          href="#"
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onTouchStart={[Function]}
+        >
+          <div
+            className="div emotion-17"
+          >
+            <img
+              alt="brand_instagram-icon"
+              data-nimg="1"
+              decoding="async"
+              height={24}
+              loading="lazy"
+              onError={[Function]}
+              onLoad={[Function]}
+              src="/assets/icons/icon-brand_instagram-dark.svg"
+              style={
+                {
+                  "color": "transparent",
+                }
+              }
+              width={24}
+            />
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+`;
+
+exports[`Footer (simple) renders copyright and menu 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: var(--theme-ui-colors-base-5);
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: relative;
+  z-index: 500;
+}
+
+.emotion-0>div {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  -webkit-align-items: start;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: start;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0>div {
+    -webkit-flex-direction: column;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0>div {
+    -webkit-flex-direction: initial;
+    -ms-flex-direction: initial;
+    flex-direction: initial;
+  }
+}
+
+.emotion-0 .social-links {
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-2 p {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-3 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  text-align: left;
+  -webkit-column-gap: 0;
+  column-gap: 0;
+  row-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+    -webkit-column-gap: 0;
+    column-gap: 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-4 {
+    text-align: center;
+    -webkit-column-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    column-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+.emotion-4>div {
+  -webkit-flex: 0 50%;
+  -ms-flex: 0 50%;
+  flex: 0 50%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4>div {
+    -webkit-flex: 0 50%;
+    -ms-flex: 0 50%;
+    flex: 0 50%;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-4>div {
+    -webkit-flex: initial;
+    -ms-flex: initial;
+    flex: initial;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 0;
+  padding-right: 0;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-6:hover color,
+.emotion-6:focus color,
+.emotion-6.active color {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-6:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-6:focus {
+  color: var(--theme-ui-colors-base-3);
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-6.active {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-6:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+<footer>
+  <div
+    className="div emotion-0"
+  >
+    <div
+      className="flex emotion-1"
+    >
+      <div
+        className="div emotion-2"
+      >
+        <p
+          className="body-xs emotion-3"
+        >
+          © 2024 Copyright Company
+        </p>
+      </div>
+      <div
+        className="emotion-4"
+      >
+        <div
+          className="div emotion-5"
+        >
+          <a
+            className=" emotion-6"
+            href="#"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onTouchStart={[Function]}
+            target="_self"
+          >
+            Privacy Policy
+          </a>
+        </div>
+        <div
+          className="div emotion-5"
+        >
+          <a
+            className=" emotion-6"
+            href="#"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onTouchStart={[Function]}
+            target="_blank"
+          >
+            Sitemap
+          </a>
+        </div>
+        <div
+          className="div emotion-5"
+        >
+          <a
+            className=" emotion-6"
+            href="#"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onTouchStart={[Function]}
+            target="_self"
+          >
+            Cookie Policy
+          </a>
+        </div>
+        <div
+          className="div emotion-5"
+        >
+          <a
+            className=" emotion-6"
+            href="#"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onTouchStart={[Function]}
+            target="_blank"
+          >
+            Modern Slavery Statement
+          </a>
+        </div>
+        <div
+          className="div emotion-5"
+        >
+          <a
+            className=" emotion-6"
+            href="#"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onTouchStart={[Function]}
+            target="_self"
+          >
+            Accessibility
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+`;
+
+exports[`Footer (simple) renders copyright and social 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: var(--theme-ui-colors-base-5);
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: relative;
+  z-index: 500;
+}
+
+.emotion-0>div {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  -webkit-align-items: start;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: start;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0>div {
+    -webkit-flex-direction: column;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0>div {
+    -webkit-flex-direction: initial;
+    -ms-flex-direction: initial;
+    flex-direction: initial;
+  }
+}
+
+.emotion-0 .social-links {
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-2 p {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-3 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-5:hover img {
+  -webkit-filter: invert(48%) sepia(0%) saturate(0%) hue-rotate(174deg) brightness(95%) contrast(85%);
+  filter: invert(48%) sepia(0%) saturate(0%) hue-rotate(174deg) brightness(95%) contrast(85%);
+}
+
+.emotion-5:focus {
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 24px;
+}
+
+<footer>
+  <div
+    className="div emotion-0"
+  >
+    <div
+      className="flex emotion-1"
+    >
+      <div
+        className="div emotion-2"
+      >
+        <p
+          className="body-xs emotion-3"
+        >
+          © 2024 Copyright Company
+        </p>
+      </div>
+      <div
+        className="flex social-links emotion-1"
+      >
+        <a
+          className="link-social-links-item emotion-5"
+          href="#"
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onTouchStart={[Function]}
+        >
+          <div
+            className="div emotion-6"
+          >
+            <img
+              alt="brand_linkedin-icon"
+              data-nimg="1"
+              decoding="async"
+              height={24}
+              loading="lazy"
+              onError={[Function]}
+              onLoad={[Function]}
+              src="/assets/icons/icon-brand_linkedin-dark.svg"
+              style={
+                {
+                  "color": "transparent",
+                }
+              }
+              width={24}
+            />
+          </div>
+        </a>
+        <a
+          className="link-social-links-item emotion-5"
+          href="#"
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onTouchStart={[Function]}
+        >
+          <div
+            className="div emotion-6"
+          >
+            <img
+              alt="brand_facebook-icon"
+              data-nimg="1"
+              decoding="async"
+              height={24}
+              loading="lazy"
+              onError={[Function]}
+              onLoad={[Function]}
+              src="/assets/icons/icon-brand_facebook-dark.svg"
+              style={
+                {
+                  "color": "transparent",
+                }
+              }
+              width={24}
+            />
+          </div>
+        </a>
+        <a
+          className="link-social-links-item emotion-5"
+          href="#"
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onTouchStart={[Function]}
+        >
+          <div
+            className="div emotion-6"
+          >
+            <img
+              alt="brand_google-icon"
+              data-nimg="1"
+              decoding="async"
+              height={24}
+              loading="lazy"
+              onError={[Function]}
+              onLoad={[Function]}
+              src="/assets/icons/icon-brand_google-dark.svg"
+              style={
+                {
+                  "color": "transparent",
+                }
+              }
+              width={24}
+            />
+          </div>
+        </a>
+        <a
+          className="link-social-links-item emotion-5"
+          href="#"
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onTouchStart={[Function]}
+        >
+          <div
+            className="div emotion-6"
+          >
+            <img
+              alt="brand_twitter-icon"
+              data-nimg="1"
+              decoding="async"
+              height={24}
+              loading="lazy"
+              onError={[Function]}
+              onLoad={[Function]}
+              src="/assets/icons/icon-brand_twitter-dark.svg"
+              style={
+                {
+                  "color": "transparent",
+                }
+              }
+              width={24}
+            />
+          </div>
+        </a>
+        <a
+          className="link-social-links-item emotion-5"
+          href="#"
+          onClick={[Function]}
+          onMouseEnter={[Function]}
+          onTouchStart={[Function]}
+        >
+          <div
+            className="div emotion-6"
+          >
+            <img
+              alt="brand_instagram-icon"
+              data-nimg="1"
+              decoding="async"
+              height={24}
+              loading="lazy"
+              onError={[Function]}
+              onLoad={[Function]}
+              src="/assets/icons/icon-brand_instagram-dark.svg"
+              style={
+                {
+                  "color": "transparent",
+                }
+              }
+              width={24}
+            />
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+`;
+
+exports[`Footer (simple) renders only copyright 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: var(--theme-ui-colors-base-5);
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: relative;
+  z-index: 500;
+}
+
+.emotion-0>div {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  -webkit-align-items: start;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: start;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0>div {
+    -webkit-flex-direction: column;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0>div {
+    -webkit-flex-direction: initial;
+    -ms-flex-direction: initial;
+    flex-direction: initial;
+  }
+}
+
+.emotion-0 .social-links {
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-2 p {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-3 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+<footer>
+  <div
+    className="div emotion-0"
+  >
+    <div
+      className="flex emotion-1"
+    >
+      <div
+        className="div emotion-2"
+      >
+        <p
+          className="body-xs emotion-3"
+        >
+          © 2024 Copyright Company
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+`;
+
+exports[`Footer (simple) renders without nothing 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: var(--theme-ui-colors-base-5);
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: relative;
+  z-index: 500;
+}
+
+.emotion-0>div {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  -webkit-align-items: start;
+  -webkit-box-align: start;
+  -ms-flex-align: start;
+  align-items: start;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0>div {
+    -webkit-flex-direction: column;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0>div {
+    -webkit-flex-direction: initial;
+    -ms-flex-direction: initial;
+    flex-direction: initial;
+  }
+}
+
+.emotion-0 .social-links {
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+<footer>
+  <div
+    className="div emotion-0"
+  >
+    <div
+      className="flex emotion-1"
+    />
+  </div>
+</footer>
+`;
+
+exports[`FooterNavigation renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  text-align: left;
+  -webkit-column-gap: 0;
+  column-gap: 0;
+  row-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    text-align: left;
+    -webkit-column-gap: 0;
+    column-gap: 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 {
+    text-align: center;
+    -webkit-column-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    column-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+.emotion-0>div {
+  -webkit-flex: 0 50%;
+  -ms-flex: 0 50%;
+  flex: 0 50%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0>div {
+    -webkit-flex: 0 50%;
+    -ms-flex: 0 50%;
+    flex: 0 50%;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0>div {
+    -webkit-flex: initial;
+    -ms-flex: initial;
+    flex: initial;
+  }
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 0;
+  padding-right: 0;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2:hover color,
+.emotion-2:focus color,
+.emotion-2.active color {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-2:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-2:focus {
+  color: var(--theme-ui-colors-base-3);
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-2.active {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-2:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+<div
+  className="emotion-0"
+>
+  <div
+    className="div emotion-1"
+  >
+    <a
+      className=" emotion-2"
+      href="#"
+      onClick={[Function]}
+      onMouseEnter={[Function]}
+      onTouchStart={[Function]}
+      target="_self"
+    >
+      Privacy Policy
+    </a>
+  </div>
+  <div
+    className="div emotion-1"
+  >
+    <a
+      className=" emotion-2"
+      href="#"
+      onClick={[Function]}
+      onMouseEnter={[Function]}
+      onTouchStart={[Function]}
+      target="_blank"
+    >
+      Sitemap
+    </a>
+  </div>
+  <div
+    className="div emotion-1"
+  >
+    <a
+      className=" emotion-2"
+      href="#"
+      onClick={[Function]}
+      onMouseEnter={[Function]}
+      onTouchStart={[Function]}
+      target="_self"
+    >
+      Cookie Policy
+    </a>
+  </div>
+  <div
+    className="div emotion-1"
+  >
+    <a
+      className=" emotion-2"
+      href="#"
+      onClick={[Function]}
+      onMouseEnter={[Function]}
+      onTouchStart={[Function]}
+      target="_blank"
+    >
+      Modern Slavery Statement
+    </a>
+  </div>
+</div>
+`;
+
+exports[`FooterNavigation renders with styles 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  text-align: left;
+  -webkit-column-gap: 0;
+  column-gap: 0;
+  row-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    text-align: left;
+    -webkit-column-gap: 0;
+    column-gap: 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 {
+    text-align: center;
+    -webkit-column-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    column-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+.emotion-0>div {
+  -webkit-flex: 0 50%;
+  -ms-flex: 0 50%;
+  flex: 0 50%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0>div {
+    -webkit-flex: 0 50%;
+    -ms-flex: 0 50%;
+    flex: 0 50%;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0>div {
+    -webkit-flex: initial;
+    -ms-flex: initial;
+    flex: initial;
+  }
+}
+
+<div
+  className="emotion-0"
+/>
+`;
+
+exports[`FooterNavigation renders without links 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  text-align: left;
+  -webkit-column-gap: 0;
+  column-gap: 0;
+  row-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    text-align: left;
+    -webkit-column-gap: 0;
+    column-gap: 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 {
+    text-align: center;
+    -webkit-column-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    column-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+.emotion-0>div {
+  -webkit-flex: 0 50%;
+  -ms-flex: 0 50%;
+  flex: 0 50%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0>div {
+    -webkit-flex: 0 50%;
+    -ms-flex: 0 50%;
+    flex: 0 50%;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0>div {
+    -webkit-flex: initial;
+    -ms-flex: initial;
+    flex: initial;
+  }
+}
+
+<div
+  className="emotion-0"
+/>
+`;
+
+exports[`Social Links renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-0:hover img {
+  -webkit-filter: invert(48%) sepia(0%) saturate(0%) hue-rotate(174deg) brightness(95%) contrast(85%);
+  filter: invert(48%) sepia(0%) saturate(0%) hue-rotate(174deg) brightness(95%) contrast(85%);
+}
+
+.emotion-0:focus {
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 24px;
+}
+
+<a
+  className="link-social-links-item emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  <div
+    className="div emotion-1"
+  >
+    <img
+      alt="brand_facebook-icon"
+      data-nimg="1"
+      decoding="async"
+      height={24}
+      loading="lazy"
+      onError={[Function]}
+      onLoad={[Function]}
+      src="/assets/icons/icon-brand_facebook-dark.svg"
+      style={
+        {
+          "color": "transparent",
+        }
+      }
+      width={24}
+    />
+  </div>
+</a>
+`;

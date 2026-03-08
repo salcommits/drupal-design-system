@@ -1,0 +1,886 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Buttons",
+        "id": "Section-buttons",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Standard button options",
+        "id": "Section-standardButtonOptions",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Component-specific variants",
+        "id": "Section-componentSpecificVariants",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Logo",
+        "id": "Section-logo",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Category tags",
+        "id": "Section-categoryTags",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Arrow Buttons",
+        "id": "Section-arrowButtons",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Pagination numbers",
+        "id": "Section-paginationNumbers",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Carousel lines",
+        "id": "Section-carouselLines",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Carousel arrows",
+        "id": "Section-CarouselArrows",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Breadcrumb Item",
+        "id": "Section-breadcrumbItem",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Breadcrumb Collection",
+        "id": "Section-breadcrumbCollection",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Body Link",
+        "id": "Section-bodyLink",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Footer Navigation Item",
+        "id": "Section-footerNavigationItem",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Footer navigation",
+        "id": "Section-footerNavigation",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Copyright",
+        "id": "Section-copyright",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Social Link item",
+        "id": "Section-socialLink",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Footer signpost",
+        "id": "Section-footerSignpost",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Global Molecules",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=1918%3A21115&mode=design&t=K4VD8e6y9ME6nBtw-1"
+    }
+  },
+  "zones": {
+    "Section-logo:dark": [
+      {
+        "type": "Logo",
+        "props": {
+          "mode": "light",
+          "alt": "Logo alt",
+          "height": 80,
+          "width": 176,
+          "id": "Logo-component-light"
+        }
+      }
+    ],
+    "Section-logo:light": [
+      {
+        "type": "Logo",
+        "props": {
+          "mode": "dark",
+          "alt": "Logo alt",
+          "height": 80,
+          "width": 176,
+          "id": "Logo-component-dark"
+        }
+      }
+    ],
+    "Section-copyright:light": [
+      {
+        "type": "Copyright",
+        "props": {
+          "title": "Copyright Company",
+          "id": "Copyright-component"
+        }
+      }
+    ],
+    "Section-footerNavigationItem:light": [
+      {
+        "type": "FooterNavigationItem",
+        "props": {
+          "id": "FooterNavigationItem-component",
+          "title": "Our Products",
+          "active": true,
+          "url": "#",
+          "target": "_self"
+        }
+      }
+    ],
+    "Section-footerNavigation:light": [
+      {
+        "type": "FooterNavigation",
+        "props": {
+          "links": [
+            {
+              "title": "Privacy Policy",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Sitemap",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Cookie Policy",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Modern Slavery Statement",
+              "url": "#",
+              "target": "_self"
+            },
+            {
+              "title": "Accessibility",
+              "url": "#",
+              "target": "_self"
+            }
+          ],
+          "id": "FooterNavigation-component"
+        }
+      }
+    ],
+    "Section-socialLink:light": [
+      {
+        "type": "SocialLink",
+        "props": {
+          "links": [
+            {
+              "url": "#",
+              "icon": "brand_linkedin"
+            },
+            {
+              "url": "#",
+              "icon": "brand_facebook"
+            },
+            {
+              "url": "#",
+              "icon": "brand_twitter"
+            }
+          ],
+          "id": "SocialLink-component"
+        }
+      }
+    ],
+    "Section-footerSignpost:light": [
+      {
+        "type": "FooterSignpost",
+        "props": {
+          "title": "Section title",
+          "titleHeading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "body": "<p>Lorem ipsum dolor sit amet consectetur. Non velit euismod etiam rhoncus mauris viverra eget. Nisi congue senectus donec arcu porta dui ullamcorper. Nulla ultrices enim amet ullamcorper consequat vulputate. Nisi integer mus velit tempor nibh sagittis. Pellentesque sed cras sed dui in mattis nulla eget. Integer tempor nulla vitae semper. Sit integer sed enim bibendum convallis dui arcu. Dolor sit tempor maecenas amet vitae leo id pellentesque.</p>",
+          "label": "Sign up",
+          "variant": "tertiary",
+          "button": "PlayButton",
+          "id": "FooterSignpost-lignht"
+        }
+      }
+    ],
+    "Section-categoryTags:dark": [
+      {
+        "type": "CategoryTags",
+        "props": {
+          "mode": "dark",
+          "title": "Category tag",
+          "url": "#",
+          "target:": "_self",
+          "id": "CategoryTags-component-dark"
+        }
+      }
+    ],
+    "Section-categoryTags:light": [
+      {
+        "type": "CategoryTags",
+        "props": {
+          "mode": "light",
+          "title": "Category tag",
+          "url": "#",
+          "target:": "_self",
+          "id": "CategoryTags-component-light"
+        }
+      }
+    ],
+    "Section-carouselLines:light": [
+      {
+        "type": "CarouselLines",
+        "props": {
+          "mode": "light",
+          "title": "Carousel lines",
+          "id": "CarouselLines-light",
+          "height": 4,
+          "borderRadius": 4,
+          "slides": [
+            { "title": "Item 1" },
+            { "title": "Item 2" },
+            { "title": "Item 3" },
+            { "title": "Item 4" },
+            { "title": "Item 5" }
+          ]
+        }
+      }
+    ],
+    "Section-carouselLines:dark": [
+      {
+        "type": "CarouselLines",
+        "props": {
+          "mode": "dark",
+          "title": "Carousel lines",
+          "id": "CarouselLines-dark",
+          "height": 4,
+          "borderRadius": 4,
+          "slides": [
+            { "title": "Item 1" },
+            { "title": "Item 2" },
+            { "title": "Item 3" },
+            { "title": "Item 4" },
+            { "title": "Item 5" }
+          ]
+        }
+      }
+    ],
+    "Section-CarouselArrows:light": [
+      {
+        "type": "CarouselArrows",
+        "props": {
+          "total": 3,
+          "id": "CarouselArrows-component-light"
+        }
+      }
+    ],
+    "Section-CarouselArrows:dark": [
+      {
+        "type": "CarouselArrows",
+        "props": {
+          "mode": "dark",
+          "total": 3,
+          "id": "CarouselArrows-component-dark"
+        }
+      }
+    ],
+    "Section-buttons:light": [
+      {
+        "type": "Buttons",
+        "props": {
+          "buttons": [
+            {
+              "label": "Primary",
+              "iconLeft": "chevron_left",
+              "iconRight": "chevron_right",
+              "variant": "primary"
+            },
+            {
+              "label": "Secondary",
+              "iconLeft": "chevron_left",
+              "iconRight": "chevron_right",
+              "variant": "secondary"
+            },
+            {
+              "label": "Tertiary",
+              "iconLeft": "chevron_left",
+              "iconRight": "chevron_right",
+              "variant": "tertiary"
+            },
+            {
+              "label": "Text link",
+              "iconLeft": "chevron_left",
+              "iconRight": "chevron_right",
+              "variant": "text-link"
+            }
+          ],
+          "mode": "light",
+          "id": "buttons-component-light"
+        }
+      }
+    ],
+    "Section-buttons:dark": [
+      {
+        "type": "Buttons",
+        "props": {
+          "buttons": [
+            {
+              "label": "Primary",
+              "iconLeft": "chevron_left",
+              "iconRight": "chevron_right",
+              "variant": "primary"
+            },
+            {
+              "label": "Secondary",
+              "iconLeft": "chevron_left",
+              "iconRight": "chevron_right",
+              "variant": "secondary"
+            },
+            {
+              "label": "Tertiary",
+              "iconLeft": "chevron_left",
+              "iconRight": "chevron_right",
+              "variant": "tertiary"
+            },
+            {
+              "label": "Text link",
+              "iconLeft": "chevron_left",
+              "iconRight": "chevron_right",
+              "variant": "text-link"
+            }
+          ],
+          "mode": "dark",
+          "id": "buttons-component-dark"
+        }
+      }
+    ],
+    "Section-standardButtonOptions:light": [
+      {
+        "type": "StandardButtonOptions",
+        "props": {
+          "buttons": [
+            {
+              "label": "Simple Link",
+              "variant": "primary",
+              "button": "SimpleLinkButton"
+            },
+            {
+              "label": "External link",
+              "variant": "primary",
+              "button": "ExternalLinkButton"
+            },
+            {
+              "label": "Play",
+              "variant": "primary",
+              "button": "PlayButton"
+            },
+            {
+              "label": "Download",
+              "variant": "primary",
+              "button": "DownloadButton"
+            }
+          ],
+          "id": "standardButtonOptions-component-light"
+        }
+      }
+    ],
+    "Section-standardButtonOptions:dark": [
+      {
+        "type": "StandardButtonOptions",
+        "props": {
+          "mode": "dark",
+          "buttons": [
+            {
+              "label": "Simple Link",
+              "variant": "primary",
+              "button": "SimpleLinkButton"
+            },
+            {
+              "label": "External link",
+              "variant": "primary",
+              "button": "ExternalLinkButton"
+            },
+            {
+              "label": "Play",
+              "variant": "primary",
+              "button": "PlayButton"
+            },
+            {
+              "label": "Download",
+              "variant": "primary",
+              "button": "DownloadButton"
+            }
+          ],
+          "id": "standardButtonOptions-component-dark"
+        }
+      }
+    ],
+    "Section-componentSpecificVariants:light": [
+      {
+        "type": "ComponentSpecificVariants",
+        "props": {
+          "buttons": [
+            {
+              "label": "Back",
+              "variant": "primary",
+              "button": "BackButton"
+            },
+            {
+              "label": "Next",
+              "variant": "primary",
+              "button": "NextButton"
+            },
+            {
+              "label": "Load more",
+              "variant": "primary",
+              "button": "LoadMoreButton"
+            },
+            {
+              "label": "Close",
+              "variant": "primary",
+              "button": "CloseButton"
+            },
+            {
+              "label": "Search",
+              "variant": "primary",
+              "button": "SearchButton"
+            },
+            {
+              "label": "Copy",
+              "variant": "primary",
+              "button": "CopyLinkButton"
+            },
+            {
+              "label": "Pause",
+              "variant": "primary",
+              "button": "PauseButton"
+            },
+            {
+              "label": "Submit",
+              "variant": "primary",
+              "button": "SubmitButton"
+            }
+          ],
+          "id": "componentSpecificVariants-component-light"
+        }
+      }
+    ],
+    "Section-componentSpecificVariants:dark": [
+      {
+        "type": "ComponentSpecificVariants",
+        "props": {
+          "mode": "dark",
+          "buttons": [
+            {
+              "label": "Back",
+              "variant": "primary",
+              "button": "BackButton"
+            },
+            {
+              "label": "Next",
+              "variant": "primary",
+              "button": "NextButton"
+            },
+            {
+              "label": "Load more",
+              "variant": "primary",
+              "button": "LoadMoreButton"
+            },
+            {
+              "label": "Close",
+              "variant": "primary",
+              "button": "CloseButton"
+            },
+            {
+              "label": "Search",
+              "variant": "primary",
+              "button": "SearchButton"
+            },
+            {
+              "label": "Copy",
+              "variant": "primary",
+              "button": "CopyLinkButton"
+            },
+            {
+              "label": "Pause",
+              "variant": "primary",
+              "button": "PauseButton"
+            },
+            {
+              "label": "Submit",
+              "variant": "primary",
+              "button": "SubmitButton"
+            }
+          ],
+          "id": "componentSpecificVariants-component-dark"
+        }
+      }
+    ],
+    "Section-arrowButtons:dark": [
+      {
+        "type": "ArrowButtons",
+        "props": {
+          "mode": "dark",
+          "transparent": false,
+          "id": "ArrowButtons-component-dark"
+        }
+      }
+    ],
+    "Section-arrowButtons:light": [
+      {
+        "type": "ArrowButtons",
+        "props": {
+          "mode": "light",
+          "transparent": false,
+          "id": "ArrowButtons-component-light"
+        }
+      }
+    ],
+    "Section-paginationNumbers:dark": [
+      {
+        "type": "PaginationNumbers",
+        "props": {
+          "mode": "dark",
+          "pages": 25,
+          "currentPosition": 3,
+          "id": "PaginationNumbers-component-dark"
+        }
+      }
+    ],
+    "Section-paginationNumbers:light": [
+      {
+        "type": "PaginationNumbers",
+        "props": {
+          "mode": "light",
+          "pages": 25,
+          "currentPosition": 3,
+          "id": "PaginationNumbers-component-light"
+        }
+      }
+    ],
+    "Section-breadcrumbItem:light": [
+      {
+        "type": "BreadcrumbItem",
+        "props": {
+          "mode": "light",
+          "id": "breadcrumbItem-molecule-light",
+          "href": "#",
+          "title": "Breadcrumb 1"
+        }
+      }
+    ],
+    "Section-breadcrumbItem:dark": [
+      {
+        "type": "BreadcrumbItem",
+        "props": {
+          "mode": "dark",
+          "id": "breadcrumbItem-molecule-dark",
+          "href": "#",
+          "title": "Breadcrumb 1"
+        }
+      }
+    ],
+    "Section-breadcrumbCollection:light": [
+      {
+        "type": "BreadcrumbCollection",
+        "props": {
+          "mode": "light",
+          "id": "breadcrumbCollection-molecule-light",
+          "breadcrumbs": [
+            {
+              "title": "Breadcrumb 1",
+              "href": "/"
+            },
+            {
+              "title": "Breadcrumb 2",
+              "href": "/"
+            },
+            {
+              "title": "Breadcrumb 3",
+              "href": "/"
+            },
+            {
+              "title": "Breadcrumb 4",
+              "href": "/"
+            },
+            {
+              "title": "Breadcrumb 5"
+            }
+          ]
+        }
+      }
+    ],
+    "Section-breadcrumbCollection:dark": [
+      {
+        "type": "BreadcrumbCollection",
+        "props": {
+          "mode": "dark",
+          "id": "breadcrumbCollection-molecule-dark",
+          "breadcrumbs": [
+            {
+              "title": "Breadcrumb 1",
+              "href": "/"
+            },
+            {
+              "title": "Breadcrumb 2",
+              "href": "/"
+            },
+            {
+              "title": "Breadcrumb 3",
+              "href": "/"
+            },
+            {
+              "title": "Breadcrumb 4",
+              "href": "/"
+            },
+            {
+              "title": "Breadcrumb 5"
+            }
+          ]
+        }
+      }
+    ],
+    "Section-bodyLink:light": [
+      {
+        "type": "BodyLink",
+        "props": {
+          "mode": "light",
+          "id": "bodyLink-molecule-light",
+          "title": "Body Link",
+          "url": "#",
+          "target": "_self"
+        }
+      }
+    ],
+    "Section-bodyLink:dark": [
+      {
+        "type": "BodyLink",
+        "props": {
+          "mode": "dark",
+          "id": "bodyLink-molecule-dark",
+          "title": "Body Link",
+          "url": "#",
+          "target": "_self"
+        }
+      }
+    ]
+  }
+}

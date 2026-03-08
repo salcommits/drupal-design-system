@@ -1,0 +1,1757 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Tabs collection Render (dark mode) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .tabs-collection-items {
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-flex: 1;
+  -webkit-flex-grow: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  gap: 0;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  -webkit-flex: 1 0;
+  -ms-flex: 1 0;
+  flex: 1 0;
+}
+
+.emotion-0 .tabs-item:not(.active) {
+  border-bottom: 2px solid;
+  padding-bottom: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 button {
+  -webkit-flex: inherit;
+  -ms-flex: inherit;
+  flex: inherit;
+  text-align: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-0 .tabs-collection-items>.tabs-item:not(.active) {
+  border-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding-left: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-right: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  outline: 0;
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-family: inherit;
+  opacity: 60%;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.emotion-1 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1:hover,
+.emotion-1:focus,
+.emotion-1.active {
+  opacity: 100%;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-family: inherit;
+  background-color: transparent;
+  cursor: pointer;
+  padding-left: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-right: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-top: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-bottom: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+}
+
+.emotion-4 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-4 h5,
+.emotion-4 h6 {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-4:hover,
+.emotion-4:focus,
+.emotion-4.active {
+  outline: none;
+}
+
+.emotion-4:hover:not(.active) h5,
+.emotion-4:hover:not(.active) h6 {
+  color: var(--theme-ui-colors-tints-light-50);
+}
+
+.emotion-4:focus,
+.emotion-4:focus:not(.active) {
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-4.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={7}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+  <div
+    className="flex tabs-collection-items emotion-3"
+  >
+    <button
+      className="tabs-item active emotion-4"
+      onClick={[Function]}
+      value={0}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 1
+      </h6>
+    </button>
+    <button
+      className="tabs-item  emotion-4"
+      onClick={[Function]}
+      value={1}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 2
+      </h6>
+    </button>
+    <button
+      className="tabs-item  emotion-4"
+      onClick={[Function]}
+      value={2}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 3
+      </h6>
+    </button>
+    <button
+      className="tabs-item  emotion-4"
+      onClick={[Function]}
+      value={3}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 4
+      </h6>
+    </button>
+    <button
+      className="tabs-item  emotion-4"
+      onClick={[Function]}
+      value={4}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 5
+      </h6>
+    </button>
+  </div>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={1}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+</div>
+`;
+
+exports[`Tabs collection Render (default) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .tabs-collection-items {
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-flex: 1;
+  -webkit-flex-grow: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  gap: 0;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  -webkit-flex: 1 0;
+  -ms-flex: 1 0;
+  flex: 1 0;
+}
+
+.emotion-0 .tabs-item:not(.active) {
+  border-bottom: 2px solid;
+  padding-bottom: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 button {
+  -webkit-flex: inherit;
+  -ms-flex: inherit;
+  flex: inherit;
+  text-align: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-0 .tabs-collection-items>.tabs-item:not(.active) {
+  border-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding-left: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-right: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  outline: 0;
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-family: inherit;
+  opacity: 60%;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.emotion-1 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1:hover,
+.emotion-1:focus,
+.emotion-1.active {
+  opacity: 100%;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-family: inherit;
+  background-color: transparent;
+  cursor: pointer;
+  padding-left: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-right: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-top: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-bottom: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+}
+
+.emotion-4 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-4 h5,
+.emotion-4 h6 {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-4:hover,
+.emotion-4:focus,
+.emotion-4.active {
+  outline: none;
+}
+
+.emotion-4:not(.active):hover h5,
+.emotion-4:not(.active):hover h6 {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4:focus,
+.emotion-4:focus:not(.active) {
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  padding-left: calc(clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px) - 2px);
+  padding-right: calc(clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px) - 2px);
+  padding-top: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+  padding-bottom: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+}
+
+.emotion-4.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={7}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+  <div
+    className="flex tabs-collection-items emotion-3"
+  >
+    <button
+      className="tabs-item active emotion-4"
+      onClick={[Function]}
+      value={0}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 1
+      </h6>
+    </button>
+    <button
+      className="tabs-item  emotion-4"
+      onClick={[Function]}
+      value={1}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 2
+      </h6>
+    </button>
+  </div>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={1}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+</div>
+`;
+
+exports[`Tabs collection Render (empty tabs) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .tabs-collection-items {
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-flex: 1;
+  -webkit-flex-grow: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  gap: 0;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  -webkit-flex: 1 0;
+  -ms-flex: 1 0;
+  flex: 1 0;
+}
+
+.emotion-0 .tabs-item:not(.active) {
+  border-bottom: 2px solid;
+  padding-bottom: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 button {
+  -webkit-flex: inherit;
+  -ms-flex: inherit;
+  flex: inherit;
+  text-align: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-0 .tabs-collection-items>.tabs-item:not(.active) {
+  border-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <div
+    className="flex tabs-collection-items emotion-1"
+  />
+</div>
+`;
+
+exports[`Tabs collection Render (visible) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .tabs-collection-items {
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-flex: 1;
+  -webkit-flex-grow: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  gap: 0;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  -webkit-flex: 1 0;
+  -ms-flex: 1 0;
+  flex: 1 0;
+}
+
+.emotion-0 .tabs-item:not(.active) {
+  border-bottom: 2px solid;
+  padding-bottom: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 button {
+  -webkit-flex: inherit;
+  -ms-flex: inherit;
+  flex: inherit;
+  text-align: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-0 .tabs-collection-items>.tabs-item:not(.active) {
+  border-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding-left: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-right: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  outline: 0;
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-family: inherit;
+  opacity: 60%;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.emotion-1 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1:hover,
+.emotion-1:focus,
+.emotion-1.active {
+  opacity: 100%;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-family: inherit;
+  background-color: transparent;
+  cursor: pointer;
+  padding-left: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-right: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-top: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-bottom: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+}
+
+.emotion-4 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-4 h5,
+.emotion-4 h6 {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-4:hover,
+.emotion-4:focus,
+.emotion-4.active {
+  outline: none;
+}
+
+.emotion-4:not(.active):hover h5,
+.emotion-4:not(.active):hover h6 {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4:focus,
+.emotion-4:focus:not(.active) {
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  padding-left: calc(clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px) - 2px);
+  padding-right: calc(clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px) - 2px);
+  padding-top: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+  padding-bottom: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+}
+
+.emotion-4.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={7}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+  <div
+    className="flex tabs-collection-items emotion-3"
+  >
+    <button
+      className="tabs-item active emotion-4"
+      onClick={[Function]}
+      value={0}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 1
+      </h6>
+    </button>
+    <button
+      className="tabs-item  emotion-4"
+      onClick={[Function]}
+      value={1}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 2
+      </h6>
+    </button>
+  </div>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={1}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+</div>
+`;
+
+exports[`Tabs collection Render (visible, changed start position) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .tabs-collection-items {
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-flex: 1;
+  -webkit-flex-grow: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  gap: 0;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  -webkit-flex: 1 0;
+  -ms-flex: 1 0;
+  flex: 1 0;
+}
+
+.emotion-0 .tabs-item:not(.active) {
+  border-bottom: 2px solid;
+  padding-bottom: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 button {
+  -webkit-flex: inherit;
+  -ms-flex: inherit;
+  flex: inherit;
+  text-align: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-0 .tabs-collection-items>.tabs-item:not(.active) {
+  border-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding-left: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-right: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  outline: 0;
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-family: inherit;
+  opacity: 60%;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.emotion-1 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1:hover,
+.emotion-1:focus,
+.emotion-1.active {
+  opacity: 100%;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-family: inherit;
+  background-color: transparent;
+  cursor: pointer;
+  padding-left: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-right: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-top: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-bottom: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+}
+
+.emotion-4 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-4 h5,
+.emotion-4 h6 {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-4:hover,
+.emotion-4:focus,
+.emotion-4.active {
+  outline: none;
+}
+
+.emotion-4:not(.active):hover h5,
+.emotion-4:not(.active):hover h6 {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4:focus,
+.emotion-4:focus:not(.active) {
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  padding-left: calc(clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px) - 2px);
+  padding-right: calc(clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px) - 2px);
+  padding-top: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+  padding-bottom: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+}
+
+.emotion-4.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={1}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+  <div
+    className="flex tabs-collection-items emotion-3"
+  >
+    <button
+      className="tabs-item active emotion-4"
+      onClick={[Function]}
+      value={2}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 3
+      </h6>
+    </button>
+    <button
+      className="tabs-item  emotion-4"
+      onClick={[Function]}
+      value={3}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 4
+      </h6>
+    </button>
+    <button
+      className="tabs-item  emotion-4"
+      onClick={[Function]}
+      value={4}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 5
+      </h6>
+    </button>
+    <button
+      className="tabs-item  emotion-4"
+      onClick={[Function]}
+      value={5}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 6
+      </h6>
+    </button>
+    <button
+      className="tabs-item  emotion-4"
+      onClick={[Function]}
+      value={6}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 7
+      </h6>
+    </button>
+  </div>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={3}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+</div>
+`;
+
+exports[`Tabs collection Render (visible, id) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .tabs-collection-items {
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  -webkit-box-flex: 1;
+  -webkit-flex-grow: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  gap: 0;
+  -webkit-align-items: stretch;
+  -webkit-box-align: stretch;
+  -ms-flex-align: stretch;
+  align-items: stretch;
+  -webkit-flex: 1 0;
+  -ms-flex: 1 0;
+  flex: 1 0;
+}
+
+.emotion-0 .tabs-item:not(.active) {
+  border-bottom: 2px solid;
+  padding-bottom: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 button {
+  -webkit-flex: inherit;
+  -ms-flex: inherit;
+  flex: inherit;
+  text-align: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-0 .tabs-collection-items>.tabs-item:not(.active) {
+  border-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  padding-left: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-right: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  outline: 0;
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-family: inherit;
+  opacity: 60%;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.emotion-1 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1:hover,
+.emotion-1:focus,
+.emotion-1.active {
+  opacity: 100%;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 20px;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  font-family: inherit;
+  background-color: transparent;
+  cursor: pointer;
+  padding-left: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-right: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-top: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-bottom: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+}
+
+.emotion-4 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-4 h5,
+.emotion-4 h6 {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-4:hover,
+.emotion-4:focus,
+.emotion-4.active {
+  outline: none;
+}
+
+.emotion-4:not(.active):hover h5,
+.emotion-4:not(.active):hover h6 {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4:focus,
+.emotion-4:focus:not(.active) {
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  padding-left: calc(clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px) - 2px);
+  padding-right: calc(clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px) - 2px);
+  padding-top: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+  padding-bottom: calc(clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px) - 2px);
+}
+
+.emotion-4.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={0}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+  <div
+    className="flex tabs-collection-items emotion-3"
+  >
+    <button
+      className="tabs-item active emotion-4"
+      onClick={[Function]}
+      value={1}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 2
+      </h6>
+    </button>
+    <button
+      className="tabs-item  emotion-4"
+      onClick={[Function]}
+      value={2}
+    >
+      <h6
+        className="dynamic-heading dynamic-headline headline-s emotion-5"
+      >
+        Tab title 3
+      </h6>
+    </button>
+  </div>
+  <button
+    className="emotion-1"
+    onClick={[Function]}
+    value={2}
+  >
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </button>
+</div>
+`;

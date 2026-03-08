@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": [
+        "./variations/*",
+        "./packages/idx-design-system/*",
+        "./packages/idx-puck-connector/*",
+        "./packages/idx-next-drupal-connector/*",
+        "./*"
+      ],
+      "test-utils": ["test/test-utils"]
+    },
+    "target": "es5",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "baseUrl": "./",
+    "incremental": true,
+    "strict": false,
+    "jsx": "react-jsx",
+    "jsxImportSource": "@theme-ui/core",
+    "types": ["jest", "@testing-library/jest-dom", "@emotion/jest"]
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", "**/*.js", "**/*.jsx"],
+  "exclude": ["node_modules"]
+}

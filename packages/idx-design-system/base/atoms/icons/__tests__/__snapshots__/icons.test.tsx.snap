@@ -1,0 +1,31 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Icons renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 100px;
+}
+
+<div
+  className="div emotion-0"
+>
+  <img
+    alt="test-icon"
+    data-nimg="1"
+    decoding="async"
+    height={100}
+    loading="lazy"
+    onError={[Function]}
+    onLoad={[Function]}
+    src="/assets/icons/icon-test-light.svg"
+    style={
+      {
+        "color": "transparent",
+      }
+    }
+    width={100}
+  />
+</div>
+`;

@@ -1,0 +1,751 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`BreadcrumbActive displays link 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0.004807692307692308 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-breadcrumb-active emotion-0"
+  href="/test"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`BreadcrumbActive renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0.004807692307692308 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-breadcrumb-active emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`BreadcrumbActive renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0.004807692307692308 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-breadcrumb-active test emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`BreadcrumbDefault displays link 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0.004807692307692308 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-breadcrumb-default emotion-0"
+  href="/test"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`BreadcrumbDefault renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0.004807692307692308 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-breadcrumb-default emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`BreadcrumbDefault renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0.004807692307692308 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-breadcrumb-default test emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`Link Component applies target 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<a
+  className="link emotion-0"
+  href="/path"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  test
+</a>
+`;
+
+exports[`Link Component applies the correct variant style 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<a
+  className="link-custom emotion-0"
+  href="/path"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Styled Link
+</a>
+`;
+
+exports[`Link Component renders classname correctly 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<a
+  className="link test emotion-0"
+  href="/path"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Example Link
+</a>
+`;
+
+exports[`Link Component renders correctly 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<a
+  className="link emotion-0"
+  href="/path"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Example Link
+</a>
+`;
+
+exports[`Link Component renders with active and variant classes when active prop is true and variant is set 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<a
+  className="active link-custom test emotion-0"
+  href="/path"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Active Link
+</a>
+`;
+
+exports[`Link Component renders with active and variant classes when active prop is true and variant is set with onClick 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  target="_self"
+>
+  <button
+    className="active link-button test emotion-0"
+    onClick={[Function]}
+    title=""
+  >
+    Active Link
+  </button>
+</a>
+`;
+
+exports[`Link Component renders with active class when active prop is true 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<a
+  className="active link emotion-0"
+  href="/path"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Active Link
+</a>
+`;
+
+exports[`Link Component renders with active class when active prop is true with onClick 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding: 0;
+  background-color: transparent;
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  target="_self"
+>
+  <button
+    className="active link-button emotion-0"
+    onClick={[Function]}
+    title=""
+  >
+    Active Link
+  </button>
+</a>
+`;
+
+exports[`Link Component renders with classes when onClick and not active 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  target="_self"
+>
+  <button
+    className="link-button test emotion-0"
+    onClick={[Function]}
+    title=""
+  >
+    Active Link
+  </button>
+</a>
+`;
+
+exports[`Link Component renders with styles prop applies styles 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: var(--theme-ui-colors-base-5);
+}
+
+<a
+  className="link emotion-0"
+  href="/path"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Active Link
+</a>
+`;
+
+exports[`NavigationL displays link 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-navigation-l emotion-0"
+  href="/test"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`NavigationL renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-navigation-l emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`NavigationL renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-navigation-l test emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`NavigationM displays link 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-navigation-m emotion-0"
+  href="/test"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`NavigationM renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-navigation-m emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`NavigationM renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-navigation-m test emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`NavigationS displays link 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0.004807692307692308 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-navigation-s emotion-0"
+  href="/test"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`NavigationS renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0.004807692307692308 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-navigation-s emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`NavigationS renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0.004807692307692308 * (100vw - 768px))), 20px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-navigation-s test emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`Tag displays link 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  display: inline-block;
+  letter-spacing: clamp(0.8px, calc(0.8px + calc(0 * (100vw - 768px))), 0.8px);
+  text-transform: uppercase;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-tag-default emotion-0"
+  href="/test"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`Tag renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  display: inline-block;
+  letter-spacing: clamp(0.8px, calc(0.8px + calc(0 * (100vw - 768px))), 0.8px);
+  text-transform: uppercase;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-tag-default emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;
+
+exports[`Tag renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  display: inline-block;
+  letter-spacing: clamp(0.8px, calc(0.8px + calc(0 * (100vw - 768px))), 0.8px);
+  text-transform: uppercase;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+<a
+  className="link-tag-default test emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Test
+</a>
+`;

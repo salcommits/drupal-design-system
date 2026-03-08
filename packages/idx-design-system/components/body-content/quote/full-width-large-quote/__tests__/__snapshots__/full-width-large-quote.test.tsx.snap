@@ -1,0 +1,1179 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`FullWidthLargeQuote render with default props 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: small2;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: medium3;
+  padding-right: medium3;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-1 {
+    grid-gap: small3;
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-1 {
+    grid-gap: small1;
+  }
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 2;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 8;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small3;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+<div>
+  <div
+    class="container emotion-0"
+  >
+    <div
+      class="grid emotion-1"
+    >
+      <div
+        class="column offset emotion-2"
+      />
+      <div
+        class="column emotion-3"
+      >
+        <div
+          class="div emotion-4"
+        >
+          <div
+            class="flex emotion-5"
+          >
+            <div
+              class="flex quote-text quote-position-left emotion-5"
+            >
+              <div
+                class="div quote-text-quote emotion-4"
+              >
+                <span
+                  class="quote-l dynamic-quote emotion-8"
+                >
+                  “
+                  Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                  ”
+                </span>
+              </div>
+              <div
+                class="flex quote-text-author quote-position-left emotion-5"
+              >
+                <h6
+                  class="dynamic-heading dynamic-headline headline-s emotion-10"
+                >
+                  Author
+                </h6>
+                <p
+                  class="body-s emotion-11"
+                >
+                  Title
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`FullWidthLargeQuote renders with dark mode 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-1 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-1 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 2;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 8;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-top: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+  padding-bottom: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-5 .quote-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+}
+
+.emotion-5 .quote-position-left {
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.emotion-5 .quote-position-center {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  text-align: center;
+}
+
+.emotion-5 .quote-text-author {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(4px, calc(4px + calc(0 * (100vw - 768px))), 4px);
+}
+
+.emotion-5 .quote-text-quote span,
+.emotion-5 .quote-text-author * {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-11 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="container emotion-0"
+>
+  <div
+    className="grid emotion-1"
+  >
+    <div
+      className="column offset emotion-2"
+    />
+    <div
+      className="column emotion-3"
+    >
+      <div
+        className="div emotion-4"
+      >
+        <div
+          className="flex emotion-5"
+        >
+          <div
+            className="flex quote-text quote-position-left emotion-6"
+          >
+            <div
+              className="div quote-text-quote emotion-7"
+            >
+              <span
+                className="quote-l dynamic-quote emotion-8"
+              >
+                “
+                Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                ”
+              </span>
+            </div>
+            <div
+              className="flex quote-text-author quote-position-left emotion-6"
+            >
+              <h6
+                className="dynamic-heading dynamic-headline headline-s emotion-10"
+              >
+                Author
+              </h6>
+              <p
+                className="body-s emotion-11"
+              >
+                Title
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`FullWidthLargeQuote renders with large size 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-1 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-1 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 2;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 8;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-top: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+  padding-bottom: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-5 .quote-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+}
+
+.emotion-5 .quote-position-left {
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.emotion-5 .quote-position-center {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  text-align: center;
+}
+
+.emotion-5 .quote-text-author {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(4px, calc(4px + calc(0 * (100vw - 768px))), 4px);
+}
+
+.emotion-5 .quote-text-quote span,
+.emotion-5 .quote-text-author * {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-11 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="container emotion-0"
+>
+  <div
+    className="grid emotion-1"
+  >
+    <div
+      className="column offset emotion-2"
+    />
+    <div
+      className="column emotion-3"
+    >
+      <div
+        className="div emotion-4"
+      >
+        <div
+          className="flex emotion-5"
+        >
+          <div
+            className="flex quote-text quote-position-left emotion-6"
+          >
+            <div
+              className="div quote-text-quote emotion-7"
+            >
+              <span
+                className="quote-l dynamic-quote emotion-8"
+              >
+                “
+                Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                ”
+              </span>
+            </div>
+            <div
+              className="flex quote-text-author quote-position-left emotion-6"
+            >
+              <h6
+                className="dynamic-heading dynamic-headline headline-s emotion-10"
+              >
+                Author
+              </h6>
+              <p
+                className="body-s emotion-11"
+              >
+                Title
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`FullWidthLargeQuote renders with left variation 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-1 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-1 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 2;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 8;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-top: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+  padding-bottom: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-5 .quote-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+}
+
+.emotion-5 .quote-position-left {
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.emotion-5 .quote-position-center {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  text-align: center;
+}
+
+.emotion-5 .quote-text-author {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(4px, calc(4px + calc(0 * (100vw - 768px))), 4px);
+}
+
+.emotion-5 .quote-text-quote span,
+.emotion-5 .quote-text-author * {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-11 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="container emotion-0"
+>
+  <div
+    className="grid emotion-1"
+  >
+    <div
+      className="column offset emotion-2"
+    />
+    <div
+      className="column emotion-3"
+    >
+      <div
+        className="div emotion-4"
+      >
+        <div
+          className="flex emotion-5"
+        >
+          <div
+            className="flex quote-text quote-position-left emotion-6"
+          >
+            <div
+              className="div quote-text-quote emotion-7"
+            >
+              <span
+                className="quote-l dynamic-quote emotion-8"
+              >
+                “
+                Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                ”
+              </span>
+            </div>
+            <div
+              className="flex quote-text-author quote-position-left emotion-6"
+            >
+              <h6
+                className="dynamic-heading dynamic-headline headline-s emotion-10"
+              >
+                Author
+              </h6>
+              <p
+                className="body-s emotion-11"
+              >
+                Title
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`FullWidthLargeQuote renders with medium size 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-1 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-1 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 2;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 8;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-top: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+  padding-bottom: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-5 .quote-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+}
+
+.emotion-5 .quote-position-left {
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.emotion-5 .quote-position-center {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  text-align: center;
+}
+
+.emotion-5 .quote-text-author {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(4px, calc(4px + calc(0 * (100vw - 768px))), 4px);
+}
+
+.emotion-5 .quote-text-quote span,
+.emotion-5 .quote-text-author * {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  line-height: clamp(24px, calc(24px + calc(0.019230769230769232 * (100vw - 768px))), 40px);
+  display: inline-block;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-11 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="container emotion-0"
+>
+  <div
+    className="grid emotion-1"
+  >
+    <div
+      className="column offset emotion-2"
+    />
+    <div
+      className="column emotion-3"
+    >
+      <div
+        className="div emotion-4"
+      >
+        <div
+          className="flex emotion-5"
+        >
+          <div
+            className="flex quote-text quote-position-left emotion-6"
+          >
+            <div
+              className="div quote-text-quote emotion-7"
+            >
+              <span
+                className="quote-m dynamic-quote emotion-8"
+              >
+                “
+                Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                ”
+              </span>
+            </div>
+            <div
+              className="flex quote-text-author quote-position-left emotion-6"
+            >
+              <h6
+                className="dynamic-heading dynamic-headline headline-s emotion-10"
+              >
+                Author
+              </h6>
+              <p
+                className="body-s emotion-11"
+              >
+                Title
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

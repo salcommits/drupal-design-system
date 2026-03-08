@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Copyright renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-1 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+<div
+  className="div emotion-0"
+>
+  <p
+    className="body-xs emotion-1"
+  >
+    © 2024 Copyright Company
+  </p>
+</div>
+`;

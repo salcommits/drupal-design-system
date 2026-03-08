@@ -1,0 +1,705 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Breadcrumb Items (dark) renders empty links 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  margin: -2px;
+  overflow-x: hidden;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+}
+
+.emotion-0 .breadcrumb-collection-mobile {
+  position: relative;
+}
+
+.emotion-0 .breadcrumb-collection-mobile:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -1px;
+  height: 100%;
+  width: 80px;
+  pointer-events: none;
+}
+
+.emotion-0 nav {
+  white-space: nowrap;
+  overflow-x: scroll;
+  padding: 2px;
+  padding-right: 40px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 nav {
+    white-space: normal;
+    overflow-x: visible;
+    padding-right: 2px;
+  }
+}
+
+.emotion-0 nav::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    -webkit-align-self: inherit;
+    -ms-flex-item-align: inherit;
+    align-self: inherit;
+  }
+}
+
+.emotion-0 .breadcrumb-collection-mobile:after {
+  background: linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 100%);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="div breadcrumb-collection-mobile emotion-1"
+  >
+    <nav />
+  </div>
+</div>
+`;
+
+exports[`Breadcrumb Items (dark) renders links 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  margin: -2px;
+  overflow-x: hidden;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+}
+
+.emotion-0 .breadcrumb-collection-mobile {
+  position: relative;
+}
+
+.emotion-0 .breadcrumb-collection-mobile:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -1px;
+  height: 100%;
+  width: 80px;
+  pointer-events: none;
+}
+
+.emotion-0 nav {
+  white-space: nowrap;
+  overflow-x: scroll;
+  padding: 2px;
+  padding-right: 40px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 nav {
+    white-space: normal;
+    overflow-x: visible;
+    padding-right: 2px;
+  }
+}
+
+.emotion-0 nav::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    -webkit-align-self: inherit;
+    -ms-flex-item-align: inherit;
+    align-self: inherit;
+  }
+}
+
+.emotion-0 .breadcrumb-collection-mobile:after {
+  background: linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 100%);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-align-items: flex-end;
+  -webkit-box-align: flex-end;
+  -ms-flex-align: flex-end;
+  align-items: flex-end;
+  font-size: 16px;
+  line-height: 20px;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  outline-offset: 0;
+  font-weight: 400;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  padding-right: 0;
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-2:hover {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2:focus {
+  color: var(--theme-ui-colors-base-3);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  height: 20px;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-align-items: flex-end;
+  -webkit-box-align: flex-end;
+  -ms-flex-align: flex-end;
+  align-items: flex-end;
+  font-size: 16px;
+  line-height: 20px;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  outline-offset: 0;
+  font-weight: 600;
+  color: var(--theme-ui-colors-base-5);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="div breadcrumb-collection-mobile emotion-1"
+  >
+    <nav>
+      <a
+        className="emotion-2"
+        href="/"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Breadcrumb 1
+        <div
+          className="div emotion-3"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-light.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </a>
+      <a
+        className="emotion-2"
+        href="/"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Breadcrumb 2
+        <div
+          className="div emotion-3"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-light.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </a>
+      <a
+        className="emotion-2"
+        href="/"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Breadcrumb 3
+        <div
+          className="div emotion-3"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-light.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </a>
+      <a
+        className="emotion-2"
+        href="/"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Breadcrumb 4
+        <div
+          className="div emotion-3"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-light.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </a>
+      <div
+        className="emotion-10"
+      >
+        Breadcrumb 5
+      </div>
+    </nav>
+  </div>
+</div>
+`;
+
+exports[`Breadcrumb Items (light) renders empty links 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  margin: -2px;
+  overflow-x: hidden;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+}
+
+.emotion-0 .breadcrumb-collection-mobile {
+  position: relative;
+}
+
+.emotion-0 .breadcrumb-collection-mobile:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -1px;
+  height: 100%;
+  width: 80px;
+  pointer-events: none;
+}
+
+.emotion-0 nav {
+  white-space: nowrap;
+  overflow-x: scroll;
+  padding: 2px;
+  padding-right: 40px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 nav {
+    white-space: normal;
+    overflow-x: visible;
+    padding-right: 2px;
+  }
+}
+
+.emotion-0 nav::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    -webkit-align-self: inherit;
+    -ms-flex-item-align: inherit;
+    align-self: inherit;
+  }
+}
+
+.emotion-0 .breadcrumb-collection-mobile:after {
+  background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,1) 100%);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="div emotion-1"
+  >
+    <nav />
+  </div>
+</div>
+`;
+
+exports[`Breadcrumb Items (light) renders links 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  margin: -2px;
+  overflow-x: hidden;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+}
+
+.emotion-0 .breadcrumb-collection-mobile {
+  position: relative;
+}
+
+.emotion-0 .breadcrumb-collection-mobile:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -1px;
+  height: 100%;
+  width: 80px;
+  pointer-events: none;
+}
+
+.emotion-0 nav {
+  white-space: nowrap;
+  overflow-x: scroll;
+  padding: 2px;
+  padding-right: 40px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 nav {
+    white-space: normal;
+    overflow-x: visible;
+    padding-right: 2px;
+  }
+}
+
+.emotion-0 nav::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    -webkit-align-self: inherit;
+    -ms-flex-item-align: inherit;
+    align-self: inherit;
+  }
+}
+
+.emotion-0 .breadcrumb-collection-mobile:after {
+  background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,1) 100%);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-align-items: flex-end;
+  -webkit-box-align: flex-end;
+  -ms-flex-align: flex-end;
+  align-items: flex-end;
+  font-size: 16px;
+  line-height: 20px;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  outline-offset: 0;
+  font-weight: 400;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  padding-right: 0;
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-2:hover {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-2:focus {
+  color: var(--theme-ui-colors-base-2);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  height: 20px;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-align-items: flex-end;
+  -webkit-box-align: flex-end;
+  -ms-flex-align: flex-end;
+  align-items: flex-end;
+  font-size: 16px;
+  line-height: 20px;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  outline-offset: 0;
+  font-weight: 600;
+  color: var(--theme-ui-colors-base-1);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="div breadcrumb-collection-mobile emotion-1"
+  >
+    <nav>
+      <a
+        className="emotion-2"
+        href="/"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Breadcrumb 1
+        <div
+          className="div emotion-3"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-dark.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </a>
+      <a
+        className="emotion-2"
+        href="/"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Breadcrumb 2
+        <div
+          className="div emotion-3"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-dark.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </a>
+      <a
+        className="emotion-2"
+        href="/"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Breadcrumb 3
+        <div
+          className="div emotion-3"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-dark.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </a>
+      <a
+        className="emotion-2"
+        href="/"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Breadcrumb 4
+        <div
+          className="div emotion-3"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-dark.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </a>
+      <div
+        className="emotion-10"
+      >
+        Breadcrumb 5
+      </div>
+    </nav>
+  </div>
+</div>
+`;

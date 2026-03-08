@@ -1,0 +1,12 @@
+{
+  "name": "@idx/next-drupal-connector",
+  "version": "0.0.1",
+  "dependencies": {
+    "@idx/design-system": "0.0.1"
+  },
+  "peerDependencies": {
+    "next": "^13",
+    "next-drupal": "^1.6.0"
+  },
+  "gitHead": "25b6ab6c663eb9a6020a6e431e9ef58e6b6ea7da"
+}

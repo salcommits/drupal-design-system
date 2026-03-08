@@ -1,0 +1,79 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Quote - Quote Image",
+        "id": "Section-quoteImage",
+        "darkMode": "no",
+        "width": "container",
+        "padding": false
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Quote - Full width large quote",
+        "id": "Section-fullWidthLargeQuote",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.1"
+          },
+          "dark": {
+            "backgroundColor": "base.5"
+          }
+        },
+        "width": "container",
+        "padding": false
+      }
+    }
+  ],
+  "root": {
+    "title": "Quote",
+    "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=95-3082&mode=design&t=MoTyFDkUozH4aptg-0"
+  },
+  "zones": {
+    "Section-fullWidthLargeQuote:light": [
+      {
+        "type": "FullWidthLargeQuote",
+        "props": {
+          "mode": "dark",
+          "id": "FullWidthLargeQuote-component-light",
+          "author": "Author",
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "title": "Title",
+          "size": {
+            "variant": "l",
+            "defaultValue": "l"
+          },
+          "quote": "Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit."
+        }
+      }
+    ],
+    "Section-quoteImage:light": [
+      {
+        "type": "QuoteImage",
+        "props": {
+          "image": "/assets/images/common/placeholder_1312x700.png",
+          "imageAlt": "The placeholder image.",
+          "quote": "Erat id ut ullamcorper condimentum aenean vitae. Lorem ipsum dolor sit amet consectetur. Montes eget eros cursus in gravida accumsan sit dict.",
+          "size": {
+            "variant": "m",
+            "defaultValue": "m"
+          },
+          "author": "Author",
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "title": "Title",
+          "id": "QuoteImage-component-light"
+        }
+      }
+    ]
+  }
+}

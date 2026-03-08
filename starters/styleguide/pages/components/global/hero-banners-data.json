@@ -1,0 +1,72 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Hero Banner - Simple Hero Banner",
+        "id": "Section-simpleHeroBanner",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "full",
+        "padding": false
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Hero Banners",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=3158%3A16753&mode=design&t=A6oFHY7ZcYSGRMa3-1"
+    }
+  },
+  "zones": {
+    "Section-simpleHeroBanner:light": [
+      {
+        "type": "SimpleHeroBanner",
+        "props": {
+          "mode": "light",
+          "id": "SimpleHeroBanner-component-light",
+          "links": [
+            { "title": "About" },
+            { "title": "Our Products" },
+            { "title": "Our Services" },
+            { "title": "Sustainability" },
+            { "title": "Careers" },
+            { "title": "Media" },
+            {
+              "title": "Contact",
+              "children": [
+                { "title": "Child 1" },
+                { "title": "Child 2" },
+                { "title": "Child 3" },
+                { "title": "Child 4" },
+                { "title": "Child 5" }
+              ]
+            }
+          ],
+          "image": "/assets/images/common/placeholder_1600x480.png",
+          "imageAlt": "The placeholder image.",
+          "height": "800",
+          "heightType": "px",
+          "title": "Simple hero banner",
+          "subTitle": "Image or video background",
+          "buttons": [
+            {
+              "label": "Watch full video",
+              "variant": "primary",
+              "button": "PlayButton"
+            },
+            {
+              "label": "Pause",
+              "variant": "tertiary",
+              "button": "PauseButton"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

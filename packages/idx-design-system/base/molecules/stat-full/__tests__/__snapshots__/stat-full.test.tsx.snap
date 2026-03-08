@@ -1,0 +1,322 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Stat Full item is all props optional 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  color: var(--theme-ui-colors-base-2);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  text-align: left;
+}
+
+.emotion-0 .align-left {
+  margin-top: auto;
+}
+
+.emotion-0 .align-left a>div {
+  padding-left: 0px;
+}
+
+.emotion-0 .wrapper {
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.emotion-0 .icon-wrapper {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  padding-right: 0px;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  text-align: left;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: 0;
+  text-align: left;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <div
+    className="flex wrapper emotion-1"
+  >
+    <div
+      className="flex wrapper emotion-1"
+    >
+      <div
+        className="flex wrapper emotion-1"
+      >
+        <div
+          className="flex icon-wrapper emotion-4"
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="div align-left emotion-5"
+  />
+</div>
+`;
+
+exports[`Stat Full item renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  color: var(--theme-ui-colors-base-2);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  text-align: left;
+}
+
+.emotion-0 .align-left {
+  margin-top: auto;
+}
+
+.emotion-0 .align-left a>div {
+  padding-left: 0px;
+}
+
+.emotion-0 .wrapper {
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.emotion-0 .icon-wrapper {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  padding-right: 0px;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  text-align: left;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: 0;
+  text-align: left;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(32px, calc(32px + calc(0.057692307692307696 * (100vw - 768px))), 80px);
+  line-height: clamp(40px, calc(40px + calc(0.057692307692307696 * (100vw - 768px))), 88px);
+  display: inline-block;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-7 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <div
+    className="flex wrapper emotion-1"
+  >
+    <div
+      className="flex wrapper emotion-1"
+    >
+      <div
+        className="flex wrapper emotion-1"
+      >
+        <div
+          className="flex icon-wrapper emotion-4"
+        >
+          <img
+            alt="pictogram-icon"
+            data-nimg="1"
+            decoding="async"
+            height={48}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/pictograms/pictogram-pictogram-dark.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={48}
+          />
+        </div>
+        <span
+          className="stat-l emotion-5"
+        >
+          stat
+        </span>
+      </div>
+      <p
+        className="body-m-bold emotion-6"
+      >
+        title
+      </p>
+    </div>
+    <p
+      className="body-s emotion-7"
+    >
+      description
+    </p>
+  </div>
+  <div
+    className="div align-left emotion-8"
+  />
+</div>
+`;

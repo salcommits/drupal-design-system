@@ -1,0 +1,6290 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SimpleHeroBanner renders with align set to left 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .simple-hero-banner-image {
+  max-height: 212px;
+  position: relative;
+  z-index: 100;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-image img {
+  width: 100%;
+  max-height: 212px;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-flex {
+  gap: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-flex {
+    gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .offset {
+    grid-column: span 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .offset {
+    grid-column: span 1;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text {
+  padding-top: unset;
+  padding-bottom: unset;
+  padding-left: unset;
+  padding-right: unset;
+  top: unset;
+  left: unset;
+  right: unset;
+  bottom: unset;
+  z-index: 100;
+  background: unset;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+    padding-left: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    padding-right: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(28px, calc(28px + calc(0.04326923076923077 * (100vw - 768px))), 64px);
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text .container {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-grid {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text h1,
+.emotion-0 h2,
+.emotion-0 h3,
+.emotion-0 h4,
+.emotion-0 h5,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-1);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text h1,
+  .emotion-0 h2,
+  .emotion-0 h3,
+  .emotion-0 h4,
+  .emotion-0 h5,
+  .emotion-0 p {
+    color: var(--theme-ui-colors-base-5);
+  }
+}
+
+.emotion-0 simple-hero-banner-text-flex {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-items {
+  padding-top: 24px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  padding-right: 28px;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items {
+    padding-top: unset;
+    padding-bottom: unset;
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items h1,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    width: auto;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons button {
+  width: 100%;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons button {
+    width: auto;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+.emotion-1 {
+  min-height: 128px;
+  position: absolute;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 100%;
+  scroll-background: base.1;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: fixed;
+  -webkit-transition: top 0.4s ease-out;
+  transition: top 0.4s ease-out;
+  z-index: 500;
+  max-height: 64px;
+  position: relative;
+  z-index: 499;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    max-height: 78px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    max-height: 128px;
+  }
+}
+
+.emotion-2 .level-2,
+.emotion-2 .level-3 {
+  display: none;
+  position: absolute;
+}
+
+.emotion-2 div {
+  position: relative;
+}
+
+.emotion-2 div:hover>.level-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-1);
+  min-width: 236px;
+}
+
+.emotion-2 div:hover>.level-2 a {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2 div:hover>.level-2 a.active {
+  border-left-color: var(--theme-ui-colors-base-5);
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.emotion-2 div:hover>.level-2 a:hover {
+  background: var(--theme-ui-colors-tints-light-10);
+}
+
+.emotion-2 div:hover>.level-2 a:focus {
+  border-color: var(--theme-ui-colors-base-5);
+  border-width: 2px;
+}
+
+.emotion-2 .header-navigation-position-right .navigation-item:last-child:hover .level-2 {
+  right: 0;
+}
+
+.emotion-2 div:hover>.level-2 div {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 div:hover>.level-2 div a {
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-top: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-bottom: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  min-height: small2;
+  width: 100%;
+}
+
+.emotion-2 .level-2 div:hover>.level-3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-3);
+  min-width: 236px;
+}
+
+.emotion-2 searchStyles {
+  width: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 searchStyles {
+    padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  }
+}
+
+.emotion-2 .header-wrapper-flex {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-2 .header-navigation,
+.emotion-2 .header-navigation-position {
+  width: 100%;
+}
+
+.emotion-2 .header-navigation-flex {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 .header-navigation-position-left {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 .header-navigation-position-center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-2 .header-navigation-position-right {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 224px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    text-align: right;
+  }
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 800px;
+}
+
+.emotion-9 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  text-align: left;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  text-align: left;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+.emotion-18 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-18 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<div>
+  <div
+    class="div simple-hero-banner emotion-0"
+  >
+    <header
+      class="emotion-1"
+    >
+      <div
+        class="div emotion-2"
+      >
+        <div
+          class="flex header-wrapper-flex emotion-3"
+        >
+          <div
+            class="div emotion-4"
+          >
+            <a
+              href="/"
+            >
+              <div
+                class="div emotion-5"
+              >
+                <img
+                  alt=""
+                  data-nimg="1"
+                  decoding="async"
+                  height="80"
+                  loading="lazy"
+                  src="/assets/logo/logo-light.svg"
+                  style="color: transparent;"
+                  width="176"
+                />
+              </div>
+            </a>
+          </div>
+          <div
+            class="div header-navigation emotion-6"
+          >
+            <div
+              class="flex header-navigation-flex emotion-3"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+    <div
+      class="div simple-hero-banner-image emotion-8"
+    >
+      <img
+        alt="The placeholder image."
+        class="emotion-9"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75"
+        srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75 3840w"
+        style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+      />
+    </div>
+    <div
+      class="div simple-hero-banner-text emotion-10"
+    >
+      <div
+        class="container emotion-11"
+      >
+        <div
+          class="grid simple-hero-banner-text-grid emotion-12"
+        >
+          <div
+            class="column offset emotion-13"
+          />
+          <div
+            class="column emotion-14"
+          >
+            <div
+              class="flex simple-hero-banner-text-flex emotion-15"
+            >
+              <div
+                class="flex simple-hero-banner-text-items emotion-16"
+              >
+                <h1
+                  class="display-l emotion-17"
+                >
+                  Full width page banner
+                </h1>
+                <p
+                  class="body-l emotion-18"
+                >
+                  Image or video background
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SimpleHeroBanner renders with buttons 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .simple-hero-banner-image {
+  max-height: 212px;
+  position: relative;
+  z-index: 100;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-image img {
+  width: 100%;
+  max-height: 212px;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-flex {
+  gap: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-flex {
+    gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .offset {
+    grid-column: span 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .offset {
+    grid-column: span 1;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text {
+  padding-top: unset;
+  padding-bottom: unset;
+  padding-left: unset;
+  padding-right: unset;
+  top: unset;
+  left: unset;
+  right: unset;
+  bottom: unset;
+  z-index: 100;
+  background: unset;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+    padding-left: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    padding-right: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(28px, calc(28px + calc(0.04326923076923077 * (100vw - 768px))), 64px);
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text .container {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-grid {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text h1,
+.emotion-0 h2,
+.emotion-0 h3,
+.emotion-0 h4,
+.emotion-0 h5,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-1);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text h1,
+  .emotion-0 h2,
+  .emotion-0 h3,
+  .emotion-0 h4,
+  .emotion-0 h5,
+  .emotion-0 p {
+    color: var(--theme-ui-colors-base-5);
+  }
+}
+
+.emotion-0 simple-hero-banner-text-flex {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-items {
+  padding-top: 24px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  padding-right: 28px;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items {
+    padding-top: unset;
+    padding-bottom: unset;
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items h1,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    width: auto;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons button {
+  width: 100%;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons button {
+    width: auto;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+.emotion-1 {
+  min-height: 128px;
+  position: absolute;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 100%;
+  scroll-background: base.1;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: fixed;
+  -webkit-transition: top 0.4s ease-out;
+  transition: top 0.4s ease-out;
+  z-index: 500;
+  max-height: 64px;
+  position: relative;
+  z-index: 499;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    max-height: 78px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    max-height: 128px;
+  }
+}
+
+.emotion-2 .level-2,
+.emotion-2 .level-3 {
+  display: none;
+  position: absolute;
+}
+
+.emotion-2 div {
+  position: relative;
+}
+
+.emotion-2 div:hover>.level-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-1);
+  min-width: 236px;
+}
+
+.emotion-2 div:hover>.level-2 a {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2 div:hover>.level-2 a.active {
+  border-left-color: var(--theme-ui-colors-base-5);
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.emotion-2 div:hover>.level-2 a:hover {
+  background: var(--theme-ui-colors-tints-light-10);
+}
+
+.emotion-2 div:hover>.level-2 a:focus {
+  border-color: var(--theme-ui-colors-base-5);
+  border-width: 2px;
+}
+
+.emotion-2 .header-navigation-position-right .navigation-item:last-child:hover .level-2 {
+  right: 0;
+}
+
+.emotion-2 div:hover>.level-2 div {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 div:hover>.level-2 div a {
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-top: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-bottom: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  min-height: small2;
+  width: 100%;
+}
+
+.emotion-2 .level-2 div:hover>.level-3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-3);
+  min-width: 236px;
+}
+
+.emotion-2 searchStyles {
+  width: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 searchStyles {
+    padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  }
+}
+
+.emotion-2 .header-wrapper-flex {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-2 .header-navigation,
+.emotion-2 .header-navigation-position {
+  width: 100%;
+}
+
+.emotion-2 .header-navigation-flex {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 .header-navigation-position-left {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 .header-navigation-position-center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-2 .header-navigation-position-right {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 224px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    text-align: right;
+  }
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 800px;
+}
+
+.emotion-9 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  text-align: left;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  text-align: left;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+.emotion-18 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-18 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<div>
+  <div
+    class="div simple-hero-banner emotion-0"
+  >
+    <header
+      class="emotion-1"
+    >
+      <div
+        class="div emotion-2"
+      >
+        <div
+          class="flex header-wrapper-flex emotion-3"
+        >
+          <div
+            class="div emotion-4"
+          >
+            <a
+              href="/"
+            >
+              <div
+                class="div emotion-5"
+              >
+                <img
+                  alt=""
+                  data-nimg="1"
+                  decoding="async"
+                  height="80"
+                  loading="lazy"
+                  src="/assets/logo/logo-light.svg"
+                  style="color: transparent;"
+                  width="176"
+                />
+              </div>
+            </a>
+          </div>
+          <div
+            class="div header-navigation emotion-6"
+          >
+            <div
+              class="flex header-navigation-flex emotion-3"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+    <div
+      class="div simple-hero-banner-image emotion-8"
+    >
+      <img
+        alt="The placeholder image."
+        class="emotion-9"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75"
+        srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75 3840w"
+        style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+      />
+    </div>
+    <div
+      class="div simple-hero-banner-text emotion-10"
+    >
+      <div
+        class="container emotion-11"
+      >
+        <div
+          class="grid simple-hero-banner-text-grid emotion-12"
+        >
+          <div
+            class="column offset emotion-13"
+          />
+          <div
+            class="column emotion-14"
+          >
+            <div
+              class="flex simple-hero-banner-text-flex emotion-15"
+            >
+              <div
+                class="flex simple-hero-banner-text-items emotion-16"
+              >
+                <h1
+                  class="display-l emotion-17"
+                >
+                  Full width page banner
+                </h1>
+                <p
+                  class="body-l emotion-18"
+                >
+                  Image or video background
+                </p>
+                <div
+                  class="flex simple-hero-banner-text-items-buttons emotion-3"
+                >
+                  <button>
+                    Button 1
+                  </button>
+                  <button>
+                    Button 2
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SimpleHeroBanner renders with columns set to 12 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .simple-hero-banner-image {
+  max-height: 212px;
+  position: relative;
+  z-index: 100;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-image img {
+  width: 100%;
+  max-height: 212px;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-flex {
+  gap: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-flex {
+    gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .offset {
+    grid-column: span 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .offset {
+    grid-column: span 1;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text {
+  padding-top: unset;
+  padding-bottom: unset;
+  padding-left: unset;
+  padding-right: unset;
+  top: unset;
+  left: unset;
+  right: unset;
+  bottom: unset;
+  z-index: 100;
+  background: unset;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+    padding-left: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    padding-right: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(28px, calc(28px + calc(0.04326923076923077 * (100vw - 768px))), 64px);
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text .container {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-grid {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text h1,
+.emotion-0 h2,
+.emotion-0 h3,
+.emotion-0 h4,
+.emotion-0 h5,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-1);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text h1,
+  .emotion-0 h2,
+  .emotion-0 h3,
+  .emotion-0 h4,
+  .emotion-0 h5,
+  .emotion-0 p {
+    color: var(--theme-ui-colors-base-5);
+  }
+}
+
+.emotion-0 simple-hero-banner-text-flex {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-items {
+  padding-top: 24px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  padding-right: 28px;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items {
+    padding-top: unset;
+    padding-bottom: unset;
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items h1,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    width: auto;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons button {
+  width: 100%;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons button {
+    width: auto;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+.emotion-1 {
+  min-height: 128px;
+  position: absolute;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 100%;
+  scroll-background: base.1;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: fixed;
+  -webkit-transition: top 0.4s ease-out;
+  transition: top 0.4s ease-out;
+  z-index: 500;
+  max-height: 64px;
+  position: relative;
+  z-index: 499;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    max-height: 78px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    max-height: 128px;
+  }
+}
+
+.emotion-2 .level-2,
+.emotion-2 .level-3 {
+  display: none;
+  position: absolute;
+}
+
+.emotion-2 div {
+  position: relative;
+}
+
+.emotion-2 div:hover>.level-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-1);
+  min-width: 236px;
+}
+
+.emotion-2 div:hover>.level-2 a {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2 div:hover>.level-2 a.active {
+  border-left-color: var(--theme-ui-colors-base-5);
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.emotion-2 div:hover>.level-2 a:hover {
+  background: var(--theme-ui-colors-tints-light-10);
+}
+
+.emotion-2 div:hover>.level-2 a:focus {
+  border-color: var(--theme-ui-colors-base-5);
+  border-width: 2px;
+}
+
+.emotion-2 .header-navigation-position-right .navigation-item:last-child:hover .level-2 {
+  right: 0;
+}
+
+.emotion-2 div:hover>.level-2 div {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 div:hover>.level-2 div a {
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-top: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-bottom: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  min-height: small2;
+  width: 100%;
+}
+
+.emotion-2 .level-2 div:hover>.level-3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-3);
+  min-width: 236px;
+}
+
+.emotion-2 searchStyles {
+  width: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 searchStyles {
+    padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  }
+}
+
+.emotion-2 .header-wrapper-flex {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-2 .header-navigation,
+.emotion-2 .header-navigation-position {
+  width: 100%;
+}
+
+.emotion-2 .header-navigation-flex {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 .header-navigation-position-left {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 .header-navigation-position-center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-2 .header-navigation-position-right {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 224px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    text-align: right;
+  }
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 800px;
+}
+
+.emotion-9 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  text-align: left;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  text-align: left;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+.emotion-18 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-18 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<div>
+  <div
+    class="div simple-hero-banner emotion-0"
+  >
+    <header
+      class="emotion-1"
+    >
+      <div
+        class="div emotion-2"
+      >
+        <div
+          class="flex header-wrapper-flex emotion-3"
+        >
+          <div
+            class="div emotion-4"
+          >
+            <a
+              href="/"
+            >
+              <div
+                class="div emotion-5"
+              >
+                <img
+                  alt=""
+                  data-nimg="1"
+                  decoding="async"
+                  height="80"
+                  loading="lazy"
+                  src="/assets/logo/logo-light.svg"
+                  style="color: transparent;"
+                  width="176"
+                />
+              </div>
+            </a>
+          </div>
+          <div
+            class="div header-navigation emotion-6"
+          >
+            <div
+              class="flex header-navigation-flex emotion-3"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+    <div
+      class="div simple-hero-banner-image emotion-8"
+    >
+      <img
+        alt="The placeholder image."
+        class="emotion-9"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75"
+        srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75 3840w"
+        style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+      />
+    </div>
+    <div
+      class="div simple-hero-banner-text emotion-10"
+    >
+      <div
+        class="container emotion-11"
+      >
+        <div
+          class="grid simple-hero-banner-text-grid emotion-12"
+        >
+          <div
+            class="column offset emotion-13"
+          />
+          <div
+            class="column emotion-14"
+          >
+            <div
+              class="flex simple-hero-banner-text-flex emotion-15"
+            >
+              <div
+                class="flex simple-hero-banner-text-items emotion-16"
+              >
+                <h1
+                  class="display-l emotion-17"
+                >
+                  Full width page banner
+                </h1>
+                <p
+                  class="body-l emotion-18"
+                >
+                  Image or video background
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SimpleHeroBanner renders with default props 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .simple-hero-banner-image {
+  max-height: 212px;
+  position: relative;
+  z-index: 100;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-image img {
+  width: 100%;
+  max-height: 212px;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-flex {
+  gap: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-flex {
+    gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .offset {
+    grid-column: span 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .offset {
+    grid-column: span 1;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text {
+  padding-top: unset;
+  padding-bottom: unset;
+  padding-left: unset;
+  padding-right: unset;
+  top: unset;
+  left: unset;
+  right: unset;
+  bottom: unset;
+  z-index: 100;
+  background: unset;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+    padding-left: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    padding-right: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(28px, calc(28px + calc(0.04326923076923077 * (100vw - 768px))), 64px);
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text .container {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-grid {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text h1,
+.emotion-0 h2,
+.emotion-0 h3,
+.emotion-0 h4,
+.emotion-0 h5,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-1);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text h1,
+  .emotion-0 h2,
+  .emotion-0 h3,
+  .emotion-0 h4,
+  .emotion-0 h5,
+  .emotion-0 p {
+    color: var(--theme-ui-colors-base-5);
+  }
+}
+
+.emotion-0 simple-hero-banner-text-flex {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-items {
+  padding-top: 24px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  padding-right: 28px;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items {
+    padding-top: unset;
+    padding-bottom: unset;
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items h1,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    width: auto;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons button {
+  width: 100%;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons button {
+    width: auto;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+.emotion-1 {
+  min-height: 128px;
+  position: absolute;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 100%;
+  scroll-background: base.1;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: fixed;
+  -webkit-transition: top 0.4s ease-out;
+  transition: top 0.4s ease-out;
+  z-index: 500;
+  max-height: 64px;
+  position: relative;
+  z-index: 499;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    max-height: 78px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    max-height: 128px;
+  }
+}
+
+.emotion-2 .level-2,
+.emotion-2 .level-3 {
+  display: none;
+  position: absolute;
+}
+
+.emotion-2 div {
+  position: relative;
+}
+
+.emotion-2 div:hover>.level-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-1);
+  min-width: 236px;
+}
+
+.emotion-2 div:hover>.level-2 a {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2 div:hover>.level-2 a.active {
+  border-left-color: var(--theme-ui-colors-base-5);
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.emotion-2 div:hover>.level-2 a:hover {
+  background: var(--theme-ui-colors-tints-light-10);
+}
+
+.emotion-2 div:hover>.level-2 a:focus {
+  border-color: var(--theme-ui-colors-base-5);
+  border-width: 2px;
+}
+
+.emotion-2 .header-navigation-position-right .navigation-item:last-child:hover .level-2 {
+  right: 0;
+}
+
+.emotion-2 div:hover>.level-2 div {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 div:hover>.level-2 div a {
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-top: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-bottom: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  min-height: small2;
+  width: 100%;
+}
+
+.emotion-2 .level-2 div:hover>.level-3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-3);
+  min-width: 236px;
+}
+
+.emotion-2 searchStyles {
+  width: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 searchStyles {
+    padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  }
+}
+
+.emotion-2 .header-wrapper-flex {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-2 .header-navigation,
+.emotion-2 .header-navigation-position {
+  width: 100%;
+}
+
+.emotion-2 .header-navigation-flex {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 .header-navigation-position-left {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 .header-navigation-position-center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-2 .header-navigation-position-right {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 224px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    text-align: right;
+  }
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  color: var(--theme-ui-colors-base-5);
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(-0.01201923076923077 * (100vw - 768px))), 14px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-11:hover color,
+.emotion-11:focus color,
+.emotion-11.active color {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-11:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-11:focus {
+  color: var(--theme-ui-colors-base-3);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-11.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 800px;
+}
+
+.emotion-15 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-18 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-18 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-18 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-19 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-20 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+.emotion-21 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  text-align: left;
+}
+
+.emotion-22 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  text-align: left;
+}
+
+.emotion-23 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+.emotion-24 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-24 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<div>
+  <div
+    class="div simple-hero-banner emotion-0"
+  >
+    <header
+      class="emotion-1"
+    >
+      <div
+        class="div emotion-2"
+      >
+        <div
+          class="flex header-wrapper-flex emotion-3"
+        >
+          <div
+            class="div emotion-4"
+          >
+            <a
+              href="/"
+            >
+              <div
+                class="div emotion-5"
+              >
+                <img
+                  alt=""
+                  data-nimg="1"
+                  decoding="async"
+                  height="80"
+                  loading="lazy"
+                  src="/assets/logo/logo-light.svg"
+                  style="color: transparent;"
+                  width="176"
+                />
+              </div>
+            </a>
+          </div>
+          <div
+            class="div header-navigation emotion-6"
+          >
+            <div
+              class="flex header-navigation-flex emotion-3"
+            >
+              <div
+                class="div header-navigation-position emotion-8"
+              >
+                <div
+                  class="level-1 header-navigation-position-right emotion-9"
+                >
+                  <div
+                    class="div navigation-item emotion-8"
+                  >
+                    <a
+                      class=" emotion-11"
+                      href="/"
+                      target="_self"
+                    >
+                      Link 1
+                    </a>
+                  </div>
+                  <div
+                    class="div navigation-item emotion-8"
+                  >
+                    <a
+                      class=" emotion-11"
+                      href="/"
+                      target="_self"
+                    >
+                      Link 2
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div
+      class="div simple-hero-banner-image emotion-14"
+    >
+      <img
+        alt="The placeholder image."
+        class="emotion-15"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75"
+        srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75 3840w"
+        style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+      />
+    </div>
+    <div
+      class="div simple-hero-banner-text emotion-8"
+    >
+      <div
+        class="container emotion-17"
+      >
+        <div
+          class="grid simple-hero-banner-text-grid emotion-18"
+        >
+          <div
+            class="column offset emotion-19"
+          />
+          <div
+            class="column emotion-20"
+          >
+            <div
+              class="flex simple-hero-banner-text-flex emotion-21"
+            >
+              <div
+                class="flex simple-hero-banner-text-items emotion-22"
+              >
+                <h1
+                  class="display-l emotion-23"
+                >
+                  Full width page banner
+                </h1>
+                <p
+                  class="body-l emotion-24"
+                >
+                  Image or video background
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SimpleHeroBanner renders with height set to 800px 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .simple-hero-banner-image {
+  max-height: 212px;
+  position: relative;
+  z-index: 100;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-image img {
+  width: 100%;
+  max-height: 212px;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-flex {
+  gap: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-flex {
+    gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .offset {
+    grid-column: span 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .offset {
+    grid-column: span 1;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text {
+  padding-top: unset;
+  padding-bottom: unset;
+  padding-left: unset;
+  padding-right: unset;
+  top: unset;
+  left: unset;
+  right: unset;
+  bottom: unset;
+  z-index: 100;
+  background: unset;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+    padding-left: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    padding-right: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(28px, calc(28px + calc(0.04326923076923077 * (100vw - 768px))), 64px);
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text .container {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-grid {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text h1,
+.emotion-0 h2,
+.emotion-0 h3,
+.emotion-0 h4,
+.emotion-0 h5,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-1);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text h1,
+  .emotion-0 h2,
+  .emotion-0 h3,
+  .emotion-0 h4,
+  .emotion-0 h5,
+  .emotion-0 p {
+    color: var(--theme-ui-colors-base-5);
+  }
+}
+
+.emotion-0 simple-hero-banner-text-flex {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-items {
+  padding-top: 24px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  padding-right: 28px;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items {
+    padding-top: unset;
+    padding-bottom: unset;
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items h1,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    width: auto;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons button {
+  width: 100%;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons button {
+    width: auto;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+.emotion-1 {
+  min-height: 128px;
+  position: absolute;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 100%;
+  scroll-background: base.1;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: fixed;
+  -webkit-transition: top 0.4s ease-out;
+  transition: top 0.4s ease-out;
+  z-index: 500;
+  max-height: 64px;
+  position: relative;
+  z-index: 499;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    max-height: 78px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    max-height: 128px;
+  }
+}
+
+.emotion-2 .level-2,
+.emotion-2 .level-3 {
+  display: none;
+  position: absolute;
+}
+
+.emotion-2 div {
+  position: relative;
+}
+
+.emotion-2 div:hover>.level-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-1);
+  min-width: 236px;
+}
+
+.emotion-2 div:hover>.level-2 a {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2 div:hover>.level-2 a.active {
+  border-left-color: var(--theme-ui-colors-base-5);
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.emotion-2 div:hover>.level-2 a:hover {
+  background: var(--theme-ui-colors-tints-light-10);
+}
+
+.emotion-2 div:hover>.level-2 a:focus {
+  border-color: var(--theme-ui-colors-base-5);
+  border-width: 2px;
+}
+
+.emotion-2 .header-navigation-position-right .navigation-item:last-child:hover .level-2 {
+  right: 0;
+}
+
+.emotion-2 div:hover>.level-2 div {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 div:hover>.level-2 div a {
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-top: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-bottom: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  min-height: small2;
+  width: 100%;
+}
+
+.emotion-2 .level-2 div:hover>.level-3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-3);
+  min-width: 236px;
+}
+
+.emotion-2 searchStyles {
+  width: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 searchStyles {
+    padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  }
+}
+
+.emotion-2 .header-wrapper-flex {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-2 .header-navigation,
+.emotion-2 .header-navigation-position {
+  width: 100%;
+}
+
+.emotion-2 .header-navigation-flex {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 .header-navigation-position-left {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 .header-navigation-position-center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-2 .header-navigation-position-right {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 224px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    text-align: right;
+  }
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 800px;
+}
+
+.emotion-9 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  text-align: left;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  text-align: left;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+.emotion-18 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-18 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<div>
+  <div
+    class="div simple-hero-banner emotion-0"
+  >
+    <header
+      class="emotion-1"
+    >
+      <div
+        class="div emotion-2"
+      >
+        <div
+          class="flex header-wrapper-flex emotion-3"
+        >
+          <div
+            class="div emotion-4"
+          >
+            <a
+              href="/"
+            >
+              <div
+                class="div emotion-5"
+              >
+                <img
+                  alt=""
+                  data-nimg="1"
+                  decoding="async"
+                  height="80"
+                  loading="lazy"
+                  src="/assets/logo/logo-light.svg"
+                  style="color: transparent;"
+                  width="176"
+                />
+              </div>
+            </a>
+          </div>
+          <div
+            class="div header-navigation emotion-6"
+          >
+            <div
+              class="flex header-navigation-flex emotion-3"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+    <div
+      class="div simple-hero-banner-image emotion-8"
+    >
+      <img
+        alt="The placeholder image."
+        class="emotion-9"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75"
+        srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75 3840w"
+        style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+      />
+    </div>
+    <div
+      class="div simple-hero-banner-text emotion-10"
+    >
+      <div
+        class="container emotion-11"
+      >
+        <div
+          class="grid simple-hero-banner-text-grid emotion-12"
+        >
+          <div
+            class="column offset emotion-13"
+          />
+          <div
+            class="column emotion-14"
+          >
+            <div
+              class="flex simple-hero-banner-text-flex emotion-15"
+            >
+              <div
+                class="flex simple-hero-banner-text-items emotion-16"
+              >
+                <h1
+                  class="display-l emotion-17"
+                >
+                  Full width page banner
+                </h1>
+                <p
+                  class="body-l emotion-18"
+                >
+                  Image or video background
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SimpleHeroBanner renders with overlay false 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .simple-hero-banner-image {
+  max-height: 212px;
+  position: relative;
+  z-index: 100;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-image img {
+  width: 100%;
+  max-height: 212px;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-flex {
+  gap: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-flex {
+    gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .offset {
+    grid-column: span 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .offset {
+    grid-column: span 1;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text {
+  padding-top: unset;
+  padding-bottom: unset;
+  padding-left: unset;
+  padding-right: unset;
+  top: unset;
+  left: unset;
+  right: unset;
+  bottom: unset;
+  z-index: 100;
+  background: unset;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+    padding-left: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    padding-right: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(28px, calc(28px + calc(0.04326923076923077 * (100vw - 768px))), 64px);
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text .container {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-grid {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text h1,
+.emotion-0 h2,
+.emotion-0 h3,
+.emotion-0 h4,
+.emotion-0 h5,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-1);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text h1,
+  .emotion-0 h2,
+  .emotion-0 h3,
+  .emotion-0 h4,
+  .emotion-0 h5,
+  .emotion-0 p {
+    color: var(--theme-ui-colors-base-5);
+  }
+}
+
+.emotion-0 simple-hero-banner-text-flex {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-items {
+  padding-top: 24px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  padding-right: 28px;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items {
+    padding-top: unset;
+    padding-bottom: unset;
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items h1,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    width: auto;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons button {
+  width: 100%;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons button {
+    width: auto;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+.emotion-1 {
+  min-height: 128px;
+  position: relative;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: var(--theme-ui-colors-base-5);
+  width: 100%;
+  scroll-background: base.5;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: fixed;
+  -webkit-transition: top 0.4s ease-out;
+  transition: top 0.4s ease-out;
+  z-index: 500;
+  max-height: 64px;
+  position: relative;
+  z-index: 499;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    max-height: 78px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    max-height: 128px;
+  }
+}
+
+.emotion-2 .level-2,
+.emotion-2 .level-3 {
+  display: none;
+  position: absolute;
+}
+
+.emotion-2 div {
+  position: relative;
+}
+
+.emotion-2 div:hover>.level-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-1);
+  min-width: 236px;
+}
+
+.emotion-2 div:hover>.level-2 a {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2 div:hover>.level-2 a.active {
+  border-left-color: var(--theme-ui-colors-base-5);
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.emotion-2 div:hover>.level-2 a:hover {
+  background: var(--theme-ui-colors-tints-light-10);
+}
+
+.emotion-2 div:hover>.level-2 a:focus {
+  border-color: var(--theme-ui-colors-base-5);
+  border-width: 2px;
+}
+
+.emotion-2 .header-navigation-position-right .navigation-item:last-child:hover .level-2 {
+  right: 0;
+}
+
+.emotion-2 div:hover>.level-2 div {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 div:hover>.level-2 div a {
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-top: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-bottom: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  min-height: small2;
+  width: 100%;
+}
+
+.emotion-2 .level-2 div:hover>.level-3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-3);
+  min-width: 236px;
+}
+
+.emotion-2 searchStyles {
+  width: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 searchStyles {
+    padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  }
+}
+
+.emotion-2 .header-wrapper-flex {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-2 .header-navigation,
+.emotion-2 .header-navigation-position {
+  width: 100%;
+}
+
+.emotion-2 .header-navigation-flex {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 .header-navigation-position-left {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 .header-navigation-position-center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-2 .header-navigation-position-right {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 overlay {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 100%;
+  scroll-background: base.1;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: fixed;
+  -webkit-transition: top 0.4s ease-out;
+  transition: top 0.4s ease-out;
+  z-index: 500;
+  max-height: 64px;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 overlay {
+    max-height: 78px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 overlay {
+    max-height: 128px;
+  }
+}
+
+.emotion-2 overlay .level-2,
+.emotion-2 overlay .level-3 {
+  display: none;
+  position: absolute;
+}
+
+.emotion-2 overlay div {
+  position: relative;
+}
+
+.emotion-2 overlay div:hover>.level-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-1);
+  min-width: 236px;
+}
+
+.emotion-2 overlay div:hover>.level-2 a {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2 overlay div:hover>.level-2 a.active {
+  border-left-color: var(--theme-ui-colors-base-5);
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.emotion-2 overlay div:hover>.level-2 a:hover {
+  background: var(--theme-ui-colors-tints-light-10);
+}
+
+.emotion-2 overlay div:hover>.level-2 a:focus {
+  border-color: var(--theme-ui-colors-base-5);
+  border-width: 2px;
+}
+
+.emotion-2 overlay .header-navigation-position-right .navigation-item:last-child:hover .level-2 {
+  right: 0;
+}
+
+.emotion-2 overlay div:hover>.level-2 div {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 overlay div:hover>.level-2 div a {
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-top: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-bottom: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  min-height: small2;
+  width: 100%;
+}
+
+.emotion-2 overlay .level-2 div:hover>.level-3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-3);
+  min-width: 236px;
+}
+
+.emotion-2 overlay searchStyles {
+  width: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 overlay searchStyles {
+    padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  }
+}
+
+.emotion-2 overlay .header-wrapper-flex {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-2 overlay .header-navigation,
+.emotion-2 overlay .header-navigation-position {
+  width: 100%;
+}
+
+.emotion-2 overlay .header-navigation-flex {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 overlay .header-navigation-position-left {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 overlay .header-navigation-position-center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-2 overlay .header-navigation-position-right {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 224px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    text-align: right;
+  }
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 800px;
+}
+
+.emotion-9 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  text-align: left;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  text-align: left;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+.emotion-18 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-18 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<div>
+  <div
+    class="div simple-hero-banner emotion-0"
+  >
+    <header
+      class="emotion-1"
+    >
+      <div
+        class="div emotion-2"
+      >
+        <div
+          class="flex header-wrapper-flex emotion-3"
+        >
+          <div
+            class="div emotion-4"
+          >
+            <a
+              href="/"
+            >
+              <div
+                class="div emotion-5"
+              >
+                <img
+                  alt=""
+                  data-nimg="1"
+                  decoding="async"
+                  height="80"
+                  loading="lazy"
+                  src="/assets/logo/logo-dark.svg"
+                  style="color: transparent;"
+                  width="176"
+                />
+              </div>
+            </a>
+          </div>
+          <div
+            class="div header-navigation emotion-6"
+          >
+            <div
+              class="flex header-navigation-flex emotion-3"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+    <div
+      class="div simple-hero-banner-image emotion-8"
+    >
+      <img
+        alt="The placeholder image."
+        class="emotion-9"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75"
+        srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75 3840w"
+        style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+      />
+    </div>
+    <div
+      class="div simple-hero-banner-text emotion-10"
+    >
+      <div
+        class="container emotion-11"
+      >
+        <div
+          class="grid simple-hero-banner-text-grid emotion-12"
+        >
+          <div
+            class="column offset emotion-13"
+          />
+          <div
+            class="column emotion-14"
+          >
+            <div
+              class="flex simple-hero-banner-text-flex emotion-15"
+            >
+              <div
+                class="flex simple-hero-banner-text-items emotion-16"
+              >
+                <h1
+                  class="display-l emotion-17"
+                >
+                  Full width page banner
+                </h1>
+                <p
+                  class="body-l emotion-18"
+                >
+                  Image or video background
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SimpleHeroBanner renders with overlay true 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .simple-hero-banner-image {
+  max-height: 212px;
+  position: relative;
+  z-index: 100;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-image img {
+  width: 100%;
+  max-height: 212px;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-flex {
+  gap: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-flex {
+    gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .offset {
+    grid-column: span 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .offset {
+    grid-column: span 1;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text {
+  padding-top: unset;
+  padding-bottom: unset;
+  padding-left: unset;
+  padding-right: unset;
+  top: unset;
+  left: unset;
+  right: unset;
+  bottom: unset;
+  z-index: 100;
+  background: unset;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+    padding-left: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    padding-right: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(28px, calc(28px + calc(0.04326923076923077 * (100vw - 768px))), 64px);
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text .container {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-grid {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text h1,
+.emotion-0 h2,
+.emotion-0 h3,
+.emotion-0 h4,
+.emotion-0 h5,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-1);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text h1,
+  .emotion-0 h2,
+  .emotion-0 h3,
+  .emotion-0 h4,
+  .emotion-0 h5,
+  .emotion-0 p {
+    color: var(--theme-ui-colors-base-5);
+  }
+}
+
+.emotion-0 simple-hero-banner-text-flex {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-items {
+  padding-top: 24px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  padding-right: 28px;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items {
+    padding-top: unset;
+    padding-bottom: unset;
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items h1,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    width: auto;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons button {
+  width: 100%;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons button {
+    width: auto;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+.emotion-1 {
+  min-height: 128px;
+  position: absolute;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 100%;
+  scroll-background: base.1;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: fixed;
+  -webkit-transition: top 0.4s ease-out;
+  transition: top 0.4s ease-out;
+  z-index: 500;
+  max-height: 64px;
+  position: relative;
+  z-index: 499;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    max-height: 78px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    max-height: 128px;
+  }
+}
+
+.emotion-2 .level-2,
+.emotion-2 .level-3 {
+  display: none;
+  position: absolute;
+}
+
+.emotion-2 div {
+  position: relative;
+}
+
+.emotion-2 div:hover>.level-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-1);
+  min-width: 236px;
+}
+
+.emotion-2 div:hover>.level-2 a {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2 div:hover>.level-2 a.active {
+  border-left-color: var(--theme-ui-colors-base-5);
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.emotion-2 div:hover>.level-2 a:hover {
+  background: var(--theme-ui-colors-tints-light-10);
+}
+
+.emotion-2 div:hover>.level-2 a:focus {
+  border-color: var(--theme-ui-colors-base-5);
+  border-width: 2px;
+}
+
+.emotion-2 .header-navigation-position-right .navigation-item:last-child:hover .level-2 {
+  right: 0;
+}
+
+.emotion-2 div:hover>.level-2 div {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 div:hover>.level-2 div a {
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-top: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-bottom: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  min-height: small2;
+  width: 100%;
+}
+
+.emotion-2 .level-2 div:hover>.level-3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-3);
+  min-width: 236px;
+}
+
+.emotion-2 searchStyles {
+  width: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 searchStyles {
+    padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  }
+}
+
+.emotion-2 .header-wrapper-flex {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-2 .header-navigation,
+.emotion-2 .header-navigation-position {
+  width: 100%;
+}
+
+.emotion-2 .header-navigation-flex {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 .header-navigation-position-left {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 .header-navigation-position-center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-2 .header-navigation-position-right {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 224px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    text-align: right;
+  }
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 800px;
+}
+
+.emotion-9 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  text-align: left;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  text-align: left;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+.emotion-18 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-18 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<div>
+  <div
+    class="div simple-hero-banner emotion-0"
+  >
+    <header
+      class="emotion-1"
+    >
+      <div
+        class="div emotion-2"
+      >
+        <div
+          class="flex header-wrapper-flex emotion-3"
+        >
+          <div
+            class="div emotion-4"
+          >
+            <a
+              href="/"
+            >
+              <div
+                class="div emotion-5"
+              >
+                <img
+                  alt=""
+                  data-nimg="1"
+                  decoding="async"
+                  height="80"
+                  loading="lazy"
+                  src="/assets/logo/logo-light.svg"
+                  style="color: transparent;"
+                  width="176"
+                />
+              </div>
+            </a>
+          </div>
+          <div
+            class="div header-navigation emotion-6"
+          >
+            <div
+              class="flex header-navigation-flex emotion-3"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+    <div
+      class="div simple-hero-banner-image emotion-8"
+    >
+      <img
+        alt="The placeholder image."
+        class="emotion-9"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75"
+        srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75 3840w"
+        style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+      />
+    </div>
+    <div
+      class="div simple-hero-banner-text emotion-10"
+    >
+      <div
+        class="container emotion-11"
+      >
+        <div
+          class="grid simple-hero-banner-text-grid emotion-12"
+        >
+          <div
+            class="column offset emotion-13"
+          />
+          <div
+            class="column emotion-14"
+          >
+            <div
+              class="flex simple-hero-banner-text-flex emotion-15"
+            >
+              <div
+                class="flex simple-hero-banner-text-items emotion-16"
+              >
+                <h1
+                  class="display-l emotion-17"
+                >
+                  Full width page banner
+                </h1>
+                <p
+                  class="body-l emotion-18"
+                >
+                  Image or video background
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SimpleHeroBanner renders with specified styles 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .simple-hero-banner-image {
+  max-height: 212px;
+  position: relative;
+  z-index: 100;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-image img {
+  width: 100%;
+  max-height: 212px;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-flex {
+  gap: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-flex {
+    gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .offset {
+    grid-column: span 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .offset {
+    grid-column: span 1;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text {
+  padding-top: unset;
+  padding-bottom: unset;
+  padding-left: unset;
+  padding-right: unset;
+  top: unset;
+  left: unset;
+  right: unset;
+  bottom: unset;
+  z-index: 100;
+  background: unset;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+    padding-left: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    padding-right: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(28px, calc(28px + calc(0.04326923076923077 * (100vw - 768px))), 64px);
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text .container {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-grid {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text h1,
+.emotion-0 h2,
+.emotion-0 h3,
+.emotion-0 h4,
+.emotion-0 h5,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-1);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text h1,
+  .emotion-0 h2,
+  .emotion-0 h3,
+  .emotion-0 h4,
+  .emotion-0 h5,
+  .emotion-0 p {
+    color: var(--theme-ui-colors-base-5);
+  }
+}
+
+.emotion-0 simple-hero-banner-text-flex {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-items {
+  padding-top: 24px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  padding-right: 28px;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items {
+    padding-top: unset;
+    padding-bottom: unset;
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items h1,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    width: auto;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons button {
+  width: 100%;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons button {
+    width: auto;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+.emotion-1 {
+  min-height: 128px;
+  position: absolute;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 100%;
+  scroll-background: base.1;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: fixed;
+  -webkit-transition: top 0.4s ease-out;
+  transition: top 0.4s ease-out;
+  z-index: 500;
+  max-height: 64px;
+  position: relative;
+  z-index: 499;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    max-height: 78px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    max-height: 128px;
+  }
+}
+
+.emotion-2 .level-2,
+.emotion-2 .level-3 {
+  display: none;
+  position: absolute;
+}
+
+.emotion-2 div {
+  position: relative;
+}
+
+.emotion-2 div:hover>.level-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-1);
+  min-width: 236px;
+}
+
+.emotion-2 div:hover>.level-2 a {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2 div:hover>.level-2 a.active {
+  border-left-color: var(--theme-ui-colors-base-5);
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.emotion-2 div:hover>.level-2 a:hover {
+  background: var(--theme-ui-colors-tints-light-10);
+}
+
+.emotion-2 div:hover>.level-2 a:focus {
+  border-color: var(--theme-ui-colors-base-5);
+  border-width: 2px;
+}
+
+.emotion-2 .header-navigation-position-right .navigation-item:last-child:hover .level-2 {
+  right: 0;
+}
+
+.emotion-2 div:hover>.level-2 div {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 div:hover>.level-2 div a {
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-top: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-bottom: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  min-height: small2;
+  width: 100%;
+}
+
+.emotion-2 .level-2 div:hover>.level-3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-3);
+  min-width: 236px;
+}
+
+.emotion-2 searchStyles {
+  width: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 searchStyles {
+    padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  }
+}
+
+.emotion-2 .header-wrapper-flex {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-2 .header-navigation,
+.emotion-2 .header-navigation-position {
+  width: 100%;
+}
+
+.emotion-2 .header-navigation-flex {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 .header-navigation-position-left {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 .header-navigation-position-center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-2 .header-navigation-position-right {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 224px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    text-align: right;
+  }
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 800px;
+}
+
+.emotion-9 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  text-align: center;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  text-align: center;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+.emotion-18 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-18 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<div>
+  <div
+    class="div simple-hero-banner emotion-0"
+  >
+    <header
+      class="emotion-1"
+    >
+      <div
+        class="div emotion-2"
+      >
+        <div
+          class="flex header-wrapper-flex emotion-3"
+        >
+          <div
+            class="div emotion-4"
+          >
+            <a
+              href="/"
+            >
+              <div
+                class="div emotion-5"
+              >
+                <img
+                  alt=""
+                  data-nimg="1"
+                  decoding="async"
+                  height="80"
+                  loading="lazy"
+                  src="/assets/logo/logo-light.svg"
+                  style="color: transparent;"
+                  width="176"
+                />
+              </div>
+            </a>
+          </div>
+          <div
+            class="div header-navigation emotion-6"
+          >
+            <div
+              class="flex header-navigation-flex emotion-3"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+    <div
+      class="div simple-hero-banner-image emotion-8"
+    >
+      <img
+        alt="The placeholder image."
+        class="emotion-9"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75"
+        srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75 3840w"
+        style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+      />
+    </div>
+    <div
+      class="div simple-hero-banner-text emotion-10"
+    >
+      <div
+        class="container emotion-11"
+      >
+        <div
+          class="grid simple-hero-banner-text-grid emotion-12"
+        >
+          <div
+            class="column offset emotion-13"
+          />
+          <div
+            class="column emotion-14"
+          >
+            <div
+              class="flex simple-hero-banner-text-flex emotion-15"
+            >
+              <div
+                class="flex simple-hero-banner-text-items emotion-16"
+              >
+                <h1
+                  class="display-l emotion-17"
+                >
+                  Full width page banner
+                </h1>
+                <p
+                  class="body-l emotion-18"
+                >
+                  Image or video background
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`SimpleHeroBanner renders without menu links 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .simple-hero-banner-image {
+  max-height: 212px;
+  position: relative;
+  z-index: 100;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-image img {
+  width: 100%;
+  max-height: 212px;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-image img {
+    max-height: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-flex {
+  gap: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-flex {
+    gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .offset {
+    grid-column: span 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .offset {
+    grid-column: span 1;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text {
+  padding-top: unset;
+  padding-bottom: unset;
+  padding-left: unset;
+  padding-right: unset;
+  top: unset;
+  left: unset;
+  right: unset;
+  bottom: unset;
+  z-index: 100;
+  background: unset;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+    padding-left: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    padding-right: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .simple-hero-banner-text {
+    padding-bottom: clamp(28px, calc(28px + calc(0.04326923076923077 * (100vw - 768px))), 64px);
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text .container {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-grid {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text h1,
+.emotion-0 h2,
+.emotion-0 h3,
+.emotion-0 h4,
+.emotion-0 h5,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-1);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text h1,
+  .emotion-0 h2,
+  .emotion-0 h3,
+  .emotion-0 h4,
+  .emotion-0 h5,
+  .emotion-0 p {
+    color: var(--theme-ui-colors-base-5);
+  }
+}
+
+.emotion-0 simple-hero-banner-text-flex {
+  height: 100%;
+}
+
+.emotion-0 .simple-hero-banner-text-items {
+  padding-top: 24px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  padding-right: 28px;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items {
+    padding-top: unset;
+    padding-bottom: unset;
+    padding-left: unset;
+    padding-right: unset;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items h1,
+.emotion-0 p {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    width: auto;
+  }
+}
+
+.emotion-0 .simple-hero-banner-text-items-buttons button {
+  width: 100%;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .simple-hero-banner-text-items-buttons button {
+    width: auto;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    -webkit-justify-content: flex-start;
+    justify-content: flex-start;
+  }
+}
+
+.emotion-1 {
+  min-height: 128px;
+  position: absolute;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 100%;
+  scroll-background: base.1;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: fixed;
+  -webkit-transition: top 0.4s ease-out;
+  transition: top 0.4s ease-out;
+  z-index: 500;
+  max-height: 64px;
+  position: relative;
+  z-index: 499;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    max-height: 78px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    max-height: 128px;
+  }
+}
+
+.emotion-2 .level-2,
+.emotion-2 .level-3 {
+  display: none;
+  position: absolute;
+}
+
+.emotion-2 div {
+  position: relative;
+}
+
+.emotion-2 div:hover>.level-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-1);
+  min-width: 236px;
+}
+
+.emotion-2 div:hover>.level-2 a {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2 div:hover>.level-2 a.active {
+  border-left-color: var(--theme-ui-colors-base-5);
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.emotion-2 div:hover>.level-2 a:hover {
+  background: var(--theme-ui-colors-tints-light-10);
+}
+
+.emotion-2 div:hover>.level-2 a:focus {
+  border-color: var(--theme-ui-colors-base-5);
+  border-width: 2px;
+}
+
+.emotion-2 .header-navigation-position-right .navigation-item:last-child:hover .level-2 {
+  right: 0;
+}
+
+.emotion-2 div:hover>.level-2 div {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 div:hover>.level-2 div a {
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-top: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-bottom: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  min-height: small2;
+  width: 100%;
+}
+
+.emotion-2 .level-2 div:hover>.level-3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-3);
+  min-width: 236px;
+}
+
+.emotion-2 searchStyles {
+  width: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 searchStyles {
+    padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  }
+}
+
+.emotion-2 .header-wrapper-flex {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-2 .header-navigation,
+.emotion-2 .header-navigation-position {
+  width: 100%;
+}
+
+.emotion-2 .header-navigation-flex {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 .header-navigation-position-left {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 .header-navigation-position-center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-2 .header-navigation-position-right {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 224px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    text-align: right;
+  }
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  height: 800px;
+}
+
+.emotion-9 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-12 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  text-align: left;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  text-align: left;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+.emotion-18 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-18 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<div>
+  <div
+    class="div simple-hero-banner emotion-0"
+  >
+    <header
+      class="emotion-1"
+    >
+      <div
+        class="div emotion-2"
+      >
+        <div
+          class="flex header-wrapper-flex emotion-3"
+        >
+          <div
+            class="div emotion-4"
+          >
+            <a
+              href="/"
+            >
+              <div
+                class="div emotion-5"
+              >
+                <img
+                  alt=""
+                  data-nimg="1"
+                  decoding="async"
+                  height="80"
+                  loading="lazy"
+                  src="/assets/logo/logo-light.svg"
+                  style="color: transparent;"
+                  width="176"
+                />
+              </div>
+            </a>
+          </div>
+          <div
+            class="div header-navigation emotion-6"
+          >
+            <div
+              class="flex header-navigation-flex emotion-3"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+    <div
+      class="div simple-hero-banner-image emotion-8"
+    >
+      <img
+        alt="The placeholder image."
+        class="emotion-9"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75"
+        srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1600x480.png&w=3840&q=75 3840w"
+        style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+      />
+    </div>
+    <div
+      class="div simple-hero-banner-text emotion-10"
+    >
+      <div
+        class="container emotion-11"
+      >
+        <div
+          class="grid simple-hero-banner-text-grid emotion-12"
+        >
+          <div
+            class="column offset emotion-13"
+          />
+          <div
+            class="column emotion-14"
+          >
+            <div
+              class="flex simple-hero-banner-text-flex emotion-15"
+            >
+              <div
+                class="flex simple-hero-banner-text-items emotion-16"
+              >
+                <h1
+                  class="display-l emotion-17"
+                >
+                  Full width page banner
+                </h1>
+                <p
+                  class="body-l emotion-18"
+                >
+                  Image or video background
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,386 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`IntroText renders sectionTitle, mainTitle, body and button when provided 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .child-wrap {
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  width: 100%;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .child-wrap {
+    width: auto;
+    -webkit-box-flex-wrap: nowrap;
+    -webkit-flex-wrap: nowrap;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+  }
+}
+
+.emotion-0 .section-title,
+.emotion-0 .dynamic-heading,
+.emotion-0 .body-m,
+.emotion-0 .body-m-bold {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.007211538461538462 * (100vw - 768px))), 20px);
+  line-height: clamp(18px, calc(18px + calc(0.01201923076923077 * (100vw - 768px))), 28px);
+  display: inline-block;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(28px, calc(28px + calc(0.02403846153846154 * (100vw - 768px))), 48px);
+  line-height: clamp(40px, calc(40px + calc(0.028846153846153848 * (100vw - 768px))), 64px);
+  display: inline-block;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-4 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    width: auto;
+  }
+}
+
+.emotion-4 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-4:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-4:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-5 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <span
+    className="section-title emotion-1"
+  >
+    Section
+  </span>
+  <h2
+    className="dynamic-heading dynamic-display display-m emotion-2"
+  >
+    Title
+  </h2>
+  <p>
+    Body
+  </p>
+  <div
+    className="flex child-wrap emotion-3"
+  >
+    <button
+      className="emotion-4"
+    >
+      <span
+        className="label-button emotion-5"
+      >
+        Button
+      </span>
+      <div
+        className="div emotion-6"
+      >
+        <img
+          alt="chevron_right-icon"
+          data-nimg="1"
+          decoding="async"
+          height={20}
+          loading="lazy"
+          onError={[Function]}
+          onLoad={[Function]}
+          src="/assets/icons/icon-chevron_right-light.svg"
+          style={
+            {
+              "color": "transparent",
+            }
+          }
+          width={20}
+        />
+      </div>
+    </button>
+  </div>
+</div>
+`;
+
+exports[`IntroText renders without errors 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .child-wrap {
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  width: 100%;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .child-wrap {
+    width: auto;
+    -webkit-box-flex-wrap: nowrap;
+    -webkit-flex-wrap: nowrap;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+  }
+}
+
+.emotion-0 .section-title,
+.emotion-0 .dynamic-heading,
+.emotion-0 .body-m,
+.emotion-0 .body-m-bold {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.007211538461538462 * (100vw - 768px))), 20px);
+  line-height: clamp(18px, calc(18px + calc(0.01201923076923077 * (100vw - 768px))), 28px);
+  display: inline-block;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(28px, calc(28px + calc(0.02403846153846154 * (100vw - 768px))), 48px);
+  line-height: clamp(40px, calc(40px + calc(0.028846153846153848 * (100vw - 768px))), 64px);
+  display: inline-block;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+<div
+  className="flex emotion-0"
+>
+  <span
+    className="section-title emotion-1"
+  >
+    Section
+  </span>
+  <h2
+    className="dynamic-heading dynamic-display display-m emotion-2"
+  >
+    Title
+  </h2>
+  <p>
+    Body
+  </p>
+  <div
+    className="flex child-wrap emotion-3"
+  />
+</div>
+`;

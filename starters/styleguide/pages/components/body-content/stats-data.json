@@ -1,0 +1,76 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Row of stats",
+        "id": "Section-RowOfStats",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          }
+        },
+        "width": "container",
+        "padding": false
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Stats",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=3351-4251&mode=design&t=9xMgmhavj4mrhK4a-0"
+    }
+  },
+  "zones": {
+    "Section-RowOfStats:light": [
+      {
+        "type": "StatsRow",
+        "props": {
+          "align": "center",
+          "title": "Title",
+          "titleHeading": {
+            "level": "h3",
+            "size": "s"
+          },
+          "intro": "Lorem ipsum dolor sit amet consectetur. Dolor donec integer augue tellus diam velit amet aliquam.",
+          "stats": [
+            {
+              "pictogram": "people_group",
+              "stat": "28%",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "body": "Lorem ipsum dolor sit amet consectetur. Sit enim ipsum ut.",
+              "linkText": "Link, video or download",
+              "linkUrl": "#"
+            },
+            {
+              "pictogram": "people_group",
+              "stat": "28%",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "body": "Lorem ipsum dolor sit amet consectetur. Sit enim ipsum ut.",
+              "linkText": "Link, video or download",
+              "linkUrl": "#"
+            },
+            {
+              "pictogram": "people_group",
+              "stat": "28%",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In tempus sit amet diam non auctor. Quisque molestie dui eu justo mollis rhoncus. Vivamus faucibus aliquet felis, vel fermentum felis commodo sit amet.",
+              "linkText": "Link, video or download",
+              "linkUrl": "#"
+            },
+            {
+              "pictogram": "people_group",
+              "stat": "28%",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "body": "Lorem ipsum dolor sit amet consectetur. Sit enim ipsum ut.",
+              "linkText": "Link, video or download",
+              "linkUrl": "#"
+            }
+          ],
+          "id": "StatsRow-component-light-4"
+        }
+      }
+    ]
+  }
+}

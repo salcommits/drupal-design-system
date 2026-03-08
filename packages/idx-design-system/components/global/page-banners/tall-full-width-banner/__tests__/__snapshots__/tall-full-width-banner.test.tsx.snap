@@ -1,0 +1,1877 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TallFullWidthBanner left alignment 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  position: absolute;
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .tall-full-width-banner {
+  position: relative;
+  width: 100%;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.emotion-0 .tall-full-width-banner-background {
+  background: var(--theme-ui-colors-base-1);
+  position: relative;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-background {
+    background: var(--theme-ui-colors-tints-dark-50);
+    height: 100%;
+    width: 100%;
+  }
+}
+
+.emotion-0 .tall-full-width-banner-image {
+  position: relative;
+  height: 200px;
+  -webkit-box-flex: 1;
+  -webkit-flex-grow: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-image {
+    position: absolute;
+    height: 100%;
+  }
+}
+
+.emotion-0 .tall-full-width-banner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-0 .tall-full-width-banner-grid {
+  height: 100%;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-grid {
+    padding-top: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-bottom: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-left: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-right: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+  }
+}
+
+.emotion-0 .tall-full-width-banner-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .tall-full-width-banner-text nav {
+  text-align: center;
+}
+
+.emotion-0 .alignment-left .tall-full-width-banner-text {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text {
+    -webkit-align-items: baseline;
+    -webkit-box-align: baseline;
+    -ms-flex-align: baseline;
+    align-items: baseline;
+  }
+}
+
+.emotion-0 .alignment-left .tall-full-width-banner-text nav {
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text nav {
+    text-align: left;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text nav a:first-of-type {
+    padding-left: 0;
+  }
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-1 {
+    height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-1 {
+    height: 800px;
+  }
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-3 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-6 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-8 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-8 {
+    grid-column: span 8;
+  }
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+  color: var(--theme-ui-colors-base-5);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="div tall-full-width-banner alignment-left emotion-1"
+  >
+    <div
+      className="div tall-full-width-banner-image emotion-2"
+    >
+      <img
+        alt="Test Image"
+        className="emotion-3"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=3840&q=75"
+        srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=3840&q=75 3840w"
+        style={
+          {
+            "bottom": 0,
+            "color": "transparent",
+            "height": "100%",
+            "left": 0,
+            "objectFit": undefined,
+            "objectPosition": undefined,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+            "width": "100%",
+          }
+        }
+      />
+    </div>
+    <div
+      className="div tall-full-width-banner-background emotion-2"
+    >
+      <div
+        className="container emotion-5"
+      >
+        <div
+          className="grid tall-full-width-banner-grid emotion-6"
+        >
+          <div
+            className="column offset emotion-7"
+          />
+          <div
+            className="column emotion-8"
+          >
+            <div
+              className="flex tall-full-width-banner-text emotion-9"
+            >
+              <h1
+                className="display-l emotion-10"
+              >
+                Test Title
+              </h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TallFullWidthBanner renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  position: absolute;
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .tall-full-width-banner {
+  position: relative;
+  width: 100%;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.emotion-0 .tall-full-width-banner-background {
+  background: var(--theme-ui-colors-base-1);
+  position: relative;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-background {
+    background: var(--theme-ui-colors-tints-dark-50);
+    height: 100%;
+    width: 100%;
+  }
+}
+
+.emotion-0 .tall-full-width-banner-image {
+  position: relative;
+  height: 200px;
+  -webkit-box-flex: 1;
+  -webkit-flex-grow: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-image {
+    position: absolute;
+    height: 100%;
+  }
+}
+
+.emotion-0 .tall-full-width-banner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-0 .tall-full-width-banner-grid {
+  height: 100%;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-grid {
+    padding-top: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-bottom: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-left: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-right: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+  }
+}
+
+.emotion-0 .tall-full-width-banner-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .tall-full-width-banner-text nav {
+  text-align: center;
+}
+
+.emotion-0 .alignment-left .tall-full-width-banner-text {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text {
+    -webkit-align-items: baseline;
+    -webkit-box-align: baseline;
+    -ms-flex-align: baseline;
+    align-items: baseline;
+  }
+}
+
+.emotion-0 .alignment-left .tall-full-width-banner-text nav {
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text nav {
+    text-align: left;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text nav a:first-of-type {
+    padding-left: 0;
+  }
+}
+
+.emotion-1 {
+  min-height: 128px;
+  position: relative;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.50) 0%, rgba(0, 0, 0, 0) 100%);
+  width: 100%;
+  scroll-background: base.1;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  padding-right: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  position: fixed;
+  -webkit-transition: top 0.4s ease-out;
+  transition: top 0.4s ease-out;
+  z-index: 500;
+  max-height: 64px;
+  position: relative;
+  z-index: 499;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    max-height: 78px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    max-height: 128px;
+  }
+}
+
+.emotion-2 .level-2,
+.emotion-2 .level-3 {
+  display: none;
+  position: absolute;
+}
+
+.emotion-2 div {
+  position: relative;
+}
+
+.emotion-2 div:hover>.level-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-1);
+  min-width: 236px;
+}
+
+.emotion-2 div:hover>.level-2 a {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-2 div:hover>.level-2 a.active {
+  border-left-color: var(--theme-ui-colors-base-5);
+  border-left-width: 2px;
+  border-left-style: solid;
+  border-right: 0;
+  border-top: 0;
+  border-bottom: 0;
+}
+
+.emotion-2 div:hover>.level-2 a:hover {
+  background: var(--theme-ui-colors-tints-light-10);
+}
+
+.emotion-2 div:hover>.level-2 a:focus {
+  border-color: var(--theme-ui-colors-base-5);
+  border-width: 2px;
+}
+
+.emotion-2 .header-navigation-position-right .navigation-item:last-child:hover .level-2 {
+  right: 0;
+}
+
+.emotion-2 div:hover>.level-2 div {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 div:hover>.level-2 div a {
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-top: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-bottom: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  min-height: small2;
+  width: 100%;
+}
+
+.emotion-2 .level-2 div:hover>.level-3 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--theme-ui-colors-base-3);
+  min-width: 236px;
+}
+
+.emotion-2 searchStyles {
+  width: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 searchStyles {
+    padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+    padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  }
+}
+
+.emotion-2 .header-wrapper-flex {
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.emotion-2 .header-navigation,
+.emotion-2 .header-navigation-position {
+  width: 100%;
+}
+
+.emotion-2 .header-navigation-flex {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-2 .header-navigation-position-left {
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+}
+
+.emotion-2 .header-navigation-position-center {
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+.emotion-2 .header-navigation-position-right {
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    text-align: left;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 224px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    text-align: right;
+  }
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  color: var(--theme-ui-colors-base-5);
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(-0.01201923076923077 * (100vw - 768px))), 14px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-11:hover color,
+.emotion-11:focus color,
+.emotion-11.active color {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-11:hover {
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-11:focus {
+  color: var(--theme-ui-colors-base-3);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-11.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-5);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-16 {
+    height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-16 {
+    height: 800px;
+  }
+}
+
+.emotion-18 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-20 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-21 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-21 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-21 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-22 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-22 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-22 {
+    grid-column: span 8;
+  }
+}
+
+.emotion-24 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  margin: -2px;
+  overflow-x: hidden;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+}
+
+.emotion-24 .breadcrumb-collection-mobile {
+  position: relative;
+}
+
+.emotion-24 .breadcrumb-collection-mobile:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -1px;
+  height: 100%;
+  width: 80px;
+  pointer-events: none;
+}
+
+.emotion-24 nav {
+  white-space: nowrap;
+  overflow-x: scroll;
+  padding: 2px;
+  padding-right: 40px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-24 nav {
+    white-space: normal;
+    overflow-x: visible;
+    padding-right: 2px;
+  }
+}
+
+.emotion-24 nav::-webkit-scrollbar {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-24 {
+    -webkit-align-self: inherit;
+    -ms-flex-item-align: inherit;
+    align-self: inherit;
+  }
+}
+
+.emotion-24 .breadcrumb-collection-mobile:after {
+  background: linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 100%);
+}
+
+.emotion-26 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-align-items: flex-end;
+  -webkit-box-align: flex-end;
+  -ms-flex-align: flex-end;
+  align-items: flex-end;
+  font-size: 16px;
+  line-height: 20px;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  outline-offset: 0;
+  font-weight: 400;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  padding-right: 0;
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-26:hover {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-26:focus {
+  color: var(--theme-ui-colors-base-3);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-27 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  height: 20px;
+}
+
+.emotion-30 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-31 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-31 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<div
+  className="div emotion-0"
+>
+  <header
+    className="emotion-1"
+  >
+    <div
+      className="div emotion-2"
+    >
+      <div
+        className="flex header-wrapper-flex emotion-3"
+      >
+        <div
+          className="div emotion-4"
+        >
+          <a
+            href="/"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onTouchStart={[Function]}
+          >
+            <div
+              className="div emotion-5"
+            >
+              <img
+                alt=""
+                data-nimg="1"
+                decoding="async"
+                height={80}
+                loading="lazy"
+                onError={[Function]}
+                onLoad={[Function]}
+                src="/assets/logo/logo-light.svg"
+                style={
+                  {
+                    "color": "transparent",
+                  }
+                }
+                width={176}
+              />
+            </div>
+          </a>
+        </div>
+        <div
+          className="div header-navigation emotion-6"
+        >
+          <div
+            className="flex header-navigation-flex emotion-3"
+          >
+            <div
+              className="div header-navigation-position emotion-8"
+            >
+              <div
+                className="level-1 header-navigation-position-right emotion-9"
+              >
+                <div
+                  className="div navigation-item emotion-8"
+                >
+                  <a
+                    className=" emotion-11"
+                    href="/about"
+                    onClick={[Function]}
+                    onMouseEnter={[Function]}
+                    onTouchStart={[Function]}
+                    target="_self"
+                  >
+                    About
+                  </a>
+                </div>
+                <div
+                  className="div navigation-item emotion-8"
+                >
+                  <a
+                    className=" emotion-11"
+                    href="/our-products"
+                    onClick={[Function]}
+                    onMouseEnter={[Function]}
+                    onTouchStart={[Function]}
+                    target="_self"
+                  >
+                    Our Products
+                  </a>
+                </div>
+                <div
+                  className="div navigation-item emotion-8"
+                >
+                  <a
+                    className=" emotion-11"
+                    href="/our-services"
+                    onClick={[Function]}
+                    onMouseEnter={[Function]}
+                    onTouchStart={[Function]}
+                    target="_self"
+                  >
+                    Our Services
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div
+    className="div tall-full-width-banner alignment-center emotion-16"
+  >
+    <div
+      className="div tall-full-width-banner-image emotion-8"
+    >
+      <img
+        alt="Test Image"
+        className="emotion-18"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=3840&q=75"
+        srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=3840&q=75 3840w"
+        style={
+          {
+            "bottom": 0,
+            "color": "transparent",
+            "height": "100%",
+            "left": 0,
+            "objectFit": undefined,
+            "objectPosition": undefined,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+            "width": "100%",
+          }
+        }
+      />
+    </div>
+    <div
+      className="div tall-full-width-banner-background emotion-8"
+    >
+      <div
+        className="container emotion-20"
+      >
+        <div
+          className="grid tall-full-width-banner-grid emotion-21"
+        >
+          <div
+            className="column emotion-22"
+          >
+            <div
+              className="flex tall-full-width-banner-text emotion-3"
+            >
+              <div
+                className="div emotion-24"
+              >
+                <div
+                  className="div breadcrumb-collection-mobile emotion-8"
+                >
+                  <nav>
+                    <a
+                      className="emotion-26"
+                      href="/"
+                      onClick={[Function]}
+                      onMouseEnter={[Function]}
+                      onTouchStart={[Function]}
+                    >
+                      Home
+                      <div
+                        className="div emotion-27"
+                      >
+                        <img
+                          alt="chevron_right-icon"
+                          data-nimg="1"
+                          decoding="async"
+                          height={20}
+                          loading="lazy"
+                          onError={[Function]}
+                          onLoad={[Function]}
+                          src="/assets/icons/icon-chevron_right-light.svg"
+                          style={
+                            {
+                              "color": "transparent",
+                            }
+                          }
+                          width={20}
+                        />
+                      </div>
+                    </a>
+                    <a
+                      className="emotion-26"
+                      href="/about"
+                      onClick={[Function]}
+                      onMouseEnter={[Function]}
+                      onTouchStart={[Function]}
+                    >
+                      About
+                      <div
+                        className="div emotion-27"
+                      >
+                        <img
+                          alt="chevron_right-icon"
+                          data-nimg="1"
+                          decoding="async"
+                          height={20}
+                          loading="lazy"
+                          onError={[Function]}
+                          onLoad={[Function]}
+                          src="/assets/icons/icon-chevron_right-light.svg"
+                          style={
+                            {
+                              "color": "transparent",
+                            }
+                          }
+                          width={20}
+                        />
+                      </div>
+                    </a>
+                  </nav>
+                </div>
+              </div>
+              <h1
+                className="display-l emotion-30"
+              >
+                Test Title
+              </h1>
+              <p
+                className="body-l emotion-31"
+              >
+                Test Description
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TallFullWidthBanner renders height in percentages 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  position: absolute;
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .tall-full-width-banner {
+  position: relative;
+  width: 100%;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.emotion-0 .tall-full-width-banner-background {
+  background: var(--theme-ui-colors-base-1);
+  position: relative;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-background {
+    background: var(--theme-ui-colors-tints-dark-50);
+    height: 100%;
+    width: 100%;
+  }
+}
+
+.emotion-0 .tall-full-width-banner-image {
+  position: relative;
+  height: 200px;
+  -webkit-box-flex: 1;
+  -webkit-flex-grow: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-image {
+    position: absolute;
+    height: 100%;
+  }
+}
+
+.emotion-0 .tall-full-width-banner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-0 .tall-full-width-banner-grid {
+  height: 100%;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-grid {
+    padding-top: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-bottom: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-left: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-right: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+  }
+}
+
+.emotion-0 .tall-full-width-banner-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .tall-full-width-banner-text nav {
+  text-align: center;
+}
+
+.emotion-0 .alignment-left .tall-full-width-banner-text {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text {
+    -webkit-align-items: baseline;
+    -webkit-box-align: baseline;
+    -ms-flex-align: baseline;
+    align-items: baseline;
+  }
+}
+
+.emotion-0 .alignment-left .tall-full-width-banner-text nav {
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text nav {
+    text-align: left;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text nav a:first-of-type {
+    padding-left: 0;
+  }
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-1 {
+    height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-1 {
+    height: 50%;
+  }
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-3 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-6 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 2;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-8 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-8 {
+    grid-column: span 8;
+  }
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+  color: var(--theme-ui-colors-base-5);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="div tall-full-width-banner alignment-center emotion-1"
+  >
+    <div
+      className="div tall-full-width-banner-image emotion-2"
+    >
+      <img
+        alt="Test Image"
+        className="emotion-3"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=3840&q=75"
+        srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=3840&q=75 3840w"
+        style={
+          {
+            "bottom": 0,
+            "color": "transparent",
+            "height": "100%",
+            "left": 0,
+            "objectFit": undefined,
+            "objectPosition": undefined,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+            "width": "100%",
+          }
+        }
+      />
+    </div>
+    <div
+      className="div tall-full-width-banner-background emotion-2"
+    >
+      <div
+        className="container emotion-5"
+      >
+        <div
+          className="grid tall-full-width-banner-grid emotion-6"
+        >
+          <div
+            className="column offset emotion-7"
+          />
+          <div
+            className="column emotion-8"
+          >
+            <div
+              className="flex tall-full-width-banner-text emotion-9"
+            >
+              <h1
+                className="display-l emotion-10"
+              >
+                Test Title
+              </h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TallFullWidthBanner renders with required props 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+}
+
+.emotion-0 header {
+  position: absolute;
+  z-index: 500;
+  width: 100%;
+}
+
+.emotion-0 .tall-full-width-banner {
+  position: relative;
+  width: 100%;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.emotion-0 .tall-full-width-banner-background {
+  background: var(--theme-ui-colors-base-1);
+  position: relative;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-background {
+    background: var(--theme-ui-colors-tints-dark-50);
+    height: 100%;
+    width: 100%;
+  }
+}
+
+.emotion-0 .tall-full-width-banner-image {
+  position: relative;
+  height: 200px;
+  -webkit-box-flex: 1;
+  -webkit-flex-grow: 1;
+  -ms-flex-positive: 1;
+  flex-grow: 1;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-image {
+    position: absolute;
+    height: 100%;
+  }
+}
+
+.emotion-0 .tall-full-width-banner-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-0 .tall-full-width-banner-grid {
+  height: 100%;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .tall-full-width-banner-grid {
+    padding-top: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-bottom: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-left: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+    padding-right: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+  }
+}
+
+.emotion-0 .tall-full-width-banner-text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .tall-full-width-banner-text nav {
+  text-align: center;
+}
+
+.emotion-0 .alignment-left .tall-full-width-banner-text {
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text {
+    -webkit-align-items: baseline;
+    -webkit-box-align: baseline;
+    -ms-flex-align: baseline;
+    align-items: baseline;
+  }
+}
+
+.emotion-0 .alignment-left .tall-full-width-banner-text nav {
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text nav {
+    text-align: left;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .alignment-left .tall-full-width-banner-text nav a:first-of-type {
+    padding-left: 0;
+  }
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-1 {
+    height: 440px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-1 {
+    height: 800px;
+  }
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-3 {
+  layout: fill;
+  object-fit: cover;
+  object-position: center;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-6 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-6 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-7 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-7 {
+    grid-column: span 8;
+  }
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+  color: var(--theme-ui-colors-base-5);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="div tall-full-width-banner alignment-center emotion-1"
+  >
+    <div
+      className="div tall-full-width-banner-image emotion-2"
+    >
+      <img
+        alt="Test Image"
+        className="emotion-3"
+        data-nimg="fill"
+        decoding="async"
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=3840&q=75"
+        srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_4096x1991.png&w=3840&q=75 3840w"
+        style={
+          {
+            "bottom": 0,
+            "color": "transparent",
+            "height": "100%",
+            "left": 0,
+            "objectFit": undefined,
+            "objectPosition": undefined,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+            "width": "100%",
+          }
+        }
+      />
+    </div>
+    <div
+      className="div tall-full-width-banner-background emotion-2"
+    >
+      <div
+        className="container emotion-5"
+      >
+        <div
+          className="grid tall-full-width-banner-grid emotion-6"
+        >
+          <div
+            className="column emotion-7"
+          >
+            <div
+              className="flex tall-full-width-banner-text emotion-8"
+            >
+              <h1
+                className="display-l emotion-9"
+              >
+                Test Title
+              </h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

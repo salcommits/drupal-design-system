@@ -1,0 +1,26 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Image renders correctly 1`] = `
+<img
+  alt=""
+  data-nimg="fill"
+  decoding="async"
+  onError={[Function]}
+  onLoad={[Function]}
+  src=""
+  style={
+    {
+      "bottom": 0,
+      "color": "transparent",
+      "height": "100%",
+      "left": 0,
+      "objectFit": undefined,
+      "objectPosition": undefined,
+      "position": "absolute",
+      "right": 0,
+      "top": 0,
+      "width": "100%",
+    }
+  }
+/>
+`;

@@ -1,0 +1,53 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Text & Media component",
+        "id": "Section-TextMedia",
+        "darkMode": "no",
+        "width": "container",
+        "padding": true
+      }
+    }
+  ],
+  "root": {
+    "title": "Text & Media",
+    "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=3351-3966&mode=design&t=3tnhXQRjcKUS521z-0"
+  },
+  "zones": {
+    "Section-TextMedia:light": [
+      {
+        "type": "TextMedia",
+        "props": {
+          "image": "/assets/images/common/placeholder_1312x700.png",
+          "imageAlt": "The placeholder image.",
+          "sectionTitle": "Section title",
+          "sectionTitleHeading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "mainTitle": "Lorem ipsum dolor sit amet consectetur.",
+          "mainTitleHeading": {
+            "level": "h2",
+            "size": "m"
+          },
+          "body": "<p>Lorem ipsum dolor sit amet consectetur. Non velit euismod etiam rhoncus mauris viverra eget. Nisi congue senectus donec arcu porta dui ullamcorper. Nulla ultrices enim amet ullamcorper consequat vulputate. Nisi integer mus velit tempor nibh sagittis. Pellentesque sed cras sed dui in mattis nulla eget. Integer tempor nulla vitae semper. Sit integer sed enim bibendum convallis dui arcu. Dolor sit tempor maecenas amet vitae leo id pellentesque.</p>",
+          "buttons": [
+            {
+              "label": "Download",
+              "variant": "primary",
+              "button": "SimpleLinkButton"
+            },
+            {
+              "label": "Play",
+              "variant": "tertiary",
+              "button": "PlayButton"
+            }
+          ],
+          "id": "TextMedia-component-light"
+        }
+      }
+    ]
+  }
+}

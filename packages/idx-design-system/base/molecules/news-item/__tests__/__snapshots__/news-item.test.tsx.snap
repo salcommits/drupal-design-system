@@ -1,0 +1,1932 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`NewsItem changes the class when hovered 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 60%;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-5 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small3;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  color: white;
+  background-color: primary;
+  border: 0;
+  border-radius: 4px;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: xsmall1;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<div
+  className="flex news-item emotion-0"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onMouseLeave={[Function]}
+>
+  <div
+    className="flex image-wrap  emotion-0"
+  >
+    <div
+      className="emotion-2"
+    >
+      <div
+        className="emotion-3"
+      />
+      <div
+        className="emotion-4"
+      >
+        <img
+          alt="The placeholder image."
+          className="emotion-5"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          onError={[Function]}
+          onLoad={[Function]}
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+          srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+          style={
+            {
+              "bottom": 0,
+              "color": "transparent",
+              "height": "100%",
+              "left": 0,
+              "objectFit": undefined,
+              "objectPosition": undefined,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+              "width": "100%",
+            }
+          }
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="flex text-wrap emotion-0"
+  >
+    <div
+      className="flex tag-date emotion-7"
+    >
+      <a
+        className="link-category-tags-light emotion-8"
+        href="#"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Category tag
+      </a>
+      <p
+        className="body-xs emotion-9"
+      >
+        23 JAN 2024
+      </p>
+    </div>
+    <div
+      className="flex text emotion-0"
+    >
+      <h4
+        className="dynamic-heading dynamic-headline headline-l emotion-11"
+      >
+        Title
+      </h4>
+      <p
+        className="body-m emotion-12"
+      >
+        Body
+      </p>
+    </div>
+    <a
+      href="#"
+      onClick={[Function]}
+      onMouseEnter={[Function]}
+      onTouchStart={[Function]}
+      style={
+        {
+          "display": "inline-block",
+        }
+      }
+    >
+      <div
+        className="emotion-13"
+      >
+        <span
+          className="label-button emotion-14"
+        >
+          Read story
+        </span>
+        <div
+          className="div emotion-15"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-dark.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </div>
+    </a>
+  </div>
+</div>
+`;
+
+exports[`NewsItem changes the class when hovered 2`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 60%;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-5 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small3;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  color: white;
+  background-color: primary;
+  border: 0;
+  border-radius: 4px;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: xsmall1;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<div
+  className="flex news-item emotion-0"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onMouseLeave={[Function]}
+>
+  <div
+    className="flex image-wrap hovered emotion-0"
+  >
+    <div
+      className="emotion-2"
+    >
+      <div
+        className="emotion-3"
+      />
+      <div
+        className="emotion-4"
+      >
+        <img
+          alt="The placeholder image."
+          className="emotion-5"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          onError={[Function]}
+          onLoad={[Function]}
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+          srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+          style={
+            {
+              "bottom": 0,
+              "color": "transparent",
+              "height": "100%",
+              "left": 0,
+              "objectFit": undefined,
+              "objectPosition": undefined,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+              "width": "100%",
+            }
+          }
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="flex text-wrap emotion-0"
+  >
+    <div
+      className="flex tag-date emotion-7"
+    >
+      <a
+        className="link-category-tags-dark emotion-8"
+        href="#"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Category tag
+      </a>
+      <p
+        className="body-xs emotion-9"
+      >
+        23 JAN 2024
+      </p>
+    </div>
+    <div
+      className="flex text emotion-0"
+    >
+      <h4
+        className="dynamic-heading dynamic-headline headline-l emotion-11"
+      >
+        Title
+      </h4>
+      <p
+        className="body-m emotion-12"
+      >
+        Body
+      </p>
+    </div>
+    <a
+      href="#"
+      onClick={[Function]}
+      onMouseEnter={[Function]}
+      onTouchStart={[Function]}
+      style={
+        {
+          "display": "inline-block",
+        }
+      }
+    >
+      <div
+        className="emotion-13"
+      >
+        <span
+          className="label-button emotion-14"
+        >
+          Read story
+        </span>
+        <div
+          className="div emotion-15"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-light.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </div>
+    </a>
+  </div>
+</div>
+`;
+
+exports[`NewsItem changes the class when hovered 3`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 60%;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-5 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small3;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  color: white;
+  background-color: primary;
+  border: 0;
+  border-radius: 4px;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: xsmall1;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<div
+  className="flex news-item emotion-0"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onMouseLeave={[Function]}
+>
+  <div
+    className="flex image-wrap  emotion-0"
+  >
+    <div
+      className="emotion-2"
+    >
+      <div
+        className="emotion-3"
+      />
+      <div
+        className="emotion-4"
+      >
+        <img
+          alt="The placeholder image."
+          className="emotion-5"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          onError={[Function]}
+          onLoad={[Function]}
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+          srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+          style={
+            {
+              "bottom": 0,
+              "color": "transparent",
+              "height": "100%",
+              "left": 0,
+              "objectFit": undefined,
+              "objectPosition": undefined,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+              "width": "100%",
+            }
+          }
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="flex text-wrap emotion-0"
+  >
+    <div
+      className="flex tag-date emotion-7"
+    >
+      <a
+        className="link-category-tags-light emotion-8"
+        href="#"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Category tag
+      </a>
+      <p
+        className="body-xs emotion-9"
+      >
+        23 JAN 2024
+      </p>
+    </div>
+    <div
+      className="flex text emotion-0"
+    >
+      <h4
+        className="dynamic-heading dynamic-headline headline-l emotion-11"
+      >
+        Title
+      </h4>
+      <p
+        className="body-m emotion-12"
+      >
+        Body
+      </p>
+    </div>
+    <a
+      href="#"
+      onClick={[Function]}
+      onMouseEnter={[Function]}
+      onTouchStart={[Function]}
+      style={
+        {
+          "display": "inline-block",
+        }
+      }
+    >
+      <div
+        className="emotion-13"
+      >
+        <span
+          className="label-button emotion-14"
+        >
+          Read story
+        </span>
+        <div
+          className="div emotion-15"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-dark.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </div>
+    </a>
+  </div>
+</div>
+`;
+
+exports[`NewsItem renders title, body, category, date, body, link 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 394px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  gap: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    max-width: 394px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 {
+    max-width: 608px;
+  }
+}
+
+.emotion-0 .image-wrap {
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+}
+
+.emotion-0 .image-wrap.hovered img {
+  -webkit-transition: 0.3s all ease-in-out;
+  transition: 0.3s all ease-in-out;
+  -webkit-transform: scale(1.2);
+  -moz-transform: scale(1.2);
+  -ms-transform: scale(1.2);
+  transform: scale(1.2);
+}
+
+.emotion-0 .image-wrap>div {
+  width: 394px;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .image-wrap>div {
+    width: 394px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .image-wrap>div {
+    width: 608px;
+  }
+}
+
+.emotion-0 .text-wrap {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .text-wrap {
+    padding: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .text-wrap {
+    padding: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-0 .text-wrap .text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .text-wrap .tag-date {
+  -webkit-flex-direction: inherit;
+  -ms-flex-direction: inherit;
+  flex-direction: inherit;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .text-wrap .tag-date {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-align-items: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.emotion-0 a>div {
+  padding-left: 0px;
+}
+
+.emotion-0:hover {
+  cursor: pointer;
+}
+
+.emotion-0:hover .text-wrap,
+.emotion-0:hover .text-wrap * {
+  background-color: var(--theme-ui-colors-base-1);
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 60%;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-5 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  letter-spacing: clamp(0.8px, calc(0.8px + calc(0 * (100vw - 768px))), 0.8px);
+  text-transform: uppercase;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-8:hover {
+  outline-color: var(--theme-ui-colors-tints-dark-50);
+}
+
+.emotion-8:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-9 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(20px, calc(20px + calc(0.014423076923076924 * (100vw - 768px))), 32px);
+  line-height: clamp(28px, calc(28px + calc(0.019230769230769232 * (100vw - 768px))), 44px);
+  display: inline-block;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-12 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: transparent;
+}
+
+.emotion-13 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-13 {
+    width: auto;
+  }
+}
+
+.emotion-13 .label-button {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-13:hover {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--theme-ui-colors-base-2);
+  font-weight: 600;
+}
+
+.emotion-13:focus {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-14 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<div
+  className="flex news-item emotion-0"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onMouseLeave={[Function]}
+>
+  <div
+    className="flex image-wrap  emotion-1"
+  >
+    <div
+      className="emotion-2"
+    >
+      <div
+        className="emotion-3"
+      />
+      <div
+        className="emotion-4"
+      >
+        <img
+          alt="The placeholder image."
+          className="emotion-5"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          onError={[Function]}
+          onLoad={[Function]}
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+          srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+          style={
+            {
+              "bottom": 0,
+              "color": "transparent",
+              "height": "100%",
+              "left": 0,
+              "objectFit": undefined,
+              "objectPosition": undefined,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+              "width": "100%",
+            }
+          }
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="flex text-wrap emotion-1"
+  >
+    <div
+      className="flex tag-date emotion-7"
+    >
+      <a
+        className="link-category-tags-light emotion-8"
+        href="#"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Category tag
+      </a>
+      <p
+        className="body-xs emotion-9"
+      >
+        23 JAN 2024
+      </p>
+    </div>
+    <div
+      className="flex text emotion-1"
+    >
+      <h4
+        className="dynamic-heading dynamic-headline headline-l emotion-11"
+      >
+        Title
+      </h4>
+      <p
+        className="body-m emotion-12"
+      >
+        Body
+      </p>
+    </div>
+    <a
+      href="#"
+      onClick={[Function]}
+      onMouseEnter={[Function]}
+      onTouchStart={[Function]}
+      style={
+        {
+          "display": "inline-block",
+        }
+      }
+    >
+      <div
+        className="emotion-13"
+      >
+        <span
+          className="label-button emotion-14"
+        >
+          Read story
+        </span>
+        <div
+          className="div emotion-15"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-dark.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </div>
+    </a>
+  </div>
+</div>
+`;
+
+exports[`NewsItem renders without errors 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 394px;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  gap: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    max-width: 394px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 {
+    max-width: 608px;
+  }
+}
+
+.emotion-0 .image-wrap {
+  -webkit-flex-shrink: 0;
+  -ms-flex-negative: 0;
+  flex-shrink: 0;
+  -webkit-align-self: stretch;
+  -ms-flex-item-align: stretch;
+  align-self: stretch;
+}
+
+.emotion-0 .image-wrap.hovered img {
+  -webkit-transition: 0.3s all ease-in-out;
+  transition: 0.3s all ease-in-out;
+  -webkit-transform: scale(1.2);
+  -moz-transform: scale(1.2);
+  -ms-transform: scale(1.2);
+  transform: scale(1.2);
+}
+
+.emotion-0 .image-wrap>div {
+  width: 394px;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .image-wrap>div {
+    width: 394px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .image-wrap>div {
+    width: 608px;
+  }
+}
+
+.emotion-0 .text-wrap {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .text-wrap {
+    padding: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-0 .text-wrap {
+    padding: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+.emotion-0 .text-wrap .text {
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-0 .text-wrap .tag-date {
+  -webkit-flex-direction: inherit;
+  -ms-flex-direction: inherit;
+  flex-direction: inherit;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .text-wrap .tag-date {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-align-items: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.emotion-0 a>div {
+  padding-left: 0px;
+}
+
+.emotion-0:hover {
+  cursor: pointer;
+}
+
+.emotion-0:hover .text-wrap,
+.emotion-0:hover .text-wrap * {
+  background-color: var(--theme-ui-colors-base-1);
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: 0;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 60%;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-5 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  letter-spacing: clamp(0.8px, calc(0.8px + calc(0 * (100vw - 768px))), 0.8px);
+  text-transform: uppercase;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-8:hover {
+  outline-color: var(--theme-ui-colors-tints-dark-50);
+}
+
+.emotion-8:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-9 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(20px, calc(20px + calc(0.014423076923076924 * (100vw - 768px))), 32px);
+  line-height: clamp(28px, calc(28px + calc(0.019230769230769232 * (100vw - 768px))), 44px);
+  display: inline-block;
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-12 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: transparent;
+}
+
+.emotion-13 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-13 {
+    width: auto;
+  }
+}
+
+.emotion-13 .label-button {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-13:hover {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--theme-ui-colors-base-2);
+  font-weight: 600;
+}
+
+.emotion-13:focus {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-14 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<div
+  className="flex news-item emotion-0"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onMouseLeave={[Function]}
+>
+  <div
+    className="flex image-wrap  emotion-1"
+  >
+    <div
+      className="emotion-2"
+    >
+      <div
+        className="emotion-3"
+      />
+      <div
+        className="emotion-4"
+      >
+        <img
+          alt="The placeholder image."
+          className="emotion-5"
+          data-nimg="fill"
+          decoding="async"
+          loading="lazy"
+          onError={[Function]}
+          onLoad={[Function]}
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+          srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+          style={
+            {
+              "bottom": 0,
+              "color": "transparent",
+              "height": "100%",
+              "left": 0,
+              "objectFit": undefined,
+              "objectPosition": undefined,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+              "width": "100%",
+            }
+          }
+        />
+      </div>
+    </div>
+  </div>
+  <div
+    className="flex text-wrap emotion-1"
+  >
+    <div
+      className="flex tag-date emotion-7"
+    >
+      <a
+        className="link-category-tags-light emotion-8"
+        href="#"
+        onClick={[Function]}
+        onMouseEnter={[Function]}
+        onTouchStart={[Function]}
+      >
+        Category tag
+      </a>
+      <p
+        className="body-xs emotion-9"
+      >
+        23 JAN 2024
+      </p>
+    </div>
+    <div
+      className="flex text emotion-1"
+    >
+      <h4
+        className="dynamic-heading dynamic-headline headline-l emotion-11"
+      >
+        Title
+      </h4>
+      <p
+        className="body-m emotion-12"
+      >
+        Body
+      </p>
+    </div>
+    <a
+      href="#"
+      onClick={[Function]}
+      onMouseEnter={[Function]}
+      onTouchStart={[Function]}
+      style={
+        {
+          "display": "inline-block",
+        }
+      }
+    >
+      <div
+        className="emotion-13"
+      >
+        <span
+          className="label-button emotion-14"
+        >
+          Read story
+        </span>
+        <div
+          className="div emotion-15"
+        >
+          <img
+            alt="chevron_right-icon"
+            data-nimg="1"
+            decoding="async"
+            height={20}
+            loading="lazy"
+            onError={[Function]}
+            onLoad={[Function]}
+            src="/assets/icons/icon-chevron_right-dark.svg"
+            style={
+              {
+                "color": "transparent",
+              }
+            }
+            width={20}
+          />
+        </div>
+      </div>
+    </a>
+  </div>
+</div>
+`;

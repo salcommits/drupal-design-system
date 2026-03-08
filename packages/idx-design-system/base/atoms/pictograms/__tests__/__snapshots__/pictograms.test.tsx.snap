@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Pictograms renders 1`] = `
+<img
+  alt="test-icon"
+  data-nimg="1"
+  decoding="async"
+  height={100}
+  loading="lazy"
+  onError={[Function]}
+  onLoad={[Function]}
+  src="/assets/pictograms/pictogram-test-light.svg"
+  style={
+    {
+      "color": "transparent",
+    }
+  }
+  width={100}
+/>
+`;

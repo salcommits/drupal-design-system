@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": [
+        "./variations/*",
+        "../../packages/idx-design-system/*",
+        "../../packages/idx-next-drupal-connector/*",
+        "../../packages/idx-puck-connector/*",
+        "./*"
+      ],
+      "@idx/puck-connector/*": ["../../packages/idx-puck-connector/*"],
+      "@/original/*": ["./*"],
+      "@idx/design-system/*": [
+        "./variations/*",
+        "../../packages/idx-design-system/*"
+      ],
+      "@idx/design-system-base/*": [
+        "../../packages/idx-design-system/*",
+        "@idx/design-system/*"
+      ]
+    },
+    "target": "es2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": false,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "jsxImportSource": "theme-ui",
+    "baseUrl": "./",
+    "incremental": true
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", "**/*.js", "**/*.jsx"],
+  "exclude": ["node_modules"]
+}

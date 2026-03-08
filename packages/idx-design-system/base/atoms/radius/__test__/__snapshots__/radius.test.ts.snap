@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Radius has not changed 1`] = `
+{
+  "large": [
+    "16px",
+    "20px",
+    "24px",
+  ],
+  "medium": [
+    "8px",
+    "12px",
+    "16px",
+  ],
+  "none": [
+    "0px",
+    "0px",
+    "0px",
+  ],
+  "small": [
+    "4px",
+    "6px",
+    "8px",
+  ],
+  "xlarge": [
+    "16px",
+    "24px",
+    "40px",
+  ],
+  "xsmall": [
+    "2px",
+    "2px",
+    "4px",
+  ],
+  "xxlarge": [
+    "24px",
+    "40px",
+    "60px",
+  ],
+}
+`;

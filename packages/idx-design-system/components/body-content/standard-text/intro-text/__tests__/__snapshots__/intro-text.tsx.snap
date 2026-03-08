@@ -1,0 +1,361 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`IntroText renders with center text position 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: small2;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: medium3;
+  padding-right: medium3;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-1 {
+    grid-gap: small3;
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-1 {
+    grid-gap: small1;
+  }
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 3;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-3 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-3 {
+    grid-column: span 6;
+  }
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: small3;
+}
+
+<div>
+  <div
+    class="container emotion-0"
+  >
+    <div
+      class="grid emotion-1"
+    >
+      <div
+        class="column offset emotion-2"
+      />
+      <div
+        class="column emotion-3"
+      >
+        <div
+          class="div emotion-4"
+        >
+          <div
+            class="flex emotion-5"
+          >
+            <div
+              class="flex child-wrap emotion-5"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`IntroText renders with default props 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: small2;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: medium3;
+  padding-right: medium3;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-1 {
+    grid-gap: small3;
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-1 {
+    grid-gap: small1;
+  }
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 3;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-3 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-3 {
+    grid-column: span 6;
+  }
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: small3;
+}
+
+<div>
+  <div
+    class="container emotion-0"
+  >
+    <div
+      class="grid emotion-1"
+    >
+      <div
+        class="column offset emotion-2"
+      />
+      <div
+        class="column emotion-3"
+      >
+        <div
+          class="div emotion-4"
+        >
+          <div
+            class="flex emotion-5"
+          >
+            <div
+              class="flex child-wrap emotion-5"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`IntroText renders with left text position 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: small2;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: medium3;
+  padding-right: medium3;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-1 {
+    grid-gap: small3;
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-1 {
+    grid-gap: small1;
+  }
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 3;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-3 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-3 {
+    grid-column: span 6;
+  }
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: small3;
+}
+
+<div>
+  <div
+    class="container emotion-0"
+  >
+    <div
+      class="grid emotion-1"
+    >
+      <div
+        class="column offset emotion-2"
+      />
+      <div
+        class="column emotion-3"
+      >
+        <div
+          class="div emotion-4"
+        >
+          <div
+            class="flex emotion-5"
+          >
+            <div
+              class="flex child-wrap emotion-5"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

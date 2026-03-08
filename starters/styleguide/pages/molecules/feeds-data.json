@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "News Story Item",
+        "id": "Section-NewsItem",
+        "darkMode": "no",
+        "width": "container",
+        "padding": true
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Feeds Molecules",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=2118-41296&mode=design&t=PEUkEfGFcZsj0mcp-0"
+    }
+  },
+  "zones": {
+    "Section-NewsItem:light": [
+      {
+        "type": "NewsItem",
+        "props": {
+          "id": "QuoteText-component-light",
+          "imageSrc": "/assets/images/common/placeholder_1312x700.png",
+          "imageAlt": "The placeholder image.",
+          "title": "Lorem ipsum dolor sit amet consectetur.",
+          "heading": {
+            "level": "h4",
+            "size": "l"
+          },
+          "categoryTitle": "Category tag",
+          "categoryUrl": "#",
+          "date": "23 JAN 2024",
+          "body": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio adipiscing nisi massa adipiscing ac faucibus.",
+          "linkTitle": "Read story",
+          "linkUrl": "#"
+        }
+      }
+    ]
+  }
+}

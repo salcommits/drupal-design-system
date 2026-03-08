@@ -1,0 +1,2706 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Buttons (Light) Render with link 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  style={
+    {
+      "display": "inline-block",
+    }
+  }
+>
+  <div
+    className="emotion-0"
+  >
+    <span
+      className="label-button emotion-1"
+    >
+      Text
+    </span>
+  </div>
+</a>
+`;
+
+exports[`Buttons (Light) has correct styles for mobile 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<button
+  className="emotion-0"
+>
+  <span
+    className="label-button emotion-1"
+  >
+    Text
+  </span>
+</button>
+`;
+
+exports[`Buttons (Light) renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<button
+  className="emotion-0"
+>
+  <span
+    className="label-button emotion-1"
+  >
+    Text
+  </span>
+</button>
+`;
+
+exports[`Buttons (Light) renders text link 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: transparent;
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0:hover {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--theme-ui-colors-base-2);
+  font-weight: 600;
+}
+
+.emotion-0:focus {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<button
+  className="emotion-0"
+>
+  <span
+    className="label-button emotion-1"
+  >
+    Text
+  </span>
+</button>
+`;
+
+exports[`Buttons (Light) renders text link dark 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: transparent;
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-0:focus {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<button
+  className="emotion-0"
+>
+  <span
+    className="label-button emotion-1"
+  >
+    Text
+  </span>
+</button>
+`;
+
+exports[`Buttons (Light) supports both icons 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-2 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<button
+  className="emotion-0"
+>
+  <div
+    className="div emotion-1"
+  >
+    <img
+      alt="chevron_left-icon"
+      data-nimg="1"
+      decoding="async"
+      height={20}
+      loading="lazy"
+      onError={[Function]}
+      onLoad={[Function]}
+      src="/assets/icons/icon-chevron_left-light.svg"
+      style={
+        {
+          "color": "transparent",
+        }
+      }
+      width={20}
+    />
+  </div>
+  <span
+    className="label-button emotion-2"
+  >
+    Text
+  </span>
+  <div
+    className="div emotion-3"
+  >
+    <img
+      alt="chevron_right-icon"
+      data-nimg="1"
+      decoding="async"
+      height={20}
+      loading="lazy"
+      onError={[Function]}
+      onLoad={[Function]}
+      src="/assets/icons/icon-chevron_right-light.svg"
+      style={
+        {
+          "color": "transparent",
+        }
+      }
+      width={20}
+    />
+  </div>
+</button>
+`;
+
+exports[`Buttons (Light) supports left icon 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-2 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<button
+  className="emotion-0"
+>
+  <div
+    className="div emotion-1"
+  >
+    <img
+      alt="chevron_left-icon"
+      data-nimg="1"
+      decoding="async"
+      height={20}
+      loading="lazy"
+      onError={[Function]}
+      onLoad={[Function]}
+      src="/assets/icons/icon-chevron_left-light.svg"
+      style={
+        {
+          "color": "transparent",
+        }
+      }
+      width={20}
+    />
+  </div>
+  <span
+    className="label-button emotion-2"
+  >
+    Text
+  </span>
+</button>
+`;
+
+exports[`Buttons (Light) supports right icon 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<button
+  className="emotion-0"
+>
+  <span
+    className="label-button emotion-1"
+  >
+    Text
+  </span>
+  <div
+    className="div emotion-2"
+  >
+    <img
+      alt="chevron_right-icon"
+      data-nimg="1"
+      decoding="async"
+      height={20}
+      loading="lazy"
+      onError={[Function]}
+      onLoad={[Function]}
+      src="/assets/icons/icon-chevron_right-light.svg"
+      style={
+        {
+          "color": "transparent",
+        }
+      }
+      width={20}
+    />
+  </div>
+</button>
+`;
+
+exports[`Buttons (pre-defined) BackButton href work as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-2 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  style={
+    {
+      "display": "inline-block",
+    }
+  }
+>
+  <div
+    className="emotion-0"
+  >
+    <div
+      className="div emotion-1"
+    >
+      <img
+        alt="chevron_left-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_left-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+    <span
+      className="label-button emotion-2"
+    >
+      Text
+    </span>
+  </div>
+</a>
+`;
+
+exports[`Buttons (pre-defined) DownloadButton href work as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-2 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  style={
+    {
+      "display": "inline-block",
+    }
+  }
+>
+  <div
+    className="emotion-0"
+  >
+    <div
+      className="div emotion-1"
+    >
+      <img
+        alt="arrow_in_down-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-arrow_in_down-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+    <span
+      className="label-button emotion-2"
+    >
+      Text
+    </span>
+  </div>
+</a>
+`;
+
+exports[`Buttons (pre-defined) ExternalLinkButton href work as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  style={
+    {
+      "display": "inline-block",
+    }
+  }
+>
+  <div
+    className="emotion-0"
+  >
+    <span
+      className="label-button emotion-1"
+    >
+      Text
+    </span>
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="arrow_up_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-arrow_up_right-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </div>
+</a>
+`;
+
+exports[`Buttons (pre-defined) LoadMoreButton href work as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  style={
+    {
+      "display": "inline-block",
+    }
+  }
+>
+  <div
+    className="emotion-0"
+  >
+    <span
+      className="label-button emotion-1"
+    >
+      Text
+    </span>
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="add-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-add-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </div>
+</a>
+`;
+
+exports[`Buttons (pre-defined) NextButton href work as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  style={
+    {
+      "display": "inline-block",
+    }
+  }
+>
+  <div
+    className="emotion-0"
+  >
+    <span
+      className="label-button emotion-1"
+    >
+      Text
+    </span>
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </div>
+</a>
+`;
+
+exports[`Buttons (pre-defined) SearchButton href work as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  style={
+    {
+      "display": "inline-block",
+    }
+  }
+>
+  <div
+    className="emotion-0"
+  >
+    <span
+      className="label-button emotion-1"
+    >
+      Text
+    </span>
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="search-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-search-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </div>
+</a>
+`;
+
+exports[`Buttons (pre-defined) SimpleLinkButton href work as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  style={
+    {
+      "display": "inline-block",
+    }
+  }
+>
+  <div
+    className="emotion-0"
+  >
+    <span
+      className="label-button emotion-1"
+    >
+      Text
+    </span>
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </div>
+</a>
+`;
+
+exports[`Buttons (pre-defined) Submit dark mode work as expected with default params 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  background-color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-0:focus {
+  background-color: var(--theme-ui-colors-base-1);
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<button
+  className="emotion-0"
+>
+  <span
+    className="label-button emotion-1"
+  >
+    Text
+  </span>
+</button>
+`;
+
+exports[`Buttons (pre-defined) TextLink dark mode work as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: transparent;
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--theme-ui-colors-base-3);
+}
+
+.emotion-0:focus {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  style={
+    {
+      "display": "inline-block",
+    }
+  }
+>
+  <div
+    className="emotion-0"
+  >
+    <span
+      className="label-button emotion-1"
+    >
+      Text
+    </span>
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-light.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </div>
+</a>
+`;
+
+exports[`Buttons (pre-defined) TextLink without href work as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: transparent;
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0:hover {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--theme-ui-colors-base-2);
+  font-weight: 600;
+}
+
+.emotion-0:focus {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<button
+  className="emotion-0"
+>
+  <span
+    className="label-button emotion-1"
+  >
+    Text
+  </span>
+  <div
+    className="div emotion-2"
+  >
+    <img
+      alt="chevron_right-icon"
+      data-nimg="1"
+      decoding="async"
+      height={20}
+      loading="lazy"
+      onError={[Function]}
+      onLoad={[Function]}
+      src="/assets/icons/icon-chevron_right-dark.svg"
+      style={
+        {
+          "color": "transparent",
+        }
+      }
+      width={20}
+    />
+  </div>
+</button>
+`;
+
+exports[`Buttons (pre-defined) TextLink work as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  appearance: none;
+  display: inline-block;
+  text-align: center;
+  line-height: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-size: inherit;
+  padding-left: 3px;
+  padding-right: 3px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  padding-top: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-bottom: clamp(8px, calc(8px + calc(0.004807692307692308 * (100vw - 768px))), 12px);
+  padding-left: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  padding-right: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  border-radius: 0px;
+  border-radius: 0px;
+  border-radius: 0px;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  font-family: inherit;
+  font-weight: 600;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  background-color: transparent;
+}
+
+.emotion-0 backgroundColor {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 {
+    width: auto;
+  }
+}
+
+.emotion-0 .label-button {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0:hover {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--theme-ui-colors-base-2);
+  font-weight: 600;
+}
+
+.emotion-0:focus {
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-1 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  height: 20px;
+}
+
+<a
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+  style={
+    {
+      "display": "inline-block",
+    }
+  }
+>
+  <div
+    className="emotion-0"
+  >
+    <span
+      className="label-button emotion-1"
+    >
+      Text
+    </span>
+    <div
+      className="div emotion-2"
+    >
+      <img
+        alt="chevron_right-icon"
+        data-nimg="1"
+        decoding="async"
+        height={20}
+        loading="lazy"
+        onError={[Function]}
+        onLoad={[Function]}
+        src="/assets/icons/icon-chevron_right-dark.svg"
+        style={
+          {
+            "color": "transparent",
+          }
+        }
+        width={20}
+      />
+    </div>
+  </div>
+</a>
+`;

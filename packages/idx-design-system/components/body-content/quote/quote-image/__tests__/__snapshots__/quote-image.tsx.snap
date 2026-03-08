@@ -1,0 +1,1733 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`QuoteImage renders with default props 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: small2;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: medium3;
+  padding-right: medium3;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-2 {
+    grid-gap: small3;
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-2 {
+    grid-gap: small1;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 100%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small3;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+<div>
+  <div
+    class="div emotion-0"
+  >
+    <div
+      class="container emotion-1"
+    >
+      <div
+        class="grid grid-wrap emotion-2"
+      >
+        <div
+          class="column emotion-3"
+        >
+          <div
+            class="div image-wrap emotion-0"
+          >
+            <div
+              class="emotion-5"
+            >
+              <div
+                class="emotion-6"
+              />
+              <div
+                class="emotion-7"
+              >
+                <img
+                  alt="The placeholder image."
+                  class="emotion-8"
+                  data-nimg="fill"
+                  decoding="async"
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                  srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                  style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="column emotion-9"
+        >
+          <div
+            class="flex text-wrap emotion-10"
+          >
+            <div
+              class="flex emotion-10"
+            >
+              <div
+                class="flex quote-text quote-position-left emotion-10"
+              >
+                <div
+                  class="div quote-text-quote emotion-0"
+                >
+                  <span
+                    class="quote-m dynamic-quote emotion-14"
+                  >
+                    “
+                    Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                    ”
+                  </span>
+                </div>
+                <div
+                  class="flex quote-text-author quote-position-left emotion-10"
+                >
+                  <h6
+                    class="dynamic-heading dynamic-headline headline-s emotion-16"
+                  >
+                    Author
+                  </h6>
+                  <p
+                    class="body-s emotion-17"
+                  >
+                    Title
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`QuoteImage renders with large size prop 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: small2;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: medium3;
+  padding-right: medium3;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-2 {
+    grid-gap: small3;
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-2 {
+    grid-gap: small1;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 100%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small3;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+<div>
+  <div
+    class="div emotion-0"
+  >
+    <div
+      class="container emotion-1"
+    >
+      <div
+        class="grid grid-wrap emotion-2"
+      >
+        <div
+          class="column emotion-3"
+        >
+          <div
+            class="div image-wrap emotion-0"
+          >
+            <div
+              class="emotion-5"
+            >
+              <div
+                class="emotion-6"
+              />
+              <div
+                class="emotion-7"
+              >
+                <img
+                  alt="The placeholder image."
+                  class="emotion-8"
+                  data-nimg="fill"
+                  decoding="async"
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                  srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                  style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="column emotion-9"
+        >
+          <div
+            class="flex text-wrap emotion-10"
+          >
+            <div
+              class="flex emotion-10"
+            >
+              <div
+                class="flex quote-text quote-position-left emotion-10"
+              >
+                <div
+                  class="div quote-text-quote emotion-0"
+                >
+                  <span
+                    class="quote-l dynamic-quote emotion-14"
+                  >
+                    “
+                    Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                    ”
+                  </span>
+                </div>
+                <div
+                  class="flex quote-text-author quote-position-left emotion-10"
+                >
+                  <h6
+                    class="dynamic-heading dynamic-headline headline-s emotion-16"
+                  >
+                    Author
+                  </h6>
+                  <p
+                    class="body-s emotion-17"
+                  >
+                    Title
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`QuoteImage renders with medium size prop 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: small2;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: medium3;
+  padding-right: medium3;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-2 {
+    grid-gap: small3;
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-2 {
+    grid-gap: small1;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 100%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small3;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+<div>
+  <div
+    class="div emotion-0"
+  >
+    <div
+      class="container emotion-1"
+    >
+      <div
+        class="grid grid-wrap emotion-2"
+      >
+        <div
+          class="column emotion-3"
+        >
+          <div
+            class="div image-wrap emotion-0"
+          >
+            <div
+              class="emotion-5"
+            >
+              <div
+                class="emotion-6"
+              />
+              <div
+                class="emotion-7"
+              >
+                <img
+                  alt="The placeholder image."
+                  class="emotion-8"
+                  data-nimg="fill"
+                  decoding="async"
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                  srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                  style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="column emotion-9"
+        >
+          <div
+            class="flex text-wrap emotion-10"
+          >
+            <div
+              class="flex emotion-10"
+            >
+              <div
+                class="flex quote-text quote-position-left emotion-10"
+              >
+                <div
+                  class="div quote-text-quote emotion-0"
+                >
+                  <span
+                    class="quote-m dynamic-quote emotion-14"
+                  >
+                    “
+                    Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                    ”
+                  </span>
+                </div>
+                <div
+                  class="flex quote-text-author quote-position-left emotion-10"
+                >
+                  <h6
+                    class="dynamic-heading dynamic-headline headline-s emotion-16"
+                  >
+                    Author
+                  </h6>
+                  <p
+                    class="body-s emotion-17"
+                  >
+                    Title
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`QuoteImage renders with props of image position (left) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: small2;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: medium3;
+  padding-right: medium3;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-2 {
+    grid-gap: small3;
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-2 {
+    grid-gap: small1;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 100%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small3;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+<div>
+  <div
+    class="div emotion-0"
+  >
+    <div
+      class="container emotion-1"
+    >
+      <div
+        class="grid grid-wrap emotion-2"
+      >
+        <div
+          class="column emotion-3"
+        >
+          <div
+            class="div image-wrap emotion-0"
+          >
+            <div
+              class="emotion-5"
+            >
+              <div
+                class="emotion-6"
+              />
+              <div
+                class="emotion-7"
+              >
+                <img
+                  alt="The placeholder image."
+                  class="emotion-8"
+                  data-nimg="fill"
+                  decoding="async"
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                  srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                  style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="column emotion-9"
+        >
+          <div
+            class="flex text-wrap emotion-10"
+          >
+            <div
+              class="flex emotion-10"
+            >
+              <div
+                class="flex quote-text quote-position-left emotion-10"
+              >
+                <div
+                  class="div quote-text-quote emotion-0"
+                >
+                  <span
+                    class="quote-m dynamic-quote emotion-14"
+                  >
+                    “
+                    Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                    ”
+                  </span>
+                </div>
+                <div
+                  class="flex quote-text-author quote-position-left emotion-10"
+                >
+                  <h6
+                    class="dynamic-heading dynamic-headline headline-s emotion-16"
+                  >
+                    Author
+                  </h6>
+                  <p
+                    class="body-s emotion-17"
+                  >
+                    Title
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`QuoteImage renders with props of image position (right) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: small2;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: medium3;
+  padding-right: medium3;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-2 {
+    grid-gap: small3;
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-2 {
+    grid-gap: small1;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 100%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-9 {
+    grid-column: span 8;
+    -webkit-order: -1;
+    -ms-flex-order: -1;
+    order: -1;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small3;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+<div>
+  <div
+    class="div emotion-0"
+  >
+    <div
+      class="container emotion-1"
+    >
+      <div
+        class="grid grid-wrap emotion-2"
+      >
+        <div
+          class="column emotion-3"
+        >
+          <div
+            class="div image-wrap emotion-0"
+          >
+            <div
+              class="emotion-5"
+            >
+              <div
+                class="emotion-6"
+              />
+              <div
+                class="emotion-7"
+              >
+                <img
+                  alt="The placeholder image."
+                  class="emotion-8"
+                  data-nimg="fill"
+                  decoding="async"
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                  srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                  style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="column emotion-9"
+        >
+          <div
+            class="flex text-wrap emotion-10"
+          >
+            <div
+              class="flex emotion-10"
+            >
+              <div
+                class="flex quote-text quote-position-left emotion-10"
+              >
+                <div
+                  class="div quote-text-quote emotion-0"
+                >
+                  <span
+                    class="quote-m dynamic-quote emotion-14"
+                  >
+                    “
+                    Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                    ”
+                  </span>
+                </div>
+                <div
+                  class="flex quote-text-author quote-position-left emotion-10"
+                >
+                  <h6
+                    class="dynamic-heading dynamic-headline headline-s emotion-16"
+                  >
+                    Author
+                  </h6>
+                  <p
+                    class="body-s emotion-17"
+                  >
+                    Title
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`QuoteImage renders with props of quote variation (center) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: small2;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: medium3;
+  padding-right: medium3;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-2 {
+    grid-gap: small3;
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-2 {
+    grid-gap: small1;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 100%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small3;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+<div>
+  <div
+    class="div emotion-0"
+  >
+    <div
+      class="container emotion-1"
+    >
+      <div
+        class="grid grid-wrap emotion-2"
+      >
+        <div
+          class="column emotion-3"
+        >
+          <div
+            class="div image-wrap emotion-0"
+          >
+            <div
+              class="emotion-5"
+            >
+              <div
+                class="emotion-6"
+              />
+              <div
+                class="emotion-7"
+              >
+                <img
+                  alt="The placeholder image."
+                  class="emotion-8"
+                  data-nimg="fill"
+                  decoding="async"
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                  srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                  style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="column emotion-9"
+        >
+          <div
+            class="flex text-wrap emotion-10"
+          >
+            <div
+              class="flex emotion-10"
+            >
+              <div
+                class="flex quote-text quote-position-center emotion-10"
+              >
+                <div
+                  class="div quote-text-quote emotion-0"
+                >
+                  <span
+                    class="quote-m dynamic-quote emotion-14"
+                  >
+                    “
+                    Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                    ”
+                  </span>
+                </div>
+                <div
+                  class="flex quote-text-author quote-position-center emotion-10"
+                >
+                  <h6
+                    class="dynamic-heading dynamic-headline headline-s emotion-16"
+                  >
+                    Author
+                  </h6>
+                  <p
+                    class="body-s emotion-17"
+                  >
+                    Title
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`QuoteImage renders with props of quote variation (left) 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: small2;
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: medium3;
+  padding-right: medium3;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-2 {
+    grid-gap: small3;
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-2 {
+    grid-gap: small1;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-3 {
+    grid-column: span 4;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 100%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 40em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+@media screen and (min-width: 52em) {
+  .emotion-9 {
+    grid-column: span 8;
+  }
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: small3;
+}
+
+.emotion-14 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-16 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+}
+
+.emotion-17 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+}
+
+<div>
+  <div
+    class="div emotion-0"
+  >
+    <div
+      class="container emotion-1"
+    >
+      <div
+        class="grid grid-wrap emotion-2"
+      >
+        <div
+          class="column emotion-3"
+        >
+          <div
+            class="div image-wrap emotion-0"
+          >
+            <div
+              class="emotion-5"
+            >
+              <div
+                class="emotion-6"
+              />
+              <div
+                class="emotion-7"
+              >
+                <img
+                  alt="The placeholder image."
+                  class="emotion-8"
+                  data-nimg="fill"
+                  decoding="async"
+                  loading="lazy"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                  srcset="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                  style="position: absolute; height: 100%; width: 100%; left: 0px; top: 0px; right: 0px; bottom: 0px; color: transparent;"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="column emotion-9"
+        >
+          <div
+            class="flex text-wrap emotion-10"
+          >
+            <div
+              class="flex emotion-10"
+            >
+              <div
+                class="flex quote-text quote-position-left emotion-10"
+              >
+                <div
+                  class="div quote-text-quote emotion-0"
+                >
+                  <span
+                    class="quote-m dynamic-quote emotion-14"
+                  >
+                    “
+                    Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit.
+                    ”
+                  </span>
+                </div>
+                <div
+                  class="flex quote-text-author quote-position-left emotion-10"
+                >
+                  <h6
+                    class="dynamic-heading dynamic-headline headline-s emotion-16"
+                  >
+                    Author
+                  </h6>
+                  <p
+                    class="body-s emotion-17"
+                  >
+                    Title
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;

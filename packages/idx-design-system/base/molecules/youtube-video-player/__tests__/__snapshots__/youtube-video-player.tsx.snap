@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`YouTube Component renders default 1`] = `
+<link
+  as="image"
+  href="https://i.ytimg.com/vi/X1IY1s8Jj24/hqdefault.jpg"
+  rel="preload"
+/>
+`;

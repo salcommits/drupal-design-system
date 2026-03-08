@@ -1,0 +1,48 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Profile card",
+        "id": "Section-profileCard",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Template",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=7247-32448"
+    }
+  },
+  "zones": {
+    "Section-profileCard:light": [
+      {
+        "type": "ProfileCard",
+        "props": {
+          "image": "/assets/images/profile-card.png",
+          "imageAlt": "The placeholder image.",
+          "name": "Name Surname",
+          "nameHeading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "title": "Job title",
+          "button": {
+            "iconLeft": "",
+            "iconRight": "chevron_right",
+            "variant": "text-link"
+          },
+          "id": "Signpost-profileCard"
+        }
+      }
+    ]
+  }
+}

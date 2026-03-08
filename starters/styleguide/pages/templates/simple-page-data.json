@@ -1,0 +1,253 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Simple page banner",
+        "id": "Section-simplePageBanner",
+        "styling": {
+          "backgroundColor": "base.1"
+        },
+        "width": "full",
+        "padding": false
+      }
+    },
+
+    {
+      "type": "Section",
+      "props": {
+        "title": "Row of stats",
+        "id": "Section-RowOfStats",
+        "darkMode": "no",
+        "styling": {
+          "backgroundColor": "base.5"
+        },
+        "width": "full",
+        "padding": false
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Quote & image",
+        "id": "Section-quoteImage-right",
+        "darkMode": "no",
+        "width": "full",
+        "padding": false
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Full width large quote",
+        "id": "Section-fullWidthLargeQuote",
+        "darkMode": "yes",
+        "styling": {
+          "backgroundColor": "base.5"
+        },
+        "width": "full",
+        "padding": false
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Quote & image",
+        "id": "Section-quoteImage-left",
+        "darkMode": "no",
+        "width": "full",
+        "padding": false
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Text & Media",
+        "id": "Section-TextMedia",
+        "darkMode": "no",
+
+        "width": "full",
+        "padding": true
+      }
+    }
+  ],
+  "root": {},
+  "zones": {
+    "Section-simplePageBanner:default": [
+      {
+        "type": "SimplePageBanner",
+        "props": {
+          "mode": "dark",
+          "id": "SimplePageBanner-component-dark",
+          "title": "Simple page banner",
+          "subTitle": "Lorem ipsum dolor sit amet consectetur.",
+          "showBreadcrumbs": false,
+          "breadcrumbs": [
+            {
+              "title": "Breadcrumb 1",
+              "href": "#"
+            },
+            {
+              "title": "Breadcrumb 2",
+              "href": "#"
+            },
+            {
+              "title": "Breadcrumb 3",
+              "href": "#"
+            },
+            {
+              "title": "Breadcrumb 4"
+            }
+          ]
+        }
+      }
+    ],
+    "Section-RowOfStats:default": [
+      {
+        "type": "StatsRow",
+        "props": {
+          "mode": "light",
+          "align": "center",
+          "title": "Title",
+          "titleHeading": {
+            "level": "h3",
+            "size": "s"
+          },
+          "intro": "Lorem ipsum dolor sit amet consectetur. Dolor donec integer augue tellus diam velit amet aliquam.",
+          "stats": [
+            {
+              "pictogram": "people_group",
+              "stat": "28%",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "body": "Lorem ipsum dolor sit amet consectetur. Sit enim ipsum ut.",
+              "linkText": "Link, video or download",
+              "linkUrl": "#"
+            },
+            {
+              "pictogram": "people_group",
+              "stat": "28%",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "body": "Lorem ipsum dolor sit amet consectetur. Sit enim ipsum ut.",
+              "linkText": "Link, video or download",
+              "linkUrl": "#"
+            },
+            {
+              "pictogram": "people_group",
+              "stat": "28%",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "body": "Lorem ipsum dolor sit amet consectetur. Sit enim ipsum ut.",
+              "linkText": "Link, video or download",
+              "linkUrl": "#"
+            },
+            {
+              "pictogram": "people_group",
+              "stat": "28%",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "body": "Lorem ipsum dolor sit amet consectetur. Sit enim ipsum ut.",
+              "linkText": "Link, video or download",
+              "linkUrl": "#"
+            }
+          ],
+          "id": "StatsRow-component-light-4"
+        }
+      }
+    ],
+    "Section-quoteImage-right:default": [
+      {
+        "type": "QuoteImage",
+        "props": {
+          "position": "right",
+          "image": "/assets/images/signpost/large.png",
+          "imageAlt": "The placeholder image.",
+          "quote": "Erat id ut ullamcorper condimentum aenean vitae. Lorem ipsum dolor sit amet consectetur. Montes eget eros cursus in gravida accumsan sit dict.",
+          "size": {
+            "variant": "m",
+            "defaultValue": "m"
+          },
+          "author": "Author",
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "title": "Title",
+          "id": "QuoteImage-component-light"
+        }
+      }
+    ],
+    "Section-fullWidthLargeQuote:default": [
+      {
+        "type": "FullWidthLargeQuote",
+        "props": {
+          "mode": "light",
+          "id": "FullWidthLargeQuote-component-light",
+          "author": "Author",
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "title": "Title",
+          "size": {
+            "variant": "l",
+            "defaultValue": "l"
+          },
+          "quote": "Lorem ipsum dolor sit amet consectetur. Erat id ut ullamcorper condimentum aenean vitae. Sed at nisi mattis amet orci vel sit ultricies. Montes eget eros cursus in gravida accumsan sit dictum velit. Faucibus est nam lacus suscipit."
+        }
+      }
+    ],
+    "Section-quoteImage-left:default": [
+      {
+        "type": "QuoteImage",
+        "props": {
+          "position": "left",
+          "image": "/assets/images/signpost/large.png",
+          "imageAlt": "The placeholder image.",
+          "quote": "Erat id ut ullamcorper condimentum aenean vitae. Lorem ipsum dolor sit amet consectetur. Montes eget eros cursus in gravida accumsan sit dict.",
+          "size": {
+            "variant": "m",
+            "defaultValue": "m"
+          },
+          "author": "Author",
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "title": "Title",
+          "id": "QuoteImage-component-light"
+        }
+      }
+    ],
+    "Section-TextMedia:default": [
+      {
+        "type": "TextMedia",
+        "props": {
+          "image": "/assets/images/signpost/large.png",
+          "imageAlt": "The placeholder image.",
+          "sectionTitle": "Section title",
+          "sectionTitleHeading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "mainTitle": "Lorem ipsum dolor sit amet consectetur.",
+          "mainTitleHeading": {
+            "level": "h2",
+            "size": "m"
+          },
+          "body": "<p>Lorem ipsum dolor sit amet consectetur. Non velit euismod etiam rhoncus mauris viverra eget. Nisi congue senectus donec arcu porta dui ullamcorper. Nulla ultrices enim amet ullamcorper consequat vulputate. Nisi integer mus velit tempor nibh sagittis. Pellentesque sed cras sed dui in mattis nulla eget. Integer tempor nulla vitae semper. Sit integer sed enim bibendum convallis dui arcu. Dolor sit tempor maecenas amet vitae leo id pellentesque.</p>",
+          "buttons": [
+            {
+              "label": "Download",
+              "variant": "primary",
+              "button": "SimpleLinkButton"
+            },
+            {
+              "label": "Play",
+              "variant": "tertiary",
+              "button": "PlayButton"
+            }
+          ],
+          "id": "TextMedia-component-light"
+        }
+      }
+    ]
+  }
+}

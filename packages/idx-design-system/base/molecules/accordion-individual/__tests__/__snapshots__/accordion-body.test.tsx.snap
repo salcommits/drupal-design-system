@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Accordion body renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<div>
+  <div
+    class="div accordion-body active emotion-0"
+  >
+    Content
+  </div>
+</div>
+`;
+
+exports[`Accordion body renders with children when "show" is true 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<div>
+  <div
+    class="div accordion-body active emotion-0"
+  >
+    Content
+  </div>
+</div>
+`;
+
+exports[`Accordion body renders without showing when "show" is false 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+<div>
+  <div
+    class="div accordion-body  emotion-0"
+  />
+</div>
+`;

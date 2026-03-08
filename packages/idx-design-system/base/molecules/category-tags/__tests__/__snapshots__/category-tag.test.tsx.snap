@@ -1,0 +1,173 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Text links (dark) renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-5);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  letter-spacing: clamp(0.8px, calc(0.8px + calc(0 * (100vw - 768px))), 0.8px);
+  text-transform: uppercase;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-5);
+}
+
+.emotion-0:hover {
+  outline-color: var(--theme-ui-colors-tints-light-50);
+}
+
+.emotion-0:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-5);
+}
+
+<a
+  className="link-category-tags-dark emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Link text
+</a>
+`;
+
+exports[`Text links (light) Link target works as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  letter-spacing: clamp(0.8px, calc(0.8px + calc(0 * (100vw - 768px))), 0.8px);
+  text-transform: uppercase;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0:hover {
+  outline-color: var(--theme-ui-colors-tints-dark-50);
+}
+
+.emotion-0:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+<a
+  className="link-category-tags-light emotion-0"
+  href="test"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Link text
+</a>
+`;
+
+exports[`Text links (light) Link url works as expected 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  letter-spacing: clamp(0.8px, calc(0.8px + calc(0 * (100vw - 768px))), 0.8px);
+  text-transform: uppercase;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0:hover {
+  outline-color: var(--theme-ui-colors-tints-dark-50);
+}
+
+.emotion-0:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+<a
+  className="link-category-tags-light emotion-0"
+  href="test"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Link text
+</a>
+`;
+
+exports[`Text links (light) renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  letter-spacing: clamp(0.8px, calc(0.8px + calc(0 * (100vw - 768px))), 0.8px);
+  text-transform: uppercase;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  outline: 1px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-0:hover {
+  outline-color: var(--theme-ui-colors-tints-dark-50);
+}
+
+.emotion-0:focus {
+  outline: 2px solid;
+  outline-color: var(--theme-ui-colors-base-1);
+}
+
+<a
+  className="link-category-tags-light emotion-0"
+  href="#"
+  onClick={[Function]}
+  onMouseEnter={[Function]}
+  onTouchStart={[Function]}
+>
+  Link text
+</a>
+`;

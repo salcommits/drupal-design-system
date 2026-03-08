@@ -1,0 +1,1356 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Typography BodyL renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-0 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<p
+  className="body-l emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyL renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-0 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<p
+  className="body-l test emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyLBold renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<p
+  className="body-l-bold emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyLBold renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+<p
+  className="body-l-bold test emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyM renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-0 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<p
+  className="body-m emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyM renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-0 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<p
+  className="body-m test emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyMBold renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<p
+  className="body-m-bold emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyMBold renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<p
+  className="body-m-bold test emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyS renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-0 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<p
+  className="body-s emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyS renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-0 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<p
+  className="body-s test emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodySBold renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<p
+  className="body-s-bold emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodySBold renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<p
+  className="body-s-bold test emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyXs renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-0 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+<p
+  className="body-xs emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyXs renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+.emotion-0 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+<p
+  className="body-xs test emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyXsBold renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+<p
+  className="body-xs-bold emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography BodyXsBold renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(20px, calc(20px + calc(0 * (100vw - 768px))), 20px);
+  display: inline-block;
+}
+
+<p
+  className="body-xs-bold test emotion-0"
+>
+  Test
+</p>
+`;
+
+exports[`Typography ButtonLabel renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-0 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<span
+  className="label-button emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography ButtonLabel renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+}
+
+.emotion-0 underline {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<span
+  className="label-button test emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography ButtonLabelUnderline renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<span
+  className="label-button-underline emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography ButtonLabelUnderline renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+  -webkit-text-decoration: underline;
+  text-decoration: underline;
+}
+
+<span
+  className="label-button-underline test emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography DisplayL as renders different heading 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+<h2
+  className="display-l emotion-0"
+>
+  Test
+</h2>
+`;
+
+exports[`Typography DisplayL renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+<h1
+  className="display-l emotion-0"
+>
+  Test
+</h1>
+`;
+
+exports[`Typography DisplayM as renders different heading 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(28px, calc(28px + calc(0.02403846153846154 * (100vw - 768px))), 48px);
+  line-height: clamp(40px, calc(40px + calc(0.028846153846153848 * (100vw - 768px))), 64px);
+  display: inline-block;
+}
+
+<h3
+  className="display-m emotion-0"
+>
+  Test
+</h3>
+`;
+
+exports[`Typography DisplayM renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(28px, calc(28px + calc(0.02403846153846154 * (100vw - 768px))), 48px);
+  line-height: clamp(40px, calc(40px + calc(0.028846153846153848 * (100vw - 768px))), 64px);
+  display: inline-block;
+}
+
+<h2
+  className="display-m emotion-0"
+>
+  Test
+</h2>
+`;
+
+exports[`Typography DisplayM renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(28px, calc(28px + calc(0.02403846153846154 * (100vw - 768px))), 48px);
+  line-height: clamp(40px, calc(40px + calc(0.028846153846153848 * (100vw - 768px))), 64px);
+  display: inline-block;
+}
+
+<h2
+  className="display-m test emotion-0"
+>
+  Test
+</h2>
+`;
+
+exports[`Typography DisplayS as renders different heading 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(24px, calc(24px + calc(0.019230769230769232 * (100vw - 768px))), 40px);
+  line-height: clamp(32px, calc(32px + calc(0.02403846153846154 * (100vw - 768px))), 52px);
+  display: inline-block;
+}
+
+<h4
+  className="display-s emotion-0"
+>
+  Test
+</h4>
+`;
+
+exports[`Typography DisplayS renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(24px, calc(24px + calc(0.019230769230769232 * (100vw - 768px))), 40px);
+  line-height: clamp(32px, calc(32px + calc(0.02403846153846154 * (100vw - 768px))), 52px);
+  display: inline-block;
+}
+
+<h3
+  className="display-s emotion-0"
+>
+  Test
+</h3>
+`;
+
+exports[`Typography DisplayS renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(24px, calc(24px + calc(0.019230769230769232 * (100vw - 768px))), 40px);
+  line-height: clamp(32px, calc(32px + calc(0.02403846153846154 * (100vw - 768px))), 52px);
+  display: inline-block;
+}
+
+<h3
+  className="display-s test emotion-0"
+>
+  Test
+</h3>
+`;
+
+exports[`Typography DynamicDisplay renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+<h2
+  className="dynamic-heading dynamic-display display-l emotion-0"
+>
+  Test
+</h2>
+`;
+
+exports[`Typography DynamicDisplay renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  line-height: clamp(44px, calc(44px + calc(0.04326923076923077 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+<h2
+  className="dynamic-heading dynamic-display display-l test emotion-0"
+>
+  Test
+</h2>
+`;
+
+exports[`Typography DynamicHeadline renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(20px, calc(20px + calc(0.014423076923076924 * (100vw - 768px))), 32px);
+  line-height: clamp(28px, calc(28px + calc(0.019230769230769232 * (100vw - 768px))), 44px);
+  display: inline-block;
+}
+
+<h5
+  className="dynamic-heading dynamic-headline headline-l emotion-0"
+>
+  Test
+</h5>
+`;
+
+exports[`Typography DynamicHeadline renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(20px, calc(20px + calc(0.014423076923076924 * (100vw - 768px))), 32px);
+  line-height: clamp(28px, calc(28px + calc(0.019230769230769232 * (100vw - 768px))), 44px);
+  display: inline-block;
+}
+
+<h5
+  className="dynamic-heading dynamic-headline headline-l test emotion-0"
+>
+  Test
+</h5>
+`;
+
+exports[`Typography DynamicQuote renders custom styles with large variant 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+  font-style: italic;
+  font-size: 18px;
+}
+
+<span
+  className="quote-l dynamic-quote emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography DynamicQuote renders large variant 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+}
+
+<span
+  className="quote-l dynamic-quote emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography DynamicQuote renders large variant classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+}
+
+<span
+  className="quote-l dynamic-quote emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography DynamicQuote renders medium variant 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  line-height: clamp(24px, calc(24px + calc(0.019230769230769232 * (100vw - 768px))), 40px);
+  display: inline-block;
+}
+
+<span
+  className="quote-m dynamic-quote emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography HeadlineL as renders different heading 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<h5
+  className="headline-s emotion-0"
+>
+  Test
+</h5>
+`;
+
+exports[`Typography HeadlineL renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<h4
+  className="headline-s emotion-0"
+>
+  Test
+</h4>
+`;
+
+exports[`Typography HeadlineL renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<h4
+  className="headline-s test emotion-0"
+>
+  Test
+</h4>
+`;
+
+exports[`Typography HeadlineM as renders different heading 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(24px, calc(24px + calc(0.009615384615384616 * (100vw - 768px))), 32px);
+  display: inline-block;
+}
+
+<h6
+  className="healine-m emotion-0"
+>
+  Test
+</h6>
+`;
+
+exports[`Typography HeadlineM renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(24px, calc(24px + calc(0.009615384615384616 * (100vw - 768px))), 32px);
+  display: inline-block;
+}
+
+<h5
+  className="healine-m emotion-0"
+>
+  Test
+</h5>
+`;
+
+exports[`Typography HeadlineM renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(24px, calc(24px + calc(0.009615384615384616 * (100vw - 768px))), 32px);
+  display: inline-block;
+}
+
+<h5
+  className="healine-m test emotion-0"
+>
+  Test
+</h5>
+`;
+
+exports[`Typography HeadlineS as renders different heading 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<h1
+  className="headline-s emotion-0"
+>
+  Test
+</h1>
+`;
+
+exports[`Typography HeadlineS renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<h6
+  className="headline-s emotion-0"
+>
+  Test
+</h6>
+`;
+
+exports[`Typography HeadlineS renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: heading;
+  font-weight: heading;
+  line-height: heading;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<h6
+  className="headline-s test emotion-0"
+>
+  Test
+</h6>
+`;
+
+exports[`Typography Label renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0 * (100vw - 768px))), 16px);
+  display: inline-block;
+}
+
+<span
+  className="label emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography Label renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(12px, calc(12px + calc(0.002403846153846154 * (100vw - 768px))), 14px);
+  line-height: clamp(16px, calc(16px + calc(0 * (100vw - 768px))), 16px);
+  display: inline-block;
+}
+
+<span
+  className="label test emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography QuoteL renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+}
+
+<span
+  className="quote-l emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography QuoteL renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(24px, calc(24px + calc(0.028846153846153848 * (100vw - 768px))), 48px);
+  line-height: clamp(36px, calc(36px + calc(0.028846153846153848 * (100vw - 768px))), 60px);
+  display: inline-block;
+}
+
+<span
+  className="quote-l test emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography QuoteM renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  line-height: clamp(24px, calc(24px + calc(0.019230769230769232 * (100vw - 768px))), 40px);
+  display: inline-block;
+}
+
+<span
+  className="quote-m emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography QuoteM renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  line-height: clamp(24px, calc(24px + calc(0.019230769230769232 * (100vw - 768px))), 40px);
+  display: inline-block;
+}
+
+<span
+  className="quote-m test emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography SectionTitle renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.007211538461538462 * (100vw - 768px))), 20px);
+  line-height: clamp(18px, calc(18px + calc(0.01201923076923077 * (100vw - 768px))), 28px);
+  display: inline-block;
+}
+
+<span
+  className="section-title emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography SectionTitle renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.007211538461538462 * (100vw - 768px))), 20px);
+  line-height: clamp(18px, calc(18px + calc(0.01201923076923077 * (100vw - 768px))), 28px);
+  display: inline-block;
+}
+
+<span
+  className="section-title test emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography StatL renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(32px, calc(32px + calc(0.057692307692307696 * (100vw - 768px))), 80px);
+  line-height: clamp(40px, calc(40px + calc(0.057692307692307696 * (100vw - 768px))), 88px);
+  display: inline-block;
+}
+
+<span
+  className="stat-l emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography StatL renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(32px, calc(32px + calc(0.057692307692307696 * (100vw - 768px))), 80px);
+  line-height: clamp(40px, calc(40px + calc(0.057692307692307696 * (100vw - 768px))), 88px);
+  display: inline-block;
+}
+
+<span
+  className="stat-l test emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography StatM renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(24px, calc(24px + calc(0.026442307692307692 * (100vw - 768px))), 46px);
+  line-height: clamp(32px, calc(32px + calc(0.057692307692307696 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+<span
+  className="stat-m emotion-0"
+>
+  Test
+</span>
+`;
+
+exports[`Typography StatM renders classname 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(24px, calc(24px + calc(0.026442307692307692 * (100vw - 768px))), 46px);
+  line-height: clamp(32px, calc(32px + calc(0.057692307692307696 * (100vw - 768px))), 80px);
+  display: inline-block;
+}
+
+<span
+  className="stat-m test emotion-0"
+>
+  Test
+</span>
+`;

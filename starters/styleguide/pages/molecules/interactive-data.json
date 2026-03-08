@@ -1,0 +1,314 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Expandable Content",
+        "id": "Section-3cb28cc1cb6d5152baae84e86e66684aa042b599",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Tabs Item",
+        "id": "Section-tabsItem",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Tabs Collection",
+        "id": "Section-tabsCollection",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Accordion: individual",
+        "id": "Section-accordionIndividual",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          },
+          "dark": {
+            "backgroundColor": "base.1"
+          }
+        },
+        "width": "container",
+        "padding": true
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Caption",
+        "id": "Section-caption",
+        "darkMode": "no",
+        "width": "container",
+        "padding": true
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Interactive Molecules",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=2070-14268&mode=dev"
+    }
+  },
+  "zones": {
+    "Section-3cb28cc1cb6d5152baae84e86e66684aa042b599:light": [
+      {
+        "type": "ExpandableContent",
+        "props": {
+          "bodyL": "Lorem ipsum dolor sit amet consefont etur. Consequat sit tristique lacus metus diam nibh eu. Nunc in ornare sit scelerisque mauris lobortis in nisi laoreet.",
+          "image": "/assets/images/common/placeholder_1312x700.png",
+          "imageAlt": "The placeholder image.",
+          "stats": [
+            {
+              "statFigure": "28%",
+              "statTitle": "Lorem ipsum dolor sit amet consectetur."
+            },
+            {
+              "statFigure": "28%",
+              "statTitle": "Lorem ipsum dolor sit amet consectetur."
+            },
+            {
+              "statFigure": "28%",
+              "statTitle": "Lorem ipsum dolor sit amet consectetur."
+            }
+          ],
+          "bodyS": "Lorem ipsum dolor sit amet consectetur. Consequat sit tristique lacus metus diam nibh eu. Nunc in ornare sit scelerisque mauris lobortis in nisi laoreet. Senectus lacus scelerisque eget donec massa. Risus mauris tortor commodo egestas blandit accumsan lectus arcu. Scelerisque sagittis est adipiscing eu luctus ipsum. Purus pharetra semper eu quisque amet orci viverra. Pharetra ipsum odio aenean leo lorem dictumst arcu morbi egestas. Cras condimentum consectetur nulla nunc massa nullam sapien in non. Pulvinar adipiscing sit mi donec.",
+          "buttons": [
+            {
+              "label": "Download",
+              "variant": "tertiary",
+              "button": "SimpleLinkButton"
+            }
+          ],
+          "quote": "Lorem ipsum dolor sit amet consectetur. Augue id dui leo faucibus suspendisse. Aliquam viverra elit sed faucibus orci mi ut integer. Velit mauris purus pellentesque dui euismod bibendum. Nisi sed vitae egestas morbi adipiscing. Sit.",
+          "quoteAuthor": "Author",
+          "quoteRole": "Title",
+          "id": "ExpandableContent-a030e19e675516b60d2408be8143ff585a34ab04"
+        }
+      }
+    ],
+    "Section-tabsItem:light": [
+      {
+        "type": "TabsItem",
+        "props": {
+          "id": "tabsItem-component-light",
+          "mode": "light",
+          "title": "Tab title",
+          "active": false,
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          }
+        }
+      }
+    ],
+    "Section-tabsItem:dark": [
+      {
+        "type": "TabsItem",
+        "props": {
+          "id": "tabsItem-component-dark",
+          "mode": "dark",
+          "title": "Tab title",
+          "active": false,
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          }
+        }
+      }
+    ],
+    "Section-tabsCollection:light": [
+      {
+        "type": "TabsCollection",
+        "props": {
+          "id": "tabsCollection-component-light-variant-0",
+          "mode": "light",
+          "visible": 5,
+          "from": 0,
+          "selected": 0,
+          "tabs": [
+            {
+              "title": "This is an example of a tab title that is extremely long and falls onto multiple lines"
+            },
+            { "title": "Tab title" }
+          ]
+        }
+      },
+      {
+        "type": "TabsCollection",
+        "props": {
+          "id": "tabsCollection-component-light-variant-1",
+          "mode": "light",
+          "visible": 3,
+          "from": 0,
+          "selected": 0,
+          "tabs": [
+            { "title": "Tab title 1" },
+            { "title": "Tab title 2" },
+            { "title": "Tab title 3" }
+          ]
+        }
+      },
+      {
+        "type": "TabsCollection",
+        "props": {
+          "id": "tabsCollection-component-light-variant-2",
+          "mode": "light",
+          "visible": 4,
+          "from": 0,
+          "selected": 0,
+          "tabs": [
+            { "title": "Tab title 1" },
+            { "title": "Tab title 2" },
+            { "title": "Tab title 3" },
+            { "title": "Tab title 4" }
+          ]
+        }
+      },
+      {
+        "type": "TabsCollection",
+        "props": {
+          "id": "tabsCollection-component-light-variant-3",
+          "mode": "light",
+          "visible": 5,
+          "from": 0,
+          "selected": 0,
+          "tabs": [
+            { "title": "Tab title 1" },
+            { "title": "Tab title 2" },
+            { "title": "Tab title 3" },
+            { "title": "Tab title 4" },
+            { "title": "Tab title 5" }
+          ]
+        }
+      },
+      {
+        "type": "TabsCollection",
+        "props": {
+          "id": "tabsCollection-component-light-variant-4",
+          "mode": "light",
+          "visible": 3,
+          "from": 0,
+          "selected": 0,
+          "tabs": [
+            { "title": "Tab title 1" },
+            { "title": "Tab title 2" },
+            { "title": "Tab title 3" },
+            { "title": "Tab title 4" },
+            { "title": "Tab title 5" }
+          ]
+        }
+      }
+    ],
+    "Section-tabsCollection:dark": [
+      {
+        "type": "TabsCollection",
+        "props": {
+          "id": "tabsCollection-component-dark-variant-0",
+          "mode": "dark",
+          "visible": 5,
+          "from": 0,
+          "selected": 0,
+          "tabs": [
+            { "title": "Tab title 1" },
+            { "title": "Tab title 2" },
+            { "title": "Tab title 3" },
+            { "title": "Tab title 4" },
+            { "title": "Tab title 5" }
+          ]
+        }
+      }
+    ],
+    "Section-accordionIndividual:light": [
+      {
+        "type": "Accordion",
+        "props": {
+          "mode": "light",
+          "id": "Accordion-0298b8256c6ddec6124c557e34661d5600a88340",
+          "title": "Accordion",
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          }
+        }
+      }
+    ],
+    "Section-accordionIndividual:dark": [
+      {
+        "type": "Accordion",
+        "props": {
+          "mode": "dark",
+          "id": "Accordion-05bbcce467f3dda8334170e2218c6683af000780",
+          "title": "Accordion",
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          }
+        }
+      }
+    ],
+    "Section-caption:light": [
+      {
+        "type": "Caption",
+        "props": {
+          "mode": "dark",
+          "id": "Caption-light",
+          "title": "Lorem ipsum dolor sit amet consectetur.",
+          "heading": {
+            "level": "h6",
+            "size": "s"
+          },
+          "body": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio adipiscing nisi massa adipiscing ac faucibus.",
+          "buttons": [
+            {
+              "label": "Download",
+              "variant": "primary",
+              "button": "SimpleLinkButton"
+            },
+            {
+              "label": "Play",
+              "variant": "tertiary",
+              "button": "PlayButton"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

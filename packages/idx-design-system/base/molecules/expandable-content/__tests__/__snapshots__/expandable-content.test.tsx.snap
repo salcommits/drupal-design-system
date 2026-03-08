@@ -1,0 +1,355 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ExpandableContent renders without errors 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  padding-top: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+  padding-bottom: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+  padding-left: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+  padding-right: clamp(48px, calc(48px + calc(0.057692307692307696 * (100vw - 768px))), 96px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(16px, calc(16px + calc(0.028846153846153848 * (100vw - 768px))), 40px);
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+.emotion-0 .expandable-content-image {
+  width: 100%;
+}
+
+.emotion-0 .expandable-content-image img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.emotion-0 .expandable-content-stats {
+  width: 100%;
+}
+
+.emotion-0 .expandable-content-buttons {
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+}
+
+.emotion-0 .expandable-content-quote {
+  gap: clamp(4px, calc(4px + calc(0 * (100vw - 768px))), 4px);
+  padding-top: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 500;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-1 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(18px, calc(18px + calc(0.007211538461538462 * (100vw - 768px))), 24px);
+  line-height: clamp(26px, calc(26px + calc(0.01201923076923077 * (100vw - 768px))), 36px);
+  display: inline-block;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 224px;
+  min-width: 100px;
+  color: var(--theme-ui-colors-base-1);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  gap: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  text-align: left;
+}
+
+.emotion-4 span,
+.emotion-4 p {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(32px, calc(32px + calc(0.057692307692307696 * (100vw - 768px))), 80px);
+  line-height: clamp(40px, calc(40px + calc(0.057692307692307696 * (100vw - 768px))), 88px);
+  display: inline-block;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(16px, calc(16px + calc(0.002403846153846154 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(0 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-15 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 400;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-15 bold {
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+.emotion-18 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 300;
+  font-size: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  line-height: clamp(24px, calc(24px + calc(0.019230769230769232 * (100vw - 768px))), 40px);
+  display: inline-block;
+}
+
+.emotion-19 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+}
+
+.emotion-20 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-family: body;
+  font-weight: body;
+  line-height: body;
+  font-family: inherit;
+  color: var(--theme-ui-colors-base-1);
+  font-weight: 600;
+  font-size: clamp(14px, calc(14px + calc(0.002403846153846154 * (100vw - 768px))), 16px);
+  line-height: clamp(20px, calc(20px + calc(0.004807692307692308 * (100vw - 768px))), 24px);
+  display: inline-block;
+}
+
+<div
+  className="flex emotion-0"
+>
+  <p
+    className="body-l emotion-1"
+  >
+    Lorem ipsum dolor sit amet consectetur. Consequat sit tristique lacus metus diam nibh eu. Nunc in ornare sit scelerisque mauris lobortis in nisi laoreet.
+  </p>
+  <div
+    className="div expandable-content-image emotion-2"
+  >
+    <img
+      alt="The placeholder image."
+      data-nimg="1"
+      decoding="async"
+      height={300}
+      loading="lazy"
+      onError={[Function]}
+      onLoad={[Function]}
+      sizes="(min-width: 768px) 50vw, 50vw"
+      src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+      srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+      style={
+        {
+          "color": "transparent",
+        }
+      }
+      width={396}
+    />
+  </div>
+  <div
+    className="flex expandable-content-stats emotion-3"
+  >
+    <div
+      className="flex emotion-4"
+    >
+      <span
+        className="stat-l emotion-5"
+      >
+        28%
+      </span>
+      <p
+        className="body-m-bold emotion-6"
+      >
+        Lorem ipsum dolor sit amet consectetur.
+      </p>
+    </div>
+    <div
+      className="flex emotion-4"
+    >
+      <span
+        className="stat-l emotion-5"
+      >
+        28%
+      </span>
+      <p
+        className="body-m-bold emotion-6"
+      >
+        Lorem ipsum dolor sit amet consectetur.
+      </p>
+    </div>
+    <div
+      className="flex emotion-4"
+    >
+      <span
+        className="stat-l emotion-5"
+      >
+        28%
+      </span>
+      <p
+        className="body-m-bold emotion-6"
+      >
+        Lorem ipsum dolor sit amet consectetur.
+      </p>
+    </div>
+  </div>
+  <div
+    className="div emotion-2"
+  >
+    <div
+      className="div emotion-2"
+    >
+      <p
+        className="body-s emotion-15"
+      >
+        Lorem ipsum dolor sit amet consectetur. Consequat sit tristique lacus metus diam nibh eu. Nunc in ornare sit scelerisque mauris lobortis in nisi laoreet. Senectus lacus scelerisque eget donec massa. Risus mauris tortor commodo egestas blandit accumsan lectus arcu. Scelerisque sagittis est adipiscing eu luctus ipsum. Purus pharetra semper eu quisque amet orci viverra. Pharetra ipsum odio aenean leo lorem dictumst arcu morbi egestas. Cras condimentum consectetur nulla nunc massa nullam sapien in non. Pulvinar adipiscing sit mi donec.
+      </p>
+    </div>
+    <div
+      className="div expandable-content-buttons emotion-2"
+    >
+      Button1
+      Button2
+    </div>
+  </div>
+  <div
+    className="div emotion-2"
+  >
+    <span
+      className="quote-m emotion-18"
+    >
+      “
+      Lorem ipsum dolor sit amet consectetur. Augue id dui leo faucibus suspendisse. Aliquam viverra elit sed faucibus orci mi ut integer. Velit mauris purus pellentesque dui euismod bibendum. Nisi sed vitae egestas morbi adipiscing. Sit.
+      ”
+    </span>
+    <div
+      className="flex expandable-content-quote emotion-19"
+    >
+      <p
+        className="body-s-bold emotion-20"
+      >
+        Author
+        ,
+      </p>
+      <p
+        className="body-s emotion-15"
+      >
+        Role
+      </p>
+    </div>
+  </div>
+</div>
+`;

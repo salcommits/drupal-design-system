@@ -1,0 +1,262 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "Static Typography",
+        "id": "Section-StaticTypography",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          }
+        },
+        "width": "container",
+        "padding": false
+      }
+    },
+    {
+      "type": "Section",
+      "props": {
+        "title": "Interactive Typography",
+        "id": "Section-InteractiveTypography",
+        "darkMode": "no",
+        "styling": {
+          "light": {
+            "backgroundColor": "base.5"
+          }
+        },
+        "width": "container",
+        "padding": false
+      }
+    }
+  ],
+  "root": {
+    "props": {
+      "title": "Atoms",
+      "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=1908%3A13920&mode=design&t=K4VD8e6y9ME6nBtw-1"
+    }
+  },
+  "zones": {
+    "Section-StaticTypography:light": [
+      {
+        "type": "display.l",
+        "props": {
+          "id": "display.l-component-light",
+          "component": "DisplayL",
+          "text": "Display L"
+        }
+      },
+      {
+        "type": "display.m",
+        "props": {
+          "id": "display.m-component-light",
+          "component": "DisplayM",
+          "text": "Display M"
+        }
+      },
+      {
+        "type": "display.s",
+        "props": {
+          "id": "display.s-component-light",
+          "component": "DisplayS",
+          "text": "Display S"
+        }
+      },
+      {
+        "type": "headline.l",
+        "props": {
+          "id": "headline.l-component-light",
+          "component": "HeadlineL",
+          "text": "Headline L"
+        }
+      },
+      {
+        "type": "headline.m",
+        "props": {
+          "id": "headline.m-component-light",
+          "component": "HeadlineM",
+          "text": "Headline M"
+        }
+      },
+      {
+        "type": "headline.s",
+        "props": {
+          "id": "headline.s-component-light",
+          "component": "HeadlineS",
+          "text": "Headline S"
+        }
+      },
+      {
+        "type": "sectionTitle.default",
+        "props": {
+          "id": "sectionTitle.default-component-light",
+          "component": "SectionTitle",
+          "text": "Section Title"
+        }
+      },
+      {
+        "type": "quote.l",
+        "props": {
+          "id": "quote.l-component-light",
+          "component": "QuoteL",
+          "text": "Quote Large"
+        }
+      },
+      {
+        "type": "quote.m",
+        "props": {
+          "id": "quote.m-component-light",
+          "component": "QuoteM",
+          "text": "Quote Medium"
+        }
+      },
+      {
+        "type": "body.l",
+        "props": {
+          "id": "body.l-component-light",
+          "component": "BodyL",
+          "text": "Body Large"
+        }
+      },
+      {
+        "type": "body.m",
+        "props": {
+          "id": "body.m-component-light",
+          "component": "BodyM",
+          "text": "Body Medium"
+        }
+      },
+      {
+        "type": "body.s",
+        "props": {
+          "id": "body.s-component-light",
+          "component": "BodyS",
+          "text": "Body Small"
+        }
+      },
+      {
+        "type": "body.xs",
+        "props": {
+          "id": "body.xs-component-light",
+          "component": "BodyXs",
+          "text": "Body Extra Small"
+        }
+      },
+      {
+        "type": "label.default",
+        "props": {
+          "id": "label.default-component-light",
+          "component": "Label",
+          "text": "Label"
+        }
+      },
+      {
+        "type": "label.button",
+        "props": {
+          "id": "label.button-component-light",
+          "component": "ButtonLabel",
+          "text": "Button Label"
+        }
+      },
+      {
+        "type": "stat.l",
+        "props": {
+          "id": "stat.l-component-light",
+          "component": "StatL",
+          "text": "Stat Large"
+        }
+      },
+      {
+        "type": "stat.m",
+        "props": {
+          "id": "stat.m-component-light",
+          "component": "StatM",
+          "text": "Stat Medium"
+        }
+      }
+    ],
+    "Section-InteractiveTypography:light": [
+      {
+        "type": "bodyLink.l",
+        "props": {
+          "id": "bodyLink.l-component-light",
+          "component": "Link",
+          "text": "Body Link Large"
+        }
+      },
+      {
+        "type": "bodyLink.m",
+        "props": {
+          "id": "bodyLink.m-component-light",
+          "component": "Link",
+          "text": "Body Link Medium"
+        }
+      },
+      {
+        "type": "bodyLink.s",
+        "props": {
+          "id": "bodyLink.s-component-light",
+          "component": "Link",
+          "text": "Body Link Small"
+        }
+      },
+      {
+        "type": "bodyLink.xs",
+        "props": {
+          "id": "bodyLink.xs-component-light",
+          "component": "Link",
+          "text": "Body Link Extra Small"
+        }
+      },
+      {
+        "type": "tag",
+        "props": {
+          "id": "tag-component-light",
+          "component": "Tag",
+          "text": "Tag"
+        }
+      },
+      {
+        "type": "navigation.l",
+        "props": {
+          "id": "navigation.l-component-light",
+          "component": "NavigationL",
+          "text": "Navigation Large"
+        }
+      },
+      {
+        "type": "navigation.m",
+        "props": {
+          "id": "navigation.m-component-light",
+          "component": "NavigationM",
+          "text": "Navigation Medium"
+        }
+      },
+      {
+        "type": "navigation.s",
+        "props": {
+          "id": "navigation.s-component-light",
+          "component": "NavigationS",
+          "text": "Navigation Small"
+        }
+      },
+      {
+        "type": "breadcrumb.default",
+        "props": {
+          "id": "breadcrumb.default-component-light",
+          "component": "BreadcrumbDefault",
+          "text": "Breadcrumb/Default"
+        }
+      },
+      {
+        "type": "breadcrumb.active",
+        "props": {
+          "id": "breadcrumb.active-component-light",
+          "component": "BreadcrumbActive",
+          "text": "Breadcrumb/Active"
+        }
+      }
+    ]
+  }
+}

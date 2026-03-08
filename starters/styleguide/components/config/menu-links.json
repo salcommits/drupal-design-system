@@ -1,0 +1,72 @@
+[
+  { "url": "/atoms", "title": "Atoms" },
+  {
+    "url": "/molecules",
+    "title": "Molecules",
+    "children": [
+      { "url": "/molecules", "title": "Global" },
+      { "url": "/molecules/global-navigation", "title": "Global Navigation" },
+      { "url": "/molecules/body", "title": "Body" },
+      { "url": "/molecules/interactive", "title": "Interactive" },
+      { "url": "/molecules/signposts", "title": "Signposts" },
+      { "url": "/molecules/feeds", "title": "Feeds" },
+      {
+        "url": "/molecules/template",
+        "title": "Template"
+      }
+    ]
+  },
+  {
+    "title": "Components",
+    "url": "/components/global/hero-banners",
+    "children": [
+      {
+        "url": "/components/global/hero-banners",
+        "title": "Global - Hero Banners"
+      },
+      {
+        "url": "/components/global/page-banners",
+        "title": "Global - Page Banners"
+      },
+      { "url": "/components/global/footers", "title": "Global - Footers" },
+      {
+        "url": "/components/body-content/standard-text",
+        "title": "Body Content - Standard text"
+      },
+      {
+        "url": "/components/body-content/quote",
+        "title": "Body Content - Quotes"
+      },
+      {
+        "url": "/components/body-content/text-media",
+        "title": "Body content - Text & Media"
+      },
+      {
+        "url": "/components/body-content/stats",
+        "title": "Body content - Stats"
+      },
+      {
+        "url": "/components/feeds/news-stories",
+        "title": "Feeds - News Stories"
+      },
+      {
+        "url": "/components/signposts/signpost-combinations",
+        "title": "Signposts - Signpost Combinations"
+      }
+    ]
+  },
+  {
+    "title": "Site templates",
+    "url": "/templates/simple-page",
+    "children": [
+      {
+        "url": "/templates/simple-page",
+        "title": "Simple page"
+      }
+    ]
+  },
+  {
+    "title": "Settings",
+    "url": "/settings"
+  }
+]

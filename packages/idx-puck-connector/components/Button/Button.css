@@ -1,0 +1,29 @@
+.puck-button {
+  appearance: none;
+  background: var(--puck-color-blue);
+  padding: 11px 19px;
+  border: 1px solid transparent;
+  color: var(--puck-color-white);
+  transition: background-color 50ms ease-in;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.puck-button.primary {
+  background: var(--puck-color-blue);
+  color: var(--puck-color-white);
+}
+
+.puck-button.secondary {
+  background: var(--puck-color-grey-9);
+  color: var(--puck-color-grey-2);
+}
+
+.puck-button-group {
+  background: var(--puck-color-grey-9);
+  border-radius: 4px;
+  display: inline-block;
+}

@@ -1,0 +1,30 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Favicon should render the favicon image with the correct size 1`] = `
+<img
+  alt="Favicon with size 256"
+  data-nimg="1"
+  decoding="async"
+  height={256}
+  loading="lazy"
+  onError={[Function]}
+  onLoad={[Function]}
+  src="/_next/image?url=%2Fassets%2Ffavicons%2Ffavicon-256.png&w=640&q=75"
+  srcSet="/_next/image?url=%2Fassets%2Ffavicons%2Ffavicon-256.png&w=256&q=75 1x, /_next/image?url=%2Fassets%2Ffavicons%2Ffavicon-256.png&w=640&q=75 2x"
+  style={
+    {
+      "color": "transparent",
+    }
+  }
+  width={256}
+/>
+`;
+
+exports[`Favicon should render the favicon with the correct sizes 1`] = `
+<link
+  href="/assets/favicons/favicon-16.png"
+  rel="icon"
+  sizes="16x16"
+  type="image/png"
+/>
+`;

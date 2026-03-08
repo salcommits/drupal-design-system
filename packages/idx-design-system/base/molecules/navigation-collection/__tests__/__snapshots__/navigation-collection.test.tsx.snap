@@ -1,0 +1,201 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Text links (light) has inline styles 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+  -ms-flex-pack: end;
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  color: var(--theme-ui-colors-base-1);
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(-0.01201923076923077 * (100vw - 768px))), 14px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1:hover color,
+.emotion-1:focus color,
+.emotion-1.active color {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1:hover {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1:focus {
+  color: var(--theme-ui-colors-base-1);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+<div
+  className="emotion-0"
+>
+  <a
+    className=" emotion-1"
+    href="#"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+    target="_self"
+  >
+    Link 1
+  </a>
+  <a
+    className=" emotion-1"
+    href="#"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+    target="_self"
+  >
+    Link 2
+  </a>
+  <a
+    className=" emotion-1"
+    href="#"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+    target="_self"
+  >
+    Link 3
+  </a>
+</div>
+`;
+
+exports[`Text links (light) renders 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: inherit;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  color: var(--theme-ui-colors-base-1);
+  font-size: clamp(14px, calc(14px + calc(0.004807692307692308 * (100vw - 768px))), 18px);
+  line-height: clamp(24px, calc(24px + calc(-0.01201923076923077 * (100vw - 768px))), 14px);
+  display: inline-block;
+  -webkit-text-decoration: none;
+  text-decoration: none;
+  padding-top: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-bottom: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  padding-left: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+  padding-right: clamp(8px, calc(8px + calc(0 * (100vw - 768px))), 8px);
+}
+
+.emotion-1:hover color,
+.emotion-1:focus color,
+.emotion-1.active color {
+  1: var(--theme-ui-colors-primary-1);
+  2: var(--theme-ui-colors-primary-2);
+  3: var(--theme-ui-colors-primary-3);
+  4: var(--theme-ui-colors-primary-4);
+  5: var(--theme-ui-colors-primary-5);
+}
+
+.emotion-1:hover {
+  color: var(--theme-ui-colors-base-2);
+}
+
+.emotion-1:focus {
+  color: var(--theme-ui-colors-base-1);
+  border: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin: -2px;
+}
+
+.emotion-1.active {
+  border-bottom: 2px solid;
+  border-color: var(--theme-ui-colors-base-1);
+  outline: none;
+  margin-bottom: -2px;
+}
+
+<div
+  className="emotion-0"
+>
+  <a
+    className=" emotion-1"
+    href="#"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+    target="_self"
+  >
+    Link 1
+  </a>
+  <a
+    className=" emotion-1"
+    href="#"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+    target="_self"
+  >
+    Link 2
+  </a>
+  <a
+    className=" emotion-1"
+    href="#"
+    onClick={[Function]}
+    onMouseEnter={[Function]}
+    onTouchStart={[Function]}
+    target="_self"
+  >
+    Link 3
+  </a>
+</div>
+`;

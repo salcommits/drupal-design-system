@@ -1,0 +1,83 @@
+{
+  "content": [
+    {
+      "type": "Section",
+      "props": {
+        "title": "News Stories - News Listings",
+        "id": "Section-newsListings",
+        "darkMode": "no",
+        "width": "container",
+        "padding": false
+      }
+    }
+  ],
+  "root": {
+    "title": "News Listings",
+    "link": "https://www.figma.com/file/LsLelI1RpRb8aM4SmUs0pa/IDX-Design-System?type=design&node-id=120-2899&mode=design&t=vqubqhBjB1dVXzbz-4"
+  },
+  "zones": {
+    "Section-newsListings:light": [
+      {
+        "type": "NewsListings",
+        "props": {
+          "title": "News",
+          "heading": {
+            "level": "h3",
+            "size": "l"
+          },
+          "linkTitle": "View all",
+          "linkUrl": "#",
+          "items": [
+            {
+              "imageSrc": "/assets/images/common/placeholder_1312x700.png",
+              "imageAlt": "The placeholder image.",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "heading": {
+                "level": "h4",
+                "size": "l"
+              },
+              "categoryTitle": "Category tag",
+              "categoryUrl": "#",
+              "date": "23 JAN 2024",
+              "body": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio adipiscing nisi massa adipiscing ac faucibus.",
+              "linkTitle": "Read story",
+              "linkUrl": "#"
+            },
+            {
+              "imageSrc": "/assets/images/common/placeholder_1312x700.png",
+              "imageAlt": "The placeholder image.",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "heading": {
+                "level": "h4",
+                "size": "l"
+              },
+              "categoryTitle": "Category tag",
+              "categoryUrl": "#",
+              "date": "23 JAN 2024",
+              "body": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio adipiscing nisi massa adipiscing ac faucibus.",
+              "linkTitle": "Read story",
+              "linkUrl": "#"
+            },
+            {
+              "imageSrc": "/assets/images/common/placeholder_1312x700.png",
+              "imageAlt": "The placeholder image.",
+              "title": "Lorem ipsum dolor sit amet consectetur.",
+              "heading": {
+                "level": "h4",
+                "size": "l"
+              },
+              "categoryTitle": "Category tag",
+              "categoryUrl": "#",
+              "date": "23 JAN 2024",
+              "body": "Lorem ipsum dolor sit amet consectetur. Commodo felis odio adipiscing nisi massa adipiscing ac faucibus.",
+              "linkTitle": "Read story",
+              "linkUrl": "#"
+            }
+          ],
+          "columns": 2,
+          "id": "NewsListings-component-light"
+        }
+      }
+    ]
+  }
+}

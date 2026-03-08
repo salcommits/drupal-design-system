@@ -1,0 +1,2116 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TextMedia renders image left position with large size 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-0 .grid-wrap {
+  gap: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .grid-wrap {
+    gap: clamp(32px, calc(32px + calc(0.04807692307692308 * (100vw - 768px))), 72px);
+  }
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+    padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    padding-left: 176px;
+    padding-right: 176px;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-4 {
+    grid-column: span 7;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 66.66666666666667%;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-9 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+  -webkit-order: -1;
+  -ms-flex-order: -1;
+  order: -1;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-10 {
+    grid-column: span 12;
+    -webkit-order: -1;
+    -ms-flex-order: -1;
+    order: -1;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-10 {
+    grid-column: span 4;
+  }
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-12 .child-wrap {
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  width: 100%;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-12 .child-wrap {
+    width: auto;
+    -webkit-box-flex-wrap: nowrap;
+    -webkit-flex-wrap: nowrap;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+  }
+}
+
+.emotion-12 .section-title,
+.emotion-12 .dynamic-heading,
+.emotion-12 .body-m,
+.emotion-12 .body-m-bold {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="container emotion-1"
+  >
+    <div
+      className="grid grid-wrap emotion-2"
+    >
+      <div
+        className="column offset emotion-3"
+      />
+      <div
+        className="column emotion-4"
+      >
+        <div
+          className="div image-wrap emotion-5"
+        >
+          <div
+            className="emotion-6"
+          >
+            <div
+              className="emotion-7"
+            />
+            <div
+              className="emotion-8"
+            >
+              <img
+                alt="The placeholder image."
+                className="emotion-9"
+                data-nimg="fill"
+                decoding="async"
+                loading="lazy"
+                onError={[Function]}
+                onLoad={[Function]}
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                style={
+                  {
+                    "bottom": 0,
+                    "color": "transparent",
+                    "height": "100%",
+                    "left": 0,
+                    "objectFit": undefined,
+                    "objectPosition": undefined,
+                    "position": "absolute",
+                    "right": 0,
+                    "top": 0,
+                    "width": "100%",
+                  }
+                }
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        className="column emotion-10"
+      >
+        <div
+          className="div text-wrap emotion-5"
+        >
+          <div
+            className="flex emotion-12"
+          >
+            <div
+              className="flex child-wrap emotion-13"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TextMedia renders image left position with medium size 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-0 .grid-wrap {
+  gap: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .grid-wrap {
+    gap: clamp(32px, calc(32px + calc(0.04807692307692308 * (100vw - 768px))), 72px);
+  }
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+    padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    padding-left: 176px;
+    padding-right: 176px;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 1;
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-4 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-4 {
+    grid-column: span 6;
+  }
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 66.66666666666667%;
+}
+
+.emotion-8 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-9 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-10 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+  -webkit-order: -1;
+  -ms-flex-order: -1;
+  order: -1;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-10 {
+    grid-column: span 12;
+    -webkit-order: -1;
+    -ms-flex-order: -1;
+    order: -1;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-10 {
+    grid-column: span 5;
+  }
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-12 .child-wrap {
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  width: 100%;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-12 .child-wrap {
+    width: auto;
+    -webkit-box-flex-wrap: nowrap;
+    -webkit-flex-wrap: nowrap;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+  }
+}
+
+.emotion-12 .section-title,
+.emotion-12 .dynamic-heading,
+.emotion-12 .body-m,
+.emotion-12 .body-m-bold {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-13 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="container emotion-1"
+  >
+    <div
+      className="grid grid-wrap emotion-2"
+    >
+      <div
+        className="column offset emotion-3"
+      />
+      <div
+        className="column emotion-4"
+      >
+        <div
+          className="div image-wrap emotion-5"
+        >
+          <div
+            className="emotion-6"
+          >
+            <div
+              className="emotion-7"
+            />
+            <div
+              className="emotion-8"
+            >
+              <img
+                alt="The placeholder image."
+                className="emotion-9"
+                data-nimg="fill"
+                decoding="async"
+                loading="lazy"
+                onError={[Function]}
+                onLoad={[Function]}
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                style={
+                  {
+                    "bottom": 0,
+                    "color": "transparent",
+                    "height": "100%",
+                    "left": 0,
+                    "objectFit": undefined,
+                    "objectPosition": undefined,
+                    "position": "absolute",
+                    "right": 0,
+                    "top": 0,
+                    "width": "100%",
+                  }
+                }
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        className="column emotion-10"
+      >
+        <div
+          className="div text-wrap emotion-5"
+        >
+          <div
+            className="flex emotion-12"
+          >
+            <div
+              className="flex child-wrap emotion-13"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TextMedia renders image right position with medium size 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-0 .grid-wrap {
+  gap: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .grid-wrap {
+    gap: clamp(32px, calc(32px + calc(0.04807692307692308 * (100vw - 768px))), 72px);
+  }
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+    padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    padding-left: 176px;
+    padding-right: 176px;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-3 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-3 {
+    grid-column: span 6;
+  }
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 66.66666666666667%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-9 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-9 {
+    grid-column: span 5;
+  }
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-11 .child-wrap {
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  width: 100%;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-11 .child-wrap {
+    width: auto;
+    -webkit-box-flex-wrap: nowrap;
+    -webkit-flex-wrap: nowrap;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+  }
+}
+
+.emotion-11 .section-title,
+.emotion-11 .dynamic-heading,
+.emotion-11 .body-m,
+.emotion-11 .body-m-bold {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="container emotion-1"
+  >
+    <div
+      className="grid grid-wrap emotion-2"
+    >
+      <div
+        className="column emotion-3"
+      >
+        <div
+          className="div image-wrap emotion-4"
+        >
+          <div
+            className="emotion-5"
+          >
+            <div
+              className="emotion-6"
+            />
+            <div
+              className="emotion-7"
+            >
+              <img
+                alt="The placeholder image."
+                className="emotion-8"
+                data-nimg="fill"
+                decoding="async"
+                loading="lazy"
+                onError={[Function]}
+                onLoad={[Function]}
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                style={
+                  {
+                    "bottom": 0,
+                    "color": "transparent",
+                    "height": "100%",
+                    "left": 0,
+                    "objectFit": undefined,
+                    "objectPosition": undefined,
+                    "position": "absolute",
+                    "right": 0,
+                    "top": 0,
+                    "width": "100%",
+                  }
+                }
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        className="column emotion-9"
+      >
+        <div
+          className="div text-wrap emotion-4"
+        >
+          <div
+            className="flex emotion-11"
+          >
+            <div
+              className="flex child-wrap emotion-12"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TextMedia renders image right position with medium size 2`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-0 .grid-wrap {
+  gap: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .grid-wrap {
+    gap: clamp(32px, calc(32px + calc(0.04807692307692308 * (100vw - 768px))), 72px);
+  }
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+    padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    padding-left: 176px;
+    padding-right: 176px;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-3 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-3 {
+    grid-column: span 7;
+  }
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 66.66666666666667%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-9 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-9 {
+    grid-column: span 4;
+  }
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-11 .child-wrap {
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  width: 100%;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-11 .child-wrap {
+    width: auto;
+    -webkit-box-flex-wrap: nowrap;
+    -webkit-flex-wrap: nowrap;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+  }
+}
+
+.emotion-11 .section-title,
+.emotion-11 .dynamic-heading,
+.emotion-11 .body-m,
+.emotion-11 .body-m-bold {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="container emotion-1"
+  >
+    <div
+      className="grid grid-wrap emotion-2"
+    >
+      <div
+        className="column emotion-3"
+      >
+        <div
+          className="div image-wrap emotion-4"
+        >
+          <div
+            className="emotion-5"
+          >
+            <div
+              className="emotion-6"
+            />
+            <div
+              className="emotion-7"
+            >
+              <img
+                alt="The placeholder image."
+                className="emotion-8"
+                data-nimg="fill"
+                decoding="async"
+                loading="lazy"
+                onError={[Function]}
+                onLoad={[Function]}
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                style={
+                  {
+                    "bottom": 0,
+                    "color": "transparent",
+                    "height": "100%",
+                    "left": 0,
+                    "objectFit": undefined,
+                    "objectPosition": undefined,
+                    "position": "absolute",
+                    "right": 0,
+                    "top": 0,
+                    "width": "100%",
+                  }
+                }
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        className="column emotion-9"
+      >
+        <div
+          className="div text-wrap emotion-4"
+        >
+          <div
+            className="flex emotion-11"
+          >
+            <div
+              className="flex child-wrap emotion-12"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TextMedia renders in mobile view mode 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-0 .grid-wrap {
+  gap: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .grid-wrap {
+    gap: clamp(32px, calc(32px + calc(0.04807692307692308 * (100vw - 768px))), 72px);
+  }
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+    padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    padding-left: 176px;
+    padding-right: 176px;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-3 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-3 {
+    grid-column: span 6;
+  }
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 66.66666666666667%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+  -webkit-order: -1;
+  -ms-flex-order: -1;
+  order: -1;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-9 {
+    grid-column: span 12;
+    -webkit-order: -1;
+    -ms-flex-order: -1;
+    order: -1;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-9 {
+    grid-column: span 5;
+  }
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-11 .child-wrap {
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  width: 100%;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-11 .child-wrap {
+    width: auto;
+    -webkit-box-flex-wrap: nowrap;
+    -webkit-flex-wrap: nowrap;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+  }
+}
+
+.emotion-11 .section-title,
+.emotion-11 .dynamic-heading,
+.emotion-11 .body-m,
+.emotion-11 .body-m-bold {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="container emotion-1"
+  >
+    <div
+      className="grid grid-wrap emotion-2"
+    >
+      <div
+        className="column emotion-3"
+      >
+        <div
+          className="div image-wrap emotion-4"
+        >
+          <div
+            className="emotion-5"
+          >
+            <div
+              className="emotion-6"
+            />
+            <div
+              className="emotion-7"
+            >
+              <img
+                alt="The placeholder image."
+                className="emotion-8"
+                data-nimg="fill"
+                decoding="async"
+                loading="lazy"
+                onError={[Function]}
+                onLoad={[Function]}
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                style={
+                  {
+                    "bottom": 0,
+                    "color": "transparent",
+                    "height": "100%",
+                    "left": 0,
+                    "objectFit": undefined,
+                    "objectPosition": undefined,
+                    "position": "absolute",
+                    "right": 0,
+                    "top": 0,
+                    "width": "100%",
+                  }
+                }
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        className="column emotion-9"
+      >
+        <div
+          className="div text-wrap emotion-4"
+        >
+          <div
+            className="flex emotion-11"
+          >
+            <div
+              className="flex child-wrap emotion-12"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TextMedia renders in tablet view mode 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-0 .grid-wrap {
+  gap: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .grid-wrap {
+    gap: clamp(32px, calc(32px + calc(0.04807692307692308 * (100vw - 768px))), 72px);
+  }
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+    padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    padding-left: 176px;
+    padding-right: 176px;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-3 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-3 {
+    grid-column: span 6;
+  }
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 66.66666666666667%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+  -webkit-order: -1;
+  -ms-flex-order: -1;
+  order: -1;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-9 {
+    grid-column: span 12;
+    -webkit-order: -1;
+    -ms-flex-order: -1;
+    order: -1;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-9 {
+    grid-column: span 5;
+  }
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-11 .child-wrap {
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  width: 100%;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-11 .child-wrap {
+    width: auto;
+    -webkit-box-flex-wrap: nowrap;
+    -webkit-flex-wrap: nowrap;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+  }
+}
+
+.emotion-11 .section-title,
+.emotion-11 .dynamic-heading,
+.emotion-11 .body-m,
+.emotion-11 .body-m-bold {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="container emotion-1"
+  >
+    <div
+      className="grid grid-wrap emotion-2"
+    >
+      <div
+        className="column emotion-3"
+      >
+        <div
+          className="div image-wrap emotion-4"
+        >
+          <div
+            className="emotion-5"
+          >
+            <div
+              className="emotion-6"
+            />
+            <div
+              className="emotion-7"
+            >
+              <img
+                alt="The placeholder image."
+                className="emotion-8"
+                data-nimg="fill"
+                decoding="async"
+                loading="lazy"
+                onError={[Function]}
+                onLoad={[Function]}
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                style={
+                  {
+                    "bottom": 0,
+                    "color": "transparent",
+                    "height": "100%",
+                    "left": 0,
+                    "objectFit": undefined,
+                    "objectPosition": undefined,
+                    "position": "absolute",
+                    "right": 0,
+                    "top": 0,
+                    "width": "100%",
+                  }
+                }
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        className="column emotion-9"
+      >
+        <div
+          className="div text-wrap emotion-4"
+        >
+          <div
+            className="flex emotion-11"
+          >
+            <div
+              className="flex child-wrap emotion-12"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`TextMedia renders without errors 1`] = `
+.emotion-0 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-0 .grid-wrap {
+  gap: clamp(20px, calc(20px + calc(0.04326923076923077 * (100vw - 768px))), 56px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-0 .grid-wrap {
+    gap: clamp(32px, calc(32px + calc(0.04807692307692308 * (100vw - 768px))), 72px);
+  }
+}
+
+.emotion-1 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: container;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1600px;
+}
+
+.emotion-2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  grid-template-columns: repeat(4, 1fr);
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    grid-gap: clamp(12px, calc(12px + calc(0.02403846153846154 * (100vw - 768px))), 32px);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-2 {
+    padding-left: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+    padding-right: clamp(16px, calc(16px + calc(0.038461538461538464 * (100vw - 768px))), 48px);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-2 {
+    padding-left: 176px;
+    padding-right: 176px;
+  }
+}
+
+.emotion-3 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-3 {
+    grid-column: span 12;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-3 {
+    grid-column: span 6;
+  }
+}
+
+.emotion-4 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+}
+
+.emotion-5 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.emotion-6 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  height: 0;
+  padding-bottom: 66.66666666666667%;
+}
+
+.emotion-7 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.emotion-8 {
+  layout: fill;
+  object-fit: cover;
+  object-position: top;
+}
+
+.emotion-9 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  grid-column: span 12;
+  -webkit-order: -1;
+  -ms-flex-order: -1;
+  order: -1;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-9 {
+    grid-column: span 12;
+    -webkit-order: -1;
+    -ms-flex-order: -1;
+    order: -1;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .emotion-9 {
+    grid-column: span 5;
+  }
+}
+
+.emotion-11 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+.emotion-11 .child-wrap {
+  gap: clamp(16px, calc(16px + calc(0.009615384615384616 * (100vw - 768px))), 24px);
+  width: 100%;
+  -webkit-box-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px) {
+  .emotion-11 .child-wrap {
+    width: auto;
+    -webkit-box-flex-wrap: nowrap;
+    -webkit-flex-wrap: nowrap;
+    -ms-flex-wrap: nowrap;
+    flex-wrap: nowrap;
+  }
+}
+
+.emotion-11 .section-title,
+.emotion-11 .dynamic-heading,
+.emotion-11 .body-m,
+.emotion-11 .body-m-bold {
+  color: var(--theme-ui-colors-base-1);
+}
+
+.emotion-12 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-align-items: flex-start;
+  -webkit-box-align: flex-start;
+  -ms-flex-align: flex-start;
+  align-items: flex-start;
+  -webkit-box-pack: start;
+  -ms-flex-pack: start;
+  -webkit-justify-content: flex-start;
+  justify-content: flex-start;
+  gap: clamp(12px, calc(12px + calc(0.004807692307692308 * (100vw - 768px))), 16px);
+}
+
+<div
+  className="div emotion-0"
+>
+  <div
+    className="container emotion-1"
+  >
+    <div
+      className="grid grid-wrap emotion-2"
+    >
+      <div
+        className="column emotion-3"
+      >
+        <div
+          className="div image-wrap emotion-4"
+        >
+          <div
+            className="emotion-5"
+          >
+            <div
+              className="emotion-6"
+            />
+            <div
+              className="emotion-7"
+            >
+              <img
+                alt="The placeholder image."
+                className="emotion-8"
+                data-nimg="fill"
+                decoding="async"
+                loading="lazy"
+                onError={[Function]}
+                onLoad={[Function]}
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                src="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75"
+                srcSet="/_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=256&q=75 256w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=384&q=75 384w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=640&q=75 640w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=750&q=75 750w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=828&q=75 828w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1080&q=75 1080w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1200&q=75 1200w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=1920&q=75 1920w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=2048&q=75 2048w, /_next/image?url=%2Fassets%2Fimages%2Fcommon%2Fplaceholder_1312x700.png&w=3840&q=75 3840w"
+                style={
+                  {
+                    "bottom": 0,
+                    "color": "transparent",
+                    "height": "100%",
+                    "left": 0,
+                    "objectFit": undefined,
+                    "objectPosition": undefined,
+                    "position": "absolute",
+                    "right": 0,
+                    "top": 0,
+                    "width": "100%",
+                  }
+                }
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        className="column emotion-9"
+      >
+        <div
+          className="div text-wrap emotion-4"
+        >
+          <div
+            className="flex emotion-11"
+          >
+            <div
+              className="flex child-wrap emotion-12"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+`;
